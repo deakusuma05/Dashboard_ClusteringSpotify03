@@ -1,0 +1,1157 @@
+<!DOCTYPE html>
+<html lang="id" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spotify Indonesia - Segmentasi Performa Lagu Populer</title>
+  <meta name="description" content="Dashboard Analitik Segmentasi Performa Lagu Populer Spotify Indonesia menggunakan Algoritma K-Means & PCA (Kelompok 3 FP Data Mining).">
+
+  <!-- Google Fonts: Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN with Custom Configurations -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            spotify: {
+              DEFAULT: '#1DB954',
+              green: '#1ED760',
+              dark: '#121212',
+              base: '#090A0A',
+              card: '#141415',
+              elevated: '#18181B',
+              hover: '#222226'
+            },
+            cluster: {
+              0: '#3B82F6', // Moderate Catalog Gold
+              1: '#10B981', // Chart Dominators
+              2: '#F59E0B'  // Viral Transient
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Chart.js CDN for interactive charts -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/custom.css">
+
+  <!-- Instant Theme Initializer (Prevents FOUC) -->
+  <script>
+    if (localStorage.theme === 'light') {
+      document.documentElement.classList.remove('dark');
+    } else {
+      document.documentElement.classList.add('dark');
+    }
+  </script>
+</head>
+<body class="bg-[var(--bg-canvas)] text-[var(--text-primary)] antialiased selection:bg-emerald-500 selection:text-white pb-24 lg:pb-20">
+
+  <!-- =========================================================================
+       APP WRAPPER (Bento Grid 3 Kolom)
+       ========================================================================= -->
+  <div class="min-h-screen flex flex-col">
+
+    <!-- TOP MOBILE BAR (Visible on small screens) -->
+    <header class="lg:hidden flex items-center justify-between px-4 py-3 bg-[var(--bg-card)] border-b border-[var(--border-color)] sticky top-0 z-50">
+      <div class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded-full bg-emerald-500/10 flex items-center justify-center text-emerald-500">
+          <i data-lucide="music-2" class="w-5 h-5"></i>
+        </div>
+        <div>
+          <h1 class="text-sm font-bold leading-tight">Spotify Analytics ID</h1>
+          <p class="text-[11px] text-[var(--text-secondary)]">Kelompok 3 • Data Mining</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-2">
+        <button id="theme-toggle-mobile" class="p-2 rounded-full border border-[var(--border-color)] hover:bg-[var(--bg-card-hover)] transition-colors" title="Toggle Tema">
+          <i data-lucide="moon" class="w-4 h-4 hidden dark:block text-amber-300"></i>
+          <i data-lucide="sun" class="w-4 h-4 block dark:hidden text-amber-500"></i>
+        </button>
+      </div>
+    </header>
+
+    <!-- MAIN GRID CONTAINER -->
+    <div class="flex-1 max-w-[1920px] w-full mx-auto p-3 sm:p-4 lg:p-6 grid grid-cols-1 lg:grid-cols-12 gap-5">
+
+      <!-- =====================================================================
+           KOLOM 1: SIDEBAR NAVIGASI & DATASET METADATA (lg:col-span-3 xl:col-span-2)
+           ===================================================================== -->
+      <aside class="lg:col-span-3 xl:col-span-2 flex flex-col gap-4">
+        
+        <!-- Brand / Identity Card -->
+        <div class="card-theme rounded-2xl p-4 hidden lg:flex flex-col gap-3">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-emerald-600 to-emerald-400 flex items-center justify-center text-black font-extrabold shadow-md shadow-emerald-500/20">
+              <i data-lucide="disc-3" class="w-6 h-6 animate-spin-slow"></i>
+            </div>
+            <div>
+              <div class="flex items-center gap-1.5">
+                <span class="text-xs font-bold tracking-wider uppercase text-emerald-500">Spotify Data</span>
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+              </div>
+              <h2 class="font-extrabold text-base tracking-tight leading-tight">Cluster Analytics</h2>
+            </div>
+          </div>
+          <p class="text-xs text-[var(--text-secondary)] leading-relaxed">
+            Segmentasi performa lagu Spotify Indonesia Weekly Chart berbasis K-Means & PCA.
+          </p>
+        </div>
+
+        <!-- Vertical Navigation Menu -->
+        <nav class="card-theme rounded-2xl p-2.5 flex lg:flex-col gap-1.5 overflow-x-auto lg:overflow-visible">
+          <button class="nav-pill active whitespace-nowrap" data-tab="eda">
+            <i data-lucide="pie-chart" class="w-4 h-4"></i>
+            <span>1. Ringkasan & EDA</span>
+          </button>
+          <button class="nav-pill whitespace-nowrap" data-tab="model">
+            <i data-lucide="git-compare" class="w-4 h-4"></i>
+            <span>2. Komparasi Model</span>
+          </button>
+          <button class="nav-pill whitespace-nowrap" data-tab="segmentasi">
+            <i data-lucide="layers" class="w-4 h-4"></i>
+            <span>3. Hasil Segmentasi</span>
+          </button>
+          <button class="nav-pill whitespace-nowrap" data-tab="lagu">
+            <i data-lucide="music" class="w-4 h-4"></i>
+            <span>4. Eksplorasi Lagu</span>
+          </button>
+        </nav>
+
+        <!-- Dataset Summary Bento Card -->
+        <div class="card-mesh rounded-2xl p-4 flex flex-col gap-3">
+          <div class="flex items-center justify-between">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">Dataset Specs</span>
+            <span class="flex items-center gap-1 text-[10px] font-semibold px-2 py-0.5 rounded-full bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20">
+              <span class="pulse-dot"></span> Terkalibrasi
+            </span>
+          </div>
+
+          <div class="space-y-2.5 text-xs">
+            <div class="flex items-center justify-between border-b border-[var(--border-color)] pb-2">
+              <span class="text-[var(--text-secondary)]">Sumber Data</span>
+              <span class="font-semibold text-right">Spotify ID Weekly</span>
+            </div>
+            <div class="flex items-center justify-between border-b border-[var(--border-color)] pb-2">
+              <span class="text-[var(--text-secondary)]">Metode Klaster</span>
+              <span class="font-semibold text-right">K-Means (k=3)</span>
+            </div>
+            <div class="flex items-center justify-between border-b border-[var(--border-color)] pb-2">
+              <span class="text-[var(--text-secondary)]">Reduksi Dimensi</span>
+              <span class="font-semibold text-right">PCA (2 Komponen)</span>
+            </div>
+            <div class="flex items-center justify-between">
+              <span class="text-[var(--text-secondary)]">Silhouette Score</span>
+              <span class="font-bold text-emerald-500">0.4856 (Baik)</span>
+            </div>
+          </div>
+
+          <!-- Quick Cluster Legend Tags -->
+          <div class="pt-2 border-t border-[var(--border-color)] flex flex-col gap-1.5">
+            <div class="text-[11px] font-medium text-[var(--text-secondary)] mb-0.5">3 Segmen Terbentuk:</div>
+            <div class="flex items-center justify-between text-[11px] px-2 py-1 rounded-lg bg-[var(--bg-card)] border border-[var(--border-color)]">
+              <span class="flex items-center gap-1.5">
+                <span class="w-2.5 h-2.5 rounded-full bg-blue-500"></span>
+                <span>Moderate Catalog</span>
+              </span>
+              <span class="font-semibold text-blue-500">47.2%</span>
+            </div>
+            <div class="flex items-center justify-between text-[11px] px-2 py-1 rounded-lg bg-[var(--bg-card)] border border-[var(--border-color)]">
+              <span class="flex items-center gap-1.5">
+                <span class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span>
+                <span>Chart Dominators</span>
+              </span>
+              <span class="font-semibold text-emerald-500">6.7%</span>
+            </div>
+            <div class="flex items-center justify-between text-[11px] px-2 py-1 rounded-lg bg-[var(--bg-card)] border border-[var(--border-color)]">
+              <span class="flex items-center gap-1.5">
+                <span class="w-2.5 h-2.5 rounded-full bg-amber-500"></span>
+                <span>Viral Transient</span>
+              </span>
+              <span class="font-semibold text-amber-500">46.1%</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project Authors / Team Card -->
+        <div class="card-theme rounded-2xl p-4 text-xs text-[var(--text-secondary)] space-y-1.5 hidden lg:block">
+          <div class="font-bold text-[var(--text-primary)] flex items-center gap-2">
+            <i data-lucide="users" class="w-4 h-4 text-emerald-500"></i>
+            <span>Kelompok 3 FP Datmin</span>
+          </div>
+          <p class="text-[11px]">Proyek Akhir Data Mining: Segmentasi Perilaku dan Performa Tangga Lagu Populer Indonesia.</p>
+        </div>
+
+      </aside>
+
+      <!-- =====================================================================
+           KOLOM 2: MAIN STAGE (lg:col-span-6 xl:col-span-7)
+           ===================================================================== -->
+      <main class="lg:col-span-6 xl:col-span-7 flex flex-col gap-5">
+        
+        <!-- Header Sapaan & Top Bar -->
+        <header class="card-theme rounded-2xl p-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          <div>
+            <div class="flex items-center gap-2 mb-1">
+              <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20">
+                Spotify Indonesia Weekly Insights
+              </span>
+              <span class="text-xs text-[var(--text-muted)]">• 2024/2025</span>
+            </div>
+            <h1 class="text-xl sm:text-2xl font-extrabold tracking-tight">
+              Segmentasi Performa Lagu Populer
+            </h1>
+            <p class="text-xs sm:text-sm text-[var(--text-secondary)] mt-0.5">
+              Eksplorasi data, komparasi algoritma klastering, dan strategi bisnis musik berbasis bukti.
+            </p>
+          </div>
+
+          <!-- Quick Action Buttons -->
+          <div class="flex items-center gap-2.5 self-end sm:self-center">
+            <!-- Theme Toggle Button -->
+            <button id="theme-toggle" class="flex items-center gap-2 px-3 py-2 rounded-xl border border-[var(--border-color)] bg-[var(--bg-card)] hover:bg-[var(--bg-card-hover)] transition-all text-xs font-medium" title="Ubah Tema Tampilan">
+              <span class="hidden dark:inline-flex items-center gap-1.5 text-amber-300">
+                <i data-lucide="sun" class="w-4 h-4"></i> Mode Terang
+              </span>
+              <span class="inline-flex dark:hidden items-center gap-1.5 text-slate-700">
+                <i data-lucide="moon" class="w-4 h-4"></i> Mode Gelap
+              </span>
+            </button>
+
+            <!-- Quick Refresh / Dataset Action -->
+            <button id="btn-reload-data" class="p-2 rounded-xl border border-[var(--border-color)] bg-[var(--bg-card)] hover:bg-[var(--bg-card-hover)] text-[var(--text-secondary)] transition-all" title="Segarkan Data">
+              <i data-lucide="refresh-cw" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </header>
+
+        <!-- 4 KPI BENTO CARDS -->
+        <section class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+          <!-- KPI 1: Total Lagu -->
+          <div class="card-theme rounded-2xl p-4 flex flex-col justify-between hover:-translate-y-0.5 transition-transform">
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-xs font-medium text-[var(--text-secondary)]">Total Lagu</span>
+              <div class="w-8 h-8 rounded-full bg-blue-500/10 text-blue-500 flex items-center justify-center">
+                <i data-lucide="disc" class="w-4 h-4"></i>
+              </div>
+            </div>
+            <div>
+              <div id="kpi-total-lagu" class="text-xl sm:text-2xl font-black tracking-tight">3,900</div>
+              <div class="text-[11px] text-[var(--text-muted)] mt-0.5">Entri Terstandarisasi</div>
+            </div>
+          </div>
+
+          <!-- KPI 2: Total Artis -->
+          <div class="card-theme rounded-2xl p-4 flex flex-col justify-between hover:-translate-y-0.5 transition-transform">
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-xs font-medium text-[var(--text-secondary)]">Total Artis</span>
+              <div class="w-8 h-8 rounded-full bg-purple-500/10 text-purple-500 flex items-center justify-center">
+                <i data-lucide="mic" class="w-4 h-4"></i>
+              </div>
+            </div>
+            <div>
+              <div id="kpi-total-artis" class="text-xl sm:text-2xl font-black tracking-tight">1,226</div>
+              <div class="text-[11px] text-[var(--text-muted)] mt-0.5">Musisi Lokal & Global</div>
+            </div>
+          </div>
+
+          <!-- KPI 3: Model Terpilih -->
+          <div class="card-theme rounded-2xl p-4 flex flex-col justify-between hover:-translate-y-0.5 transition-transform">
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-xs font-medium text-[var(--text-secondary)]">Model Terpilih</span>
+              <div class="w-8 h-8 rounded-full bg-emerald-500/10 text-emerald-500 flex items-center justify-center">
+                <i data-lucide="sparkles" class="w-4 h-4"></i>
+              </div>
+            </div>
+            <div>
+              <div id="kpi-model-terpilih" class="text-lg sm:text-xl font-black tracking-tight text-emerald-500 truncate" title="K-Means (k=3)">
+                K-Means (k=3)
+              </div>
+              <div class="text-[11px] text-[var(--text-muted)] mt-0.5">Silh: 0.486 • DBI: 0.709</div>
+            </div>
+          </div>
+
+          <!-- KPI 4: Jumlah Segmen -->
+          <div class="card-theme rounded-2xl p-4 flex flex-col justify-between hover:-translate-y-0.5 transition-transform">
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-xs font-medium text-[var(--text-secondary)]">Jumlah Segmen</span>
+              <div class="w-8 h-8 rounded-full bg-amber-500/10 text-amber-500 flex items-center justify-center">
+                <i data-lucide="network" class="w-4 h-4"></i>
+              </div>
+            </div>
+            <div>
+              <div id="kpi-jumlah-klaster" class="text-xl sm:text-2xl font-black tracking-tight">3 Segmen</div>
+              <div class="text-[11px] text-[var(--text-muted)] mt-0.5">Karakteristik Unik</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===================================================================
+             TAB 1: RINGKASAN & EDA (Exploratory Data Analysis)
+             =================================================================== -->
+        <section id="tab-eda" class="tab-pane active space-y-5">
+          <!-- Overview Card -->
+          <div class="card-theme rounded-2xl p-5 space-y-3">
+            <div class="flex items-center justify-between">
+              <h3 class="font-bold text-base flex items-center gap-2">
+                <i data-lucide="bar-chart-2" class="w-5 h-5 text-emerald-500"></i>
+                Eksplorasi Variabel Kinerja Tangga Lagu
+              </h3>
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-blue-500/10 text-blue-500 border border-blue-500/20">
+                Fitur Analisis Utama
+              </span>
+            </div>
+            <p class="text-xs sm:text-sm text-[var(--text-secondary)] leading-relaxed">
+              Analisis klastering ini membedah dinamika keberhasilan musik di Spotify Indonesia berdasarkan 3 variabel metrik esensial: 
+              daya tahan lagu di tangga lagu (<code class="text-emerald-500">Weeks on Chart</code>), peringkat tertinggi yang diraih (<code class="text-emerald-500">Peak Rank</code>), 
+              serta proporsi dominasi di papan elit (<code class="text-emerald-500">Top 10 Share</code>).
+            </p>
+
+            <!-- 3 Feature Cards Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2">
+              <div class="card-elevated rounded-xl p-3.5 space-y-1.5">
+                <div class="flex items-center gap-2 text-xs font-bold text-blue-500">
+                  <i data-lucide="clock" class="w-4 h-4"></i> Weeks on Chart
+                </div>
+                <div class="text-lg font-black">2.0 <span class="text-xs font-normal text-[var(--text-muted)]">Median (Minggu)</span></div>
+                <p class="text-[11px] text-[var(--text-secondary)] leading-normal">
+                  Rata-rata 25.1 minggu dengan skewness positif tinggi. Sebagian besar lagu berdurasi pendek, namun ada hits abadi (katalog emas).
+                </p>
+              </div>
+
+              <div class="card-elevated rounded-xl p-3.5 space-y-1.5">
+                <div class="flex items-center gap-2 text-xs font-bold text-emerald-500">
+                  <i data-lucide="trending-up" class="w-4 h-4"></i> Peak Rank
+                </div>
+                <div class="text-lg font-black">#88 <span class="text-xs font-normal text-[var(--text-muted)]">Median Posisi</span></div>
+                <p class="text-[11px] text-[var(--text-secondary)] leading-normal">
+                  Rentang 1 hingga 200. Hanya sebagian kecil lagu yang mampu menembus Top 10 secara konsisten di Spotify Indonesia.
+                </p>
+              </div>
+
+              <div class="card-elevated rounded-xl p-3.5 space-y-1.5">
+                <div class="flex items-center gap-2 text-xs font-bold text-amber-500">
+                  <i data-lucide="award" class="w-4 h-4"></i> Top 10 Share
+                </div>
+                <div class="text-lg font-black">2.1% <span class="text-xs font-normal text-[var(--text-muted)]">Rata-rata Pangsa</span></div>
+                <p class="text-[11px] text-[var(--text-secondary)] leading-normal">
+                  Distribusi sangat terpusat: 93.3% lagu memiliki Top 10 Share mendekati 0%, menandakan dominasi pasar oleh segelintir mega hits.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Charts Row in EDA -->
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+            <!-- Chart Container 1: Distribusi Lagu per Klaster -->
+            <div class="card-theme rounded-2xl p-5 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between mb-1">
+                  <h4 class="font-bold text-sm">Distribusi Komposisi Klaster</h4>
+                  <span class="text-[11px] text-[var(--text-muted)]">N = 3,900 Lagu</span>
+                </div>
+                <p class="text-xs text-[var(--text-secondary)] mb-4">
+                  Proporsi lagu hasil pemodelan optimal K-Means (k=3).
+                </p>
+              </div>
+              <div class="relative h-56 flex items-center justify-center">
+                <canvas id="chart-eda-distribusi"></canvas>
+              </div>
+            </div>
+
+            <!-- Chart Container 2: Perbandingan Rata-rata Fitur per Klaster -->
+            <div class="card-theme rounded-2xl p-5 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between mb-1">
+                  <h4 class="font-bold text-sm">Profil Rata-Rata Metrik Klaster</h4>
+                  <span class="text-[11px] text-[var(--text-muted)]">Skala Asli</span>
+                </div>
+                <p class="text-xs text-[var(--text-secondary)] mb-4">
+                  Perbandingan Weeks on Chart dan Peak Rank antar segmen.
+                </p>
+              </div>
+              <div class="relative h-56 flex items-center justify-center">
+                <canvas id="chart-eda-fitur"></canvas>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===================================================================
+             TAB 2: KOMPARASI MODEL
+             =================================================================== -->
+        <section id="tab-model" class="tab-pane space-y-5">
+          <!-- Model Selection Verdict Banner -->
+          <div class="card-mesh rounded-2xl p-5 border border-emerald-500/30 space-y-2">
+            <div class="flex items-center gap-2">
+              <span class="p-1.5 rounded-lg bg-emerald-500/20 text-emerald-600 dark:text-emerald-400">
+                <i data-lucide="check-circle-2" class="w-5 h-5"></i>
+              </span>
+              <div>
+                <h3 class="font-bold text-base">Kesimpulan Model Terbaik: K-Means (k=3)</h3>
+                <p class="text-xs text-[var(--text-secondary)]">Dipilih berdasarkan Silhouette Score tertinggi & Davies-Bouldin Index terendah.</p>
+              </div>
+            </div>
+            <p class="text-xs sm:text-sm text-[var(--text-secondary)] leading-relaxed">
+              Pengujian eksperimental menguji nilai <code class="text-emerald-500">k = 2 hingga 8</code> pada K-Means serta algoritma 
+              Hierarchical/Agglomerative Clustering. Nilai <code class="text-emerald-500">k=3</code> menghasilkan Silhouette Score terbaik sebesar 
+              <strong>0.4856</strong> dan Davies-Bouldin Index terendah <strong>0.7090</strong>, membuktikan pemisahan antar klaster paling kompak dan terpisah secara optimal.
+            </p>
+          </div>
+
+          <!-- Evaluation Metrics Table Card -->
+          <div class="card-theme rounded-2xl p-5 space-y-4">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+              <div>
+                <h4 class="font-bold text-sm">Tabel Evaluasi Model Klastering</h4>
+                <p class="text-xs text-[var(--text-secondary)]">Data riil hasil eksperimen Grid Search dari Google Colab.</p>
+              </div>
+              <div class="text-xs text-[var(--text-muted)]">
+                Target: <span class="text-emerald-500 font-semibold">Silhouette ↑</span> | <span class="text-blue-500 font-semibold">DBI ↓</span>
+              </div>
+            </div>
+
+            <!-- Table Wrapper -->
+            <div class="overflow-x-auto rounded-xl border border-[var(--border-color)]">
+              <table class="spotify-table text-left" id="table-evaluasi-model">
+                <thead>
+                  <tr>
+                    <th>Algoritma</th>
+                    <th>Init / Linkage</th>
+                    <th>Nilai k</th>
+                    <th>Inertia</th>
+                    <th>Silhouette Score</th>
+                    <th>Davies-Bouldin</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+                <tbody id="tbody-evaluasi-model">
+                  <!-- Dynamic rows loaded from JSON or fallback -->
+                  <tr class="selected-row font-medium">
+                    <td class="font-bold text-emerald-500 flex items-center gap-1.5">
+                      <i data-lucide="award" class="w-3.5 h-3.5"></i> K-Means
+                    </td>
+                    <td>k-means++</td>
+                    <td><span class="px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-500 font-bold">k = 3</span></td>
+                    <td>3,903.00</td>
+                    <td class="font-bold text-emerald-500">0.4856</td>
+                    <td class="font-bold text-emerald-500">0.7090</td>
+                    <td><span class="text-[10px] px-2 py-0.5 rounded-full bg-emerald-500 text-black font-extrabold">Terpilih</span></td>
+                  </tr>
+                  <tr>
+                    <td>K-Means</td>
+                    <td>k-means++</td>
+                    <td>k = 2</td>
+                    <td>6,428.82</td>
+                    <td>0.4556</td>
+                    <td>0.8789</td>
+                    <td><span class="text-[10px] px-2 py-0.5 rounded-full bg-slate-500/10 text-[var(--text-muted)]">Baseline</span></td>
+                  </tr>
+                  <tr>
+                    <td>K-Means</td>
+                    <td>k-means++</td>
+                    <td>k = 4</td>
+                    <td>2,930.72</td>
+                    <td>0.4172</td>
+                    <td>0.8150</td>
+                    <td><span class="text-[10px] px-2 py-0.5 rounded-full bg-slate-500/10 text-[var(--text-muted)]">Kandidat</span></td>
+                  </tr>
+                  <tr>
+                    <td>K-Means</td>
+                    <td>k-means++</td>
+                    <td>k = 5</td>
+                    <td>2,154.50</td>
+                    <td>0.4261</td>
+                    <td>0.7425</td>
+                    <td><span class="text-[10px] px-2 py-0.5 rounded-full bg-slate-500/10 text-[var(--text-muted)]">Kandidat</span></td>
+                  </tr>
+                  <tr>
+                    <td>Hierarchical</td>
+                    <td>Ward Linkage</td>
+                    <td>k = 3</td>
+                    <td>-</td>
+                    <td>0.4320</td>
+                    <td>0.7810</td>
+                    <td><span class="text-[10px] px-2 py-0.5 rounded-full bg-slate-500/10 text-[var(--text-muted)]">Pembanding</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Charts Row: Elbow & Silhouette Curves -->
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+            <!-- Inertia / Elbow Curve -->
+            <div class="card-theme rounded-2xl p-5">
+              <div class="flex items-center justify-between mb-3">
+                <h4 class="font-bold text-sm">Elbow Method (Inertia vs k)</h4>
+                <span class="text-[11px] text-[var(--text-muted)]">Elbow Point: k = 3</span>
+              </div>
+              <div class="relative h-56 flex items-center justify-center">
+                <canvas id="chart-elbow-curve"></canvas>
+              </div>
+            </div>
+
+            <!-- Silhouette Curve -->
+            <div class="card-theme rounded-2xl p-5">
+              <div class="flex items-center justify-between mb-3">
+                <h4 class="font-bold text-sm">Silhouette Score Curve</h4>
+                <span class="text-[11px] text-emerald-500 font-semibold">Puncak: k = 3 (0.4856)</span>
+              </div>
+              <div class="relative h-56 flex items-center justify-center">
+                <canvas id="chart-silhouette-curve"></canvas>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===================================================================
+             TAB 3: HASIL SEGMENTASI & STRATEGI BISNIS
+             =================================================================== -->
+        <section id="tab-segmentasi" class="tab-pane space-y-5">
+          <!-- 2D PCA Scatter Plot Card -->
+          <div class="card-theme rounded-2xl p-5 space-y-3">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+              <div>
+                <h3 class="font-bold text-base flex items-center gap-2">
+                  <i data-lucide="scatter-chart" class="w-5 h-5 text-emerald-500"></i>
+                  Visualisasi Klaster 2D PCA (Principal Component Analysis)
+                </h3>
+                <p class="text-xs text-[var(--text-secondary)]">Proyeksi sebaran 3,900 lagu dalam ruang dimensi reduksi PCA 1 vs PCA 2.</p>
+              </div>
+              
+              <!-- Cluster Filter Pills on Scatter Plot -->
+              <div class="flex items-center gap-1.5 flex-wrap">
+                <button class="filter-cluster-btn text-[11px] px-2.5 py-1 rounded-full border border-blue-500/30 bg-blue-500/10 text-blue-500 font-semibold hover:bg-blue-500 hover:text-white transition-colors" data-cluster="0">
+                  ● Klaster 0 (Moderate)
+                </button>
+                <button class="filter-cluster-btn text-[11px] px-2.5 py-1 rounded-full border border-emerald-500/30 bg-emerald-500/10 text-emerald-500 font-semibold hover:bg-emerald-500 hover:text-white transition-colors" data-cluster="1">
+                  ● Klaster 1 (Dominators)
+                </button>
+                <button class="filter-cluster-btn text-[11px] px-2.5 py-1 rounded-full border border-amber-500/30 bg-amber-500/10 text-amber-500 font-semibold hover:bg-amber-500 hover:text-white transition-colors" data-cluster="2">
+                  ● Klaster 2 (Viral)
+                </button>
+              </div>
+            </div>
+
+            <!-- Scatter Plot Canvas Container -->
+            <div class="relative h-80 sm:h-96 w-full rounded-xl bg-[var(--bg-canvas)] border border-[var(--border-color)] p-2">
+              <canvas id="chart-pca-scatter"></canvas>
+            </div>
+            <div class="text-[11px] text-[var(--text-muted)] flex items-center justify-between">
+              <span>* Klik titik pada scatter plot untuk langsung menginspeksi lagu di panel kanan.</span>
+              <span>PCA Explained Variance: 88.4%</span>
+            </div>
+          </div>
+
+          <!-- 3 Cluster Profiling & Business Strategy Bento Cards -->
+          <div class="space-y-4">
+            <div class="flex items-center justify-between">
+              <h3 class="font-bold text-base flex items-center gap-2">
+                <i data-lucide="briefcase" class="w-5 h-5 text-emerald-500"></i>
+                Profil Karakteristik & Rekomendasi Strategi Bisnis Musik
+              </h3>
+              <span class="text-xs text-[var(--text-muted)]">Berdasarkan Bab IV Laporan Eksekutif</span>
+            </div>
+
+            <div class="grid grid-cols-1 gap-4">
+              <!-- Cluster 0: Moderate Catalog Gold -->
+              <div class="card-theme rounded-2xl p-5 border-l-4 border-l-blue-500 space-y-3 hover:shadow-lg transition-shadow cursor-pointer trigger-inspector-cluster" data-cluster-id="0">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                  <div class="flex items-center gap-3">
+                    <span class="w-9 h-9 rounded-xl bg-blue-500/10 text-blue-500 font-black text-sm flex items-center justify-center">
+                      C0
+                    </span>
+                    <div>
+                      <h4 class="font-bold text-base text-[var(--text-primary)]">Klaster 0: Moderate Catalog Gold</h4>
+                      <p class="text-xs text-[var(--text-secondary)]">Hits Sedang Berkatalog Mantap • Evergreen Catalog</p>
+                    </div>
+                  </div>
+                  <div class="flex items-center gap-2 text-xs">
+                    <span class="px-2.5 py-1 rounded-lg bg-blue-500/10 text-blue-500 font-bold border border-blue-500/20">
+                      1,840 Lagu (47.18%)
+                    </span>
+                  </div>
+                </div>
+
+                <!-- Stats Grid -->
+                <div class="grid grid-cols-3 gap-2 py-1 text-xs">
+                  <div class="card-elevated rounded-lg p-2.5 text-center">
+                    <div class="text-[11px] text-[var(--text-muted)]">Median Weeks</div>
+                    <div class="font-extrabold text-blue-500 text-sm">24.0 Minggu</div>
+                    <div class="text-[10px] text-[var(--text-secondary)]">Mean: 46.6 mg</div>
+                  </div>
+                  <div class="card-elevated rounded-lg p-2.5 text-center">
+                    <div class="text-[11px] text-[var(--text-muted)]">Median Peak</div>
+                    <div class="font-extrabold text-blue-500 text-sm">Peringkat #41</div>
+                    <div class="text-[10px] text-[var(--text-secondary)]">Mean: #45.8</div>
+                  </div>
+                  <div class="card-elevated rounded-lg p-2.5 text-center">
+                    <div class="text-[11px] text-[var(--text-muted)]">Top 10 Share</div>
+                    <div class="font-extrabold text-blue-500 text-sm">0.00%</div>
+                    <div class="text-[10px] text-[var(--text-secondary)]">Mean: 0.74%</div>
+                  </div>
+                </div>
+
+                <!-- Strategy Recommendation -->
+                <div class="rounded-xl bg-blue-500/5 border border-blue-500/20 p-3 space-y-1.5 text-xs">
+                  <div class="font-bold text-blue-600 dark:text-blue-400 flex items-center gap-1.5">
+                    <i data-lucide="target" class="w-3.5 h-3.5"></i> Rekomendasi Strategis Praktis:
+                  </div>
+                  <p class="text-[var(--text-secondary)] leading-relaxed">
+                    Prioritaskan penempatan pada playlist bernuansa santai atau fokus harian (seperti Lofi, Acoustic, Chill, Morning Coffee) untuk mengunci stabilitas streaming jangka panjang. Manfaatkan momen nostalgia atau tren musiman untuk menghidupkan kembali basis pendengar pasif.
+                  </p>
+                  <div class="text-[11px] text-[var(--text-muted)] pt-1 border-t border-blue-500/10">
+                    <strong>Contoh Representatif:</strong> Roddy Ricch – The Box, NewJeans – Attention, Maroon 5 – Wait, Libianca – People.
+                  </div>
+                </div>
+              </div>
+
+              <!-- Cluster 1: Chart Dominators -->
+              <div class="card-theme rounded-2xl p-5 border-l-4 border-l-emerald-500 space-y-3 hover:shadow-lg transition-shadow cursor-pointer trigger-inspector-cluster" data-cluster-id="1">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                  <div class="flex items-center gap-3">
+                    <span class="w-9 h-9 rounded-xl bg-emerald-500/10 text-emerald-500 font-black text-sm flex items-center justify-center">
+                      C1
+                    </span>
+                    <div>
+                      <h4 class="font-bold text-base text-[var(--text-primary)]">Klaster 1: Chart Dominators</h4>
+                      <p class="text-xs text-[var(--text-secondary)]">Mega Hits Penguasa Pasar • Papan Atas Top 10</p>
+                    </div>
+                  </div>
+                  <div class="flex items-center gap-2 text-xs">
+                    <span class="px-2.5 py-1 rounded-lg bg-emerald-500/10 text-emerald-500 font-bold border border-emerald-500/20">
+                      261 Lagu (6.69%)
+                    </span>
+                  </div>
+                </div>
+
+                <!-- Stats Grid -->
+                <div class="grid grid-cols-3 gap-2 py-1 text-xs">
+                  <div class="card-elevated rounded-lg p-2.5 text-center">
+                    <div class="text-[11px] text-[var(--text-muted)]">Median Weeks</div>
+                    <div class="font-extrabold text-emerald-500 text-sm">61.0 Minggu</div>
+                    <div class="text-[10px] text-[var(--text-secondary)]">Mean: 72.8 mg</div>
+                  </div>
+                  <div class="card-elevated rounded-lg p-2.5 text-center">
+                    <div class="text-[11px] text-[var(--text-muted)]">Median Peak</div>
+                    <div class="font-extrabold text-emerald-500 text-sm">Peringkat #2</div>
+                    <div class="text-[10px] text-[var(--text-secondary)]">Mean: #3.0</div>
+                  </div>
+                  <div class="card-elevated rounded-lg p-2.5 text-center">
+                    <div class="text-[11px] text-[var(--text-muted)]">Top 10 Share</div>
+                    <div class="font-extrabold text-emerald-500 text-sm">21.35%</div>
+                    <div class="text-[10px] text-[var(--text-secondary)]">Mean: 26.29%</div>
+                  </div>
+                </div>
+
+                <!-- Strategy Recommendation -->
+                <div class="rounded-xl bg-emerald-500/5 border border-emerald-500/20 p-3 space-y-1.5 text-xs">
+                  <div class="font-bold text-emerald-600 dark:text-emerald-400 flex items-center gap-1.5">
+                    <i data-lucide="flame" class="w-3.5 h-3.5"></i> Rekomendasi Strategis Praktis:
+                  </div>
+                  <p class="text-[var(--text-secondary)] leading-relaxed">
+                    Wajib dieksekusi dengan pemasaran 360 derajat (promosi media massa, tur konser, brand endorsement premium). Jadikan lagu segmen ini sebagai jangkar utama pemikat pendengar baru pada playlist editorial unggulan Spotify Indonesia.
+                  </p>
+                  <div class="text-[11px] text-[var(--text-muted)] pt-1 border-t border-emerald-500/10">
+                    <strong>Contoh Representatif:</strong> Stephen Sanchez – Until I Found You, Tones and I – Dance Monkey, The Chainsmokers – Paris, Ernie Zakri – Masing Masing.
+                  </div>
+                </div>
+              </div>
+
+              <!-- Cluster 2: Viral Transient -->
+              <div class="card-theme rounded-2xl p-5 border-l-4 border-l-amber-500 space-y-3 hover:shadow-lg transition-shadow cursor-pointer trigger-inspector-cluster" data-cluster-id="2">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                  <div class="flex items-center gap-3">
+                    <span class="w-9 h-9 rounded-xl bg-amber-500/10 text-amber-500 font-black text-sm flex items-center justify-center">
+                      C2
+                    </span>
+                    <div>
+                      <h4 class="font-bold text-base text-[var(--text-primary)]">Klaster 2: Viral Transient</h4>
+                      <p class="text-xs text-[var(--text-secondary)]">Hits Pendek & Pendatang Baru Sesaat • Fenomena Tren</p>
+                    </div>
+                  </div>
+                  <div class="flex items-center gap-2 text-xs">
+                    <span class="px-2.5 py-1 rounded-lg bg-amber-500/10 text-amber-500 font-bold border border-amber-500/20">
+                      1,799 Lagu (46.13%)
+                    </span>
+                  </div>
+                </div>
+
+                <!-- Stats Grid -->
+                <div class="grid grid-cols-3 gap-2 py-1 text-xs">
+                  <div class="card-elevated rounded-lg p-2.5 text-center">
+                    <div class="text-[11px] text-[var(--text-muted)]">Median Weeks</div>
+                    <div class="font-extrabold text-amber-500 text-sm">2.0 Minggu</div>
+                    <div class="text-[10px] text-[var(--text-secondary)]">Mean: 3.7 mg</div>
+                  </div>
+                  <div class="card-elevated rounded-lg p-2.5 text-center">
+                    <div class="text-[11px] text-[var(--text-muted)]">Median Peak</div>
+                    <div class="font-extrabold text-amber-500 text-sm">Peringkat #140</div>
+                    <div class="text-[10px] text-[var(--text-secondary)]">Mean: #139.1</div>
+                  </div>
+                  <div class="card-elevated rounded-lg p-2.5 text-center">
+                    <div class="text-[11px] text-[var(--text-muted)]">Top 10 Share</div>
+                    <div class="font-extrabold text-amber-500 text-sm">0.00%</div>
+                    <div class="text-[10px] text-[var(--text-secondary)]">Mean: 0.00%</div>
+                  </div>
+                </div>
+
+                <!-- Strategy Recommendation -->
+                <div class="rounded-xl bg-amber-500/5 border border-amber-500/20 p-3 space-y-1.5 text-xs">
+                  <div class="font-bold text-amber-600 dark:text-amber-400 flex items-center gap-1.5">
+                    <i data-lucide="zap" class="w-3.5 h-3.5"></i> Rekomendasi Strategis Praktis:
+                  </div>
+                  <p class="text-[var(--text-secondary)] leading-relaxed">
+                    Segera rilis konten pendukung kilat (video live session, remix, sped-up/acoustic version) tepat saat lagu mulai terdeteksi naik di media sosial untuk memperpanjang siklus hidup. Bangun konversi dari sekadar 'pendengar tren' menjadi 'fans setia' komunitas artis.
+                  </p>
+                  <div class="text-[11px] text-[var(--text-muted)] pt-1 border-t border-amber-500/10">
+                    <strong>Contoh Representatif:</strong> Post Malone – Saint-Tropez, Doja Cat – Streets, ASTN – Happier Than Ever, Kharis Sopan – Jauh Ko Pergi.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===================================================================
+             TAB 4: EKSPLORASI LAGU (Interactive Tracklist)
+             =================================================================== -->
+        <section id="tab-lagu" class="tab-pane space-y-4">
+          <!-- Filter & Search Toolbar -->
+          <div class="card-theme rounded-2xl p-4 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3">
+            <!-- Search Input -->
+            <div class="relative flex-1">
+              <i data-lucide="search" class="w-4 h-4 absolute left-3.5 top-1/2 -translate-y-1/2 text-[var(--text-muted)]"></i>
+              <input 
+                type="text" 
+                id="search-input" 
+                placeholder="Cari judul lagu atau nama musisi..." 
+                class="w-full pl-10 pr-4 py-2 text-xs sm:text-sm rounded-xl bg-[var(--bg-canvas)] border border-[var(--border-color)] focus:border-emerald-500 focus:outline-none transition-colors"
+              >
+            </div>
+
+            <!-- Cluster Filter Dropdown / Pill Group -->
+            <div class="flex items-center gap-2">
+              <select id="filter-cluster-select" class="px-3 py-2 text-xs rounded-xl bg-[var(--bg-canvas)] border border-[var(--border-color)] focus:border-emerald-500 focus:outline-none text-[var(--text-primary)] cursor-pointer">
+                <option value="all">Semua Segmen Klaster</option>
+                <option value="0">Klaster 0: Moderate Catalog Gold</option>
+                <option value="1">Klaster 1: Chart Dominators</option>
+                <option value="2">Klaster 2: Viral Transient</option>
+              </select>
+
+              <!-- Sorting Selector -->
+              <select id="sort-select" class="px-3 py-2 text-xs rounded-xl bg-[var(--bg-canvas)] border border-[var(--border-color)] focus:border-emerald-500 focus:outline-none text-[var(--text-primary)] cursor-pointer">
+                <option value="weeks_desc">Weeks Tertinggi ↓</option>
+                <option value="peak_asc">Peak Terbaik (Rank 1) ↑</option>
+                <option value="top10_desc">Top 10 Share Tertinggi ↓</option>
+                <option value="title_asc">Judul (A - Z)</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Tracklist Table Container -->
+          <div class="card-theme rounded-2xl p-4 space-y-3">
+            <div class="flex items-center justify-between text-xs text-[var(--text-secondary)]">
+              <span id="track-count-indicator">Menampilkan data lagu Spotify...</span>
+              <span class="text-[11px] text-[var(--text-muted)]">* Klik salah satu baris untuk membuka profil di Inspector Panel</span>
+            </div>
+
+            <div class="overflow-x-auto rounded-xl border border-[var(--border-color)] max-h-[600px] overflow-y-auto">
+              <table class="spotify-table text-left" id="table-tracklist">
+                <thead>
+                  <tr>
+                    <th class="w-12 text-center">#</th>
+                    <th>Judul Lagu & Artis</th>
+                    <th>Segmen Klaster</th>
+                    <th class="text-right">Weeks on Chart</th>
+                    <th class="text-right">Peak Rank</th>
+                    <th class="text-right">Top 10 Share</th>
+                    <th class="text-center w-16">Inspeksi</th>
+                  </tr>
+                </thead>
+                <tbody id="tbody-tracklist">
+                  <!-- Sample / Initial Static Rows while app.js loads -->
+                  <tr data-song-id="1" class="hover:bg-[var(--bg-card-hover)] transition-colors">
+                    <td class="text-center text-[var(--text-muted)] font-mono text-xs">1</td>
+                    <td>
+                      <div class="flex items-center gap-2.5">
+                        <div class="w-8 h-8 rounded-lg bg-emerald-500/10 text-emerald-500 flex items-center justify-center font-bold text-xs">
+                          <i data-lucide="music" class="w-4 h-4"></i>
+                        </div>
+                        <div>
+                          <div class="font-bold text-xs sm:text-sm text-[var(--text-primary)]">Until I Found You</div>
+                          <div class="text-[11px] text-[var(--text-secondary)]">Stephen Sanchez</div>
+                        </div>
+                      </div>
+                    </td>
+                    <td>
+                      <span class="badge-cluster-1 text-[11px] font-bold px-2 py-0.5 rounded-full">
+                        Chart Dominators
+                      </span>
+                    </td>
+                    <td class="text-right font-mono text-xs font-semibold">63 Minggu</td>
+                    <td class="text-right font-mono text-xs font-bold text-emerald-500">#4</td>
+                    <td class="text-right font-mono text-xs font-bold">27.0%</td>
+                    <td class="text-center">
+                      <button class="p-1 rounded-lg hover:bg-emerald-500/10 text-emerald-500 transition-colors" title="Buka Detail">
+                        <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                      </button>
+                    </td>
+                  </tr>
+
+                  <tr data-song-id="2" class="hover:bg-[var(--bg-card-hover)] transition-colors">
+                    <td class="text-center text-[var(--text-muted)] font-mono text-xs">2</td>
+                    <td>
+                      <div class="flex items-center gap-2.5">
+                        <div class="w-8 h-8 rounded-lg bg-emerald-500/10 text-emerald-500 flex items-center justify-center font-bold text-xs">
+                          <i data-lucide="music" class="w-4 h-4"></i>
+                        </div>
+                        <div>
+                          <div class="font-bold text-xs sm:text-sm text-[var(--text-primary)]">Masing Masing</div>
+                          <div class="text-[11px] text-[var(--text-secondary)]">Ernie Zakri</div>
+                        </div>
+                      </div>
+                    </td>
+                    <td>
+                      <span class="badge-cluster-1 text-[11px] font-bold px-2 py-0.5 rounded-full">
+                        Chart Dominators
+                      </span>
+                    </td>
+                    <td class="text-right font-mono text-xs font-semibold">55 Minggu</td>
+                    <td class="text-right font-mono text-xs font-bold text-emerald-500">#2</td>
+                    <td class="text-right font-mono text-xs font-bold">27.3%</td>
+                    <td class="text-center">
+                      <button class="p-1 rounded-lg hover:bg-emerald-500/10 text-emerald-500 transition-colors" title="Buka Detail">
+                        <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                      </button>
+                    </td>
+                  </tr>
+
+                  <tr data-song-id="3" class="hover:bg-[var(--bg-card-hover)] transition-colors">
+                    <td class="text-center text-[var(--text-muted)] font-mono text-xs">3</td>
+                    <td>
+                      <div class="flex items-center gap-2.5">
+                        <div class="w-8 h-8 rounded-lg bg-blue-500/10 text-blue-500 flex items-center justify-center font-bold text-xs">
+                          <i data-lucide="music" class="w-4 h-4"></i>
+                        </div>
+                        <div>
+                          <div class="font-bold text-xs sm:text-sm text-[var(--text-primary)]">Attention</div>
+                          <div class="text-[11px] text-[var(--text-secondary)]">NewJeans</div>
+                        </div>
+                      </div>
+                    </td>
+                    <td>
+                      <span class="badge-cluster-0 text-[11px] font-bold px-2 py-0.5 rounded-full">
+                        Moderate Catalog Gold
+                      </span>
+                    </td>
+                    <td class="text-right font-mono text-xs font-semibold">28 Minggu</td>
+                    <td class="text-right font-mono text-xs font-bold text-blue-500">#48</td>
+                    <td class="text-right font-mono text-xs">0.0%</td>
+                    <td class="text-center">
+                      <button class="p-1 rounded-lg hover:bg-blue-500/10 text-blue-500 transition-colors" title="Buka Detail">
+                        <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                      </button>
+                    </td>
+                  </tr>
+
+                  <tr data-song-id="4" class="hover:bg-[var(--bg-card-hover)] transition-colors">
+                    <td class="text-center text-[var(--text-muted)] font-mono text-xs">4</td>
+                    <td>
+                      <div class="flex items-center gap-2.5">
+                        <div class="w-8 h-8 rounded-lg bg-amber-500/10 text-amber-500 flex items-center justify-center font-bold text-xs">
+                          <i data-lucide="music" class="w-4 h-4"></i>
+                        </div>
+                        <div>
+                          <div class="font-bold text-xs sm:text-sm text-[var(--text-primary)]">Saint-Tropez</div>
+                          <div class="text-[11px] text-[var(--text-secondary)]">Post Malone</div>
+                        </div>
+                      </div>
+                    </td>
+                    <td>
+                      <span class="badge-cluster-2 text-[11px] font-bold px-2 py-0.5 rounded-full">
+                        Viral Transient
+                      </span>
+                    </td>
+                    <td class="text-right font-mono text-xs font-semibold">3 Minggu</td>
+                    <td class="text-right font-mono text-xs font-bold text-amber-500">#139</td>
+                    <td class="text-right font-mono text-xs">0.0%</td>
+                    <td class="text-center">
+                      <button class="p-1 rounded-lg hover:bg-amber-500/10 text-amber-500 transition-colors" title="Buka Detail">
+                        <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                      </button>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <!-- Pagination Bar -->
+            <div class="flex items-center justify-between pt-2 text-xs">
+              <span id="page-info" class="text-[var(--text-secondary)]">Halaman 1 dari 78</span>
+              <div class="flex items-center gap-1.5">
+                <button id="btn-prev-page" class="px-3 py-1.5 rounded-lg border border-[var(--border-color)] bg-[var(--bg-card)] hover:bg-[var(--bg-card-hover)] transition-colors disabled:opacity-40" disabled>
+                  Sebelumnya
+                </button>
+                <button id="btn-next-page" class="px-3 py-1.5 rounded-lg border border-[var(--border-color)] bg-[var(--bg-card)] hover:bg-[var(--bg-card-hover)] transition-colors">
+                  Selanjutnya
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+      </main>
+
+      <!-- =====================================================================
+           KOLOM 3: CLUSTER & SONG INSPECTOR PANEL (lg:col-span-3 xl:col-span-3)
+           ===================================================================== -->
+      <aside class="lg:col-span-3 xl:col-span-3 flex flex-col gap-4">
+        
+        <!-- Inspector Header Card -->
+        <div class="card-theme rounded-2xl p-4 flex items-center justify-between">
+          <div class="flex items-center gap-2">
+            <div class="w-7 h-7 rounded-lg bg-emerald-500/10 text-emerald-500 flex items-center justify-center">
+              <i data-lucide="sliders-horizontal" class="w-4 h-4"></i>
+            </div>
+            <div>
+              <h3 class="font-bold text-sm">Music Inspector</h3>
+              <p class="text-[11px] text-[var(--text-secondary)]">Detail Lagu & Profil Segmen</p>
+            </div>
+          </div>
+          <span class="pulse-dot" title="Inspector Aktif"></span>
+        </div>
+
+        <!-- Dynamic Inspector Content Area (Can be swapped by JS) -->
+        <div id="inspector-container" class="card-mesh rounded-2xl p-5 flex flex-col gap-4">
+          
+          <!-- Default State: Featured Spotlight "Chart Dominators" -->
+          <div id="inspector-default-view" class="space-y-4">
+            
+            <!-- Vinyl Album Art Graphic -->
+            <div class="relative w-full aspect-square rounded-2xl overflow-hidden bg-gradient-to-tr from-emerald-950 via-slate-900 to-emerald-900 flex items-center justify-center border border-white/10 shadow-lg">
+              <div class="w-40 h-40 rounded-full border-4 border-emerald-500/20 flex items-center justify-center animate-spin-slow">
+                <div class="w-24 h-24 rounded-full bg-emerald-500/10 border-2 border-emerald-500/30 flex items-center justify-center">
+                  <i data-lucide="disc-3" class="w-12 h-12 text-emerald-400"></i>
+                </div>
+              </div>
+
+              <!-- Floating Segment Tag -->
+              <div class="absolute bottom-3 left-3 right-3 flex items-center justify-between px-3 py-1.5 rounded-xl bg-black/60 backdrop-blur-md border border-white/10 text-xs">
+                <span class="text-white font-bold flex items-center gap-1.5">
+                  <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+                  Klaster 1 Unggulan
+                </span>
+                <span class="text-emerald-400 font-extrabold">Top 6.7%</span>
+              </div>
+            </div>
+
+            <!-- Title & Info -->
+            <div>
+              <div class="text-[11px] font-bold text-emerald-600 dark:text-emerald-400 uppercase tracking-wider mb-0.5">
+                Segmen Paling Berpengaruh
+              </div>
+              <h4 id="inspector-title" class="text-lg font-black tracking-tight leading-snug">
+                Chart Dominators
+              </h4>
+              <p id="inspector-artist" class="text-xs text-[var(--text-secondary)] mt-0.5">
+                Mega Hits Penguasa Sirkulasi Tangga Lagu Indonesia
+              </p>
+            </div>
+
+            <!-- Metric Progress Bars -->
+            <div class="space-y-3 text-xs pt-1 border-t border-[var(--border-color)]">
+              <div>
+                <div class="flex justify-between font-semibold mb-1">
+                  <span class="text-[var(--text-secondary)]">Daya Tahan di Chart (Weeks)</span>
+                  <span class="text-emerald-500 font-bold" id="inspector-metric-weeks">Median 61 Mg (Tinggi)</span>
+                </div>
+                <div class="w-full bg-[var(--border-color)] h-2 rounded-full overflow-hidden">
+                  <div class="bg-emerald-500 h-full rounded-full" style="width: 85%;"></div>
+                </div>
+              </div>
+
+              <div>
+                <div class="flex justify-between font-semibold mb-1">
+                  <span class="text-[var(--text-secondary)]">Peringkat Puncak (Peak Rank)</span>
+                  <span class="text-emerald-500 font-bold" id="inspector-metric-peak">Median #2 (Elite)</span>
+                </div>
+                <div class="w-full bg-[var(--border-color)] h-2 rounded-full overflow-hidden">
+                  <div class="bg-emerald-500 h-full rounded-full" style="width: 98%;"></div>
+                </div>
+              </div>
+
+              <div>
+                <div class="flex justify-between font-semibold mb-1">
+                  <span class="text-[var(--text-secondary)]">Porsi di Peringkat Top 10</span>
+                  <span class="text-emerald-500 font-bold" id="inspector-metric-top10">21.35% (Dominan)</span>
+                </div>
+                <div class="w-full bg-[var(--border-color)] h-2 rounded-full overflow-hidden">
+                  <div class="bg-emerald-500 h-full rounded-full" style="width: 75%;"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Action Advice Card -->
+            <div class="p-3.5 rounded-xl bg-[var(--bg-card)] border border-[var(--border-color)] space-y-1.5 text-xs">
+              <div class="font-bold text-[var(--text-primary)] flex items-center gap-1.5">
+                <i data-lucide="sparkles" class="w-4 h-4 text-emerald-500"></i>
+                <span>Actionable Takeaway</span>
+              </div>
+              <p id="inspector-desc" class="text-[11px] text-[var(--text-secondary)] leading-relaxed">
+                Segmen ini adalah aset emas untuk monetisasi tingkat tinggi: tur arena, brand endorsement eksklusif, serta jangkar playlist editorial Spotify Indonesia.
+              </p>
+            </div>
+
+            <!-- Interactive Hint Prompt -->
+            <div class="text-[11px] text-center text-[var(--text-muted)] italic py-1">
+              💡 Tip: Klik salah satu baris lagu di tabel atau klik klaster untuk menginspeksi metrik lagu tersebut secara live.
+            </div>
+
+          </div>
+
+          <!-- Live Song Inspector View (Hidden by default, shown by JS when a song row is clicked) -->
+          <div id="inspector-song-view" class="hidden space-y-4">
+            <!-- Will be dynamically populated by app.js -->
+          </div>
+
+        </div>
+
+      </aside>
+
+    </div>
+
+    <!-- =======================================================================
+         BOTTOM FLOATING MINI SPOTIFY STATUS / PLAYER BAR
+         ======================================================================= -->
+    <div class="fixed bottom-0 left-0 right-0 z-40 player-bar px-4 py-2.5 flex items-center justify-between text-xs backdrop-blur-lg">
+      
+      <!-- Current Song / Audio Info -->
+      <div class="flex items-center gap-3 w-1/3">
+        <div class="w-10 h-10 rounded-lg bg-emerald-500/10 text-emerald-500 flex items-center justify-center font-bold">
+          <i data-lucide="disc" class="w-5 h-5 animate-spin-slow"></i>
+        </div>
+        <div class="truncate">
+          <div id="player-title" class="font-bold text-xs truncate">Until I Found You</div>
+          <div id="player-artist" class="text-[11px] text-[var(--text-secondary)] truncate">Stephen Sanchez • Chart Dominators</div>
+        </div>
+      </div>
+
+      <!-- Player Controls (Decorative/Simulated) -->
+      <div class="flex flex-col items-center gap-1 w-1/3">
+        <div class="flex items-center gap-3">
+          <button class="text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors">
+            <i data-lucide="shuffle" class="w-3.5 h-3.5"></i>
+          </button>
+          <button class="text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors">
+            <i data-lucide="skip-back" class="w-4 h-4"></i>
+          </button>
+          <button id="player-toggle-btn" class="w-7 h-7 rounded-full bg-emerald-500 text-black flex items-center justify-center hover:scale-105 transition-transform">
+            <i data-lucide="play" class="w-3.5 h-3.5 fill-black"></i>
+          </button>
+          <button class="text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors">
+            <i data-lucide="skip-forward" class="w-4 h-4"></i>
+          </button>
+          <button class="text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors">
+            <i data-lucide="repeat" class="w-3.5 h-3.5"></i>
+          </button>
+        </div>
+        <div class="w-full max-w-xs progress-track">
+          <div class="progress-fill" style="width: 42%;"></div>
+        </div>
+      </div>
+
+      <!-- Version & Status Info -->
+      <div class="hidden sm:flex items-center justify-end gap-3 text-[11px] text-[var(--text-secondary)] w-1/3">
+        <span class="flex items-center gap-1.5">
+          <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+          K-Means Model Calibrated
+        </span>
+        <span class="text-[var(--border-color)]">|</span>
+        <span>Spotify Indonesia Chart v1.0</span>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- =========================================================================
+       FALLBACK & INTERACTION SCRIPT (Theme toggling & Tab switching ready)
+       ========================================================================= -->
+  <script>
+    // 1. Inisialisasi Lucide Icons
+    if (typeof lucide !== 'undefined') {
+      lucide.createIcons();
+    }
+
+    // 2. Logika Toggle Dark / Light Mode
+    function initThemeToggle() {
+      const toggleBtn = document.getElementById('theme-toggle');
+      const toggleBtnMobile = document.getElementById('theme-toggle-mobile');
+      
+      function toggleTheme() {
+        const isDark = document.documentElement.classList.contains('dark');
+        if (isDark) {
+          document.documentElement.classList.remove('dark');
+          localStorage.theme = 'light';
+        } else {
+          document.documentElement.classList.add('dark');
+          localStorage.theme = 'dark';
+        }
+        if (typeof lucide !== 'undefined') {
+          lucide.createIcons();
+        }
+      }
+
+      if (toggleBtn) toggleBtn.addEventListener('click', toggleTheme);
+      if (toggleBtnMobile) toggleBtnMobile.addEventListener('click', toggleTheme);
+    }
+    initThemeToggle();
+
+    // 3. Tab Switching Fallback
+    const navButtons = document.querySelectorAll('.nav-pill');
+    const tabPanes = document.querySelectorAll('.tab-pane');
+
+    navButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const targetTab = btn.getAttribute('data-tab');
+        if (!targetTab) return;
+
+        navButtons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        tabPanes.forEach(pane => {
+          pane.classList.remove('active');
+          if (pane.id === `tab-${targetTab}`) {
+            pane.classList.add('active');
+          }
+        });
+        
+        // Refresh icons inside newly visible tab
+        if (typeof lucide !== 'undefined') {
+          lucide.createIcons();
+        }
+      });
+    });
+  </script>
+
+  <!-- Main JavaScript Logic File -->
+  <script src="js/app.js"></script>
+</body>
+</html>

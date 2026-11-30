@@ -1,0 +1,21 @@
+Algoritma,Metode_Tautan_atau_Init,Jumlah_Klaster_k,Inertia,Silhouette_Score,Davies_Bouldin_Index,Distribusi_Anggota_Klaster
+K-Means,k-means++,2,6428.82,0.4556,0.8789,C0: 1803 | C1: 2097
+K-Means,k-means++,3,3903.0,0.4856,0.709,C0: 1840 | C1: 261 | C2: 1799
+K-Means,k-means++,4,2930.72,0.4172,0.815,C0: 1024 | C1: 1287 | C2: 1359 | C3: 230
+K-Means,k-means++,5,2154.5,0.4261,0.7425,C0: 1306 | C1: 26 | C2: 1044 | C3: 1244 | C4: 280
+K-Means,k-means++,6,1803.36,0.3772,0.8115,C0: 1019 | C1: 642 | C2: 26 | C3: 1003 | C4: 267 | C5: 943
+Agglomerative,ward,2,,0.4221,0.8082,C0: 2409 | C1: 1491
+Agglomerative,ward,3,,0.467,0.6984,C0: 2178 | C1: 1491 | C2: 231
+Agglomerative,ward,4,,0.4017,0.849,C0: 231 | C1: 1491 | C2: 1318 | C3: 860
+Agglomerative,ward,5,,0.4068,0.7715,C0: 1491 | C1: 860 | C2: 1318 | C3: 27 | C4: 204
+Agglomerative,ward,6,,0.3349,0.8354,C0: 1318 | C1: 860 | C2: 729 | C3: 27 | C4: 204 | C5: 762
+Agglomerative,complete,2,,0.8132,0.2654,C0: 3889 | C1: 11
+Agglomerative,complete,3,,0.5608,0.5121,C0: 174 | C1: 11 | C2: 3715
+Agglomerative,complete,4,,0.5273,0.5717,C0: 3715 | C1: 11 | C2: 17 | C3: 157
+Agglomerative,complete,5,,0.4429,0.6635,C0: 17 | C1: 11 | C2: 1341 | C3: 157 | C4: 2374
+Agglomerative,complete,6,,0.4417,0.7596,C0: 11 | C1: 2374 | C2: 1341 | C3: 157 | C4: 11 | C5: 6
+Agglomerative,average,2,,0.7637,0.4342,C0: 27 | C1: 3873
+Agglomerative,average,3,,0.7016,0.5115,C0: 3873 | C1: 11 | C2: 16
+Agglomerative,average,4,,0.5153,0.5995,C0: 11 | C1: 3648 | C2: 16 | C3: 225
+Agglomerative,average,5,,0.5154,0.5295,C0: 3648 | C1: 225 | C2: 16 | C3: 4 | C4: 7
+Agglomerative,average,6,,0.4524,0.5944,C0: 16 | C1: 225 | C2: 1794 | C3: 4 | C4: 7 | C5: 1854

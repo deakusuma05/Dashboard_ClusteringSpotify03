@@ -1,0 +1,3901 @@
+﻿Row_Number,Artist,Title,Weeks_on_Chart,Weeks_Top10,Peak_Rank,Top10_Share,Cluster_KMeans,Cluster_Agglomerative
+1,For Revenge,Serana,237,60,1,0.25316455696202533,1,2
+2,Feby Putri,Runtuh,267,78,1,0.29213483146067415,1,2
+3,Hindia,Rumah Ke Rumah,365,19,7,0.052054794520547946,0,0
+4,Nadin Amizah,Bertaut,339,27,1,0.07964601769911504,0,0
+5,Pamungkas,Monolog,348,50,1,0.14367816091954022,1,0
+6,Tulus,Monokrom,523,0,12,0.0,0,0
+7,Raim Laode,Komang,198,45,1,0.22727272727272727,1,2
+8,Anggi Marito,Tak Segampang Itu,203,57,1,0.28078817733990147,1,2
+9,Virgoun,Selamat (Selamat Tinggal),384,0,12,0.0,0,0
+10,Last Child,Duka,281,3,10,0.010676156583629894,0,0
+11,Lyodra,Pesan Terakhir,280,56,3,0.2,1,2
+12,Juicy Luicy,Lantas,304,12,3,0.039473684210526314,0,0
+13,Nadhif Basalamah,penjaga hati,164,37,1,0.22560975609756098,1,2
+14,.Feast,Nina,118,63,1,0.5338983050847458,1,2
+15,Tulus,Hati-Hati di Jalan,247,37,1,0.14979757085020243,1,0
+16,Vierra,Seandainya,300,0,18,0.0,0,0
+17,Andra & The Backbone,Sempurna,488,0,15,0.0,0,0
+18,Batas Senja,Nanti Kita Seperti Ini,186,21,3,0.11290322580645161,0,0
+19,Hindia,Evaluasi,263,16,1,0.060836501901140684,0,0
+20,Hindia,Cincin,176,7,7,0.03977272727272727,0,0
+21,Nadhif Basalamah,bergema sampai selamanya,88,57,2,0.6477272727272727,1,2
+22,Fourtwnty,Mangu,93,25,1,0.26881720430107525,1,2
+23,Suara Kayu,Kembali Pulang,198,0,11,0.0,0,0
+24,Hindia,everything u are,90,55,2,0.6111111111111112,1,2
+25,Raim Laode,Lesung Pipi,86,45,2,0.5232558139534884,1,2
+26,Sheila On 7,Dan...,488,11,6,0.022540983606557378,0,0
+27,Tulus,Interaksi,247,3,10,0.012145748987854251,0,0
+28,Hindia,Secukupnya,368,18,1,0.04891304347826087,0,0
+29,Halstage,L,239,1,8,0.0041841004184100415,0,0
+30,One Direction,Night Changes,308,0,18,0.0,0,0
+31,Budi Doremi,Tak Kan Hilang,212,10,2,0.04716981132075472,0,0
+32,For Revenge,Jakarta Hari Ini,185,7,7,0.03783783783783784,0,0
+33,Juicy Luicy,Tampar,234,1,9,0.004273504273504274,0,0
+34,Bernadya,Satu Bulan,134,26,1,0.19402985074626866,1,2
+35,The 1975,About You,207,0,22,0.0,0,0
+36,Payung Teduh,Untuk Perempuan Yang Sedang Di Pelukan,557,0,23,0.0,0,0
+37,Pamungkas,To the Bone,341,34,1,0.09970674486803519,0,0
+38,.Feast,Tarot,99,35,1,0.35353535353535354,1,2
+39,Ghea Indrawari,Jiwa Yang Bersedih,180,26,1,0.14444444444444443,1,0
+40,Keisya Levronka,Tak Ingin Usai,231,23,1,0.09956709956709957,0,0
+41,Mahalini,Sial,144,34,1,0.2361111111111111,1,2
+42,Dudy Oris,Aku Yang Jatuh Cinta,127,23,1,0.18110236220472442,1,2
+43,Daun Jatuh,Resah Jadi Luka,312,0,13,0.0,0,0
+44,Mahalini,Sisa Rasa,226,45,3,0.19911504424778761,1,2
+45,Billie Eilish,BIRDS OF A FEATHER,130,10,3,0.07692307692307693,0,0
+46,Bernadya,Kata Mereka Ini Berlebihan,136,18,3,0.1323529411764706,1,0
+47,Adrian Khalif,Sialan,133,23,2,0.17293233082706766,1,2
+48,Mahalini,Bawa Dia Kembali,144,11,4,0.0763888888888889,0,0
+49,Lady Gaga,Die With A Smile,118,23,1,0.19491525423728814,1,2
+50,Tiara Andini,Janji Setia,243,0,13,0.0,0,0
+51,Dewa 19,Kangen,467,0,33,0.0,0,0
+52,Idgitaf,Sedia Aku Sebelum Hujan,58,25,1,0.43103448275862066,1,2
+53,eÅau,Sesi Potret,40,30,1,0.75,1,2
+54,Nadhif Basalamah,kota ini tak sama tanpamu,52,38,1,0.7307692307692307,1,2
+55,Arctic Monkeys,I Wanna Be Yours,210,0,24,0.0,0,0
+56,Nadin Amizah,Sorai,271,0,44,0.0,0,0
+57,Ruth B.,Dandelions,264,0,13,0.0,0,0
+58,Andmesh,Anugerah Terindah,105,17,1,0.1619047619047619,1,2
+59,raissa anggiani,Kau Rumahku,169,32,1,0.1893491124260355,1,2
+60,Nidji,Rahasia Hati,128,0,17,0.0,0,0
+61,Fabio Asher,Rumah Singgah,195,17,3,0.08717948717948718,0,0
+62,Yovie & Nuno,Tanpa Cinta,214,0,38,0.0,0,0
+63,Nadin Amizah,Semua Aku Dirayakan,172,0,11,0.0,0,0
+64,d4vd,Here With Me,166,28,2,0.1686746987951807,1,2
+65,Virgoun,Surat Cinta Untuk Starla,221,0,38,0.0,0,0
+66,Bruno Mars,It Will Rain,248,5,4,0.020161290322580645,0,0
+67,For Revenge,Penyangkalan,119,0,15,0.0,0,0
+68,Aziz Hedra,Somebody's Pleasure,140,28,5,0.2,1,2
+69,Mahen,Pura Pura Lupa,255,20,1,0.0784313725490196,0,0
+70,Sal Priadi,Gala bunga matahari,127,14,1,0.11023622047244094,0,0
+71,Djo,End of Beginning,143,17,1,0.11888111888111888,1,0
+72,Nadin Amizah,Rayuan Perempuan Gila,169,14,4,0.08284023668639054,0,0
+73,The Walters,I Love You So,211,19,3,0.09004739336492891,0,0
+74,James Arthur,Car's Outside,165,3,9,0.01818181818181818,0,0
+75,The Lantis,Bunga Maaf,103,16,2,0.1553398058252427,1,2
+76,Olivia Rodrigo,happier,241,15,1,0.06224066390041494,0,0
+77,Awdella,Tertawan Hati,143,29,3,0.20279720279720279,1,2
+78,NIKI,You'll Be in My Heart - Spotify Singles,90,19,1,0.2111111111111111,1,2
+79,The Weeknd,One Of The Girls,141,13,3,0.09219858156028368,0,0
+80,Bruno Mars,When I Was Your Man,227,0,29,0.0,0,0
+81,Piche Kota,Bahagia Lagi,48,29,2,0.6041666666666666,1,2
+82,Rio Clappy,Bunga Abadi,120,12,6,0.1,0,0
+83,New West,Those Eyes,176,13,9,0.07386363636363637,0,0
+84,Raim Laode,Bersenja Gurau,53,43,3,0.8113207547169812,1,2
+85,James Arthur,Rewrite The Stars,187,9,8,0.0481283422459893,0,0
+86,Tiara Andini,Usai,146,2,10,0.0136986301369863,0,0
+87,Henry Moodie,drunk text,102,24,1,0.23529411764705882,1,2
+88,Dewa 19,Aku Milikmu,153,0,18,0.0,0,0
+89,Bernadya,Apa Mungkin,151,11,5,0.0728476821192053,0,0
+90,Lord Huron,The Night We Met,166,0,35,0.0,0,0
+91,Noah,Separuh Aku,173,3,7,0.017341040462427744,0,0
+92,Silet Open Up,TABOLA BALE,66,25,1,0.3787878787878788,1,2
+93,Ariana Grande,we can't be friends (wait for your love),130,12,2,0.09230769230769231,0,0
+94,Pamungkas,Kenangan Manis,306,0,12,0.0,0,0
+95,Sal Priadi,Kita usahakan rumah itu,95,0,18,0.0,0,0
+96,Sal Priadi,Ada titik-titik di ujung doa,47,22,1,0.46808510638297873,1,2
+97,Misellia,Akhir Tak Bahagia,202,1,10,0.0049504950495049506,0,0
+98,Ifan Seventeen,Jangan Paksa Rindu - Beda,44,27,1,0.6136363636363636,1,2
+99,Kahitna,Soulmate,157,0,13,0.0,0,0
+100,Raim Laode,Iqro',38,31,1,0.8157894736842105,1,2
+101,Pendarra,Kukira Kau Rumah,247,4,4,0.016194331983805668,0,0
+102,Billie Eilish,WILDFLOWER,109,0,19,0.0,0,0
+103,SZA,Kill Bill,117,21,1,0.1794871794871795,1,2
+104,Bernadya,"Untungnya, Hidup Harus Tetap Berjalan",75,19,3,0.25333333333333335,1,2
+105,.Feast,"o,Tuan",97,6,8,0.061855670103092786,0,0
+106,Bruno Mars,Talking to the Moon,254,0,14,0.0,0,0
+107,Halstage,terima kasih,180,0,50,0.0,0,0
+108,Dhruv,double take,194,16,3,0.08247422680412371,0,0
+109,Sal Priadi,Amin Paling Serius,253,0,20,0.0,0,0
+110,Lyodra,Tak Dianggap,107,16,2,0.14953271028037382,1,2
+111,Hindia,Kita Ke Sana,125,0,47,0.0,0,0
+112,Tulus,Langit Abu-Abu,301,0,32,0.0,0,0
+113,Last Child,Seluruh Nafas Ini,175,0,56,0.0,0,0
+114,Perunggu,33x,66,0,14,0.0,0,0
+115,Mahalini,Mati-Matian,94,17,2,0.18085106382978725,1,2
+116,sombr,back to friends,81,0,11,0.0,0,0
+117,Bruno Mars,Just the Way You Are,198,0,50,0.0,0,0
+118,Seventeen,Untuk Mencintaimu,172,0,34,0.0,0,0
+119,Tenxi,Garam & Madu (Sakit Dadaku),66,16,1,0.24242424242424243,1,2
+120,Rony Parulian,Tak Ada Ujungnya,95,8,4,0.08421052631578947,0,0
+121,Sheila On 7,Bila Kau Tak Disampingku,90,5,7,0.05555555555555555,0,0
+122,Pamungkas,Risalah Hati,208,0,63,0.0,0,0
+123,Gigi Perez,Sailor Song,95,0,25,0.0,0,0
+124,Barasuara,Terbuang Dalam Waktu,72,0,11,0.0,0,0
+125,Maroon 5,Payphone,207,0,65,0.0,0,0
+126,Coldplay,Yellow,231,1,9,0.004329004329004329,0,0
+127,Fourtwnty,Hitam Putih,319,4,7,0.012539184952978056,0,0
+128,James Arthur,Say You Won't Let Go,409,22,2,0.05378973105134474,0,0
+129,NIKI,Backburner,135,0,19,0.0,0,0
+130,Nidji,Hapus Aku,133,2,8,0.015037593984962405,0,0
+131,Miley Cyrus,Angels Like You,83,21,3,0.25301204819277107,1,2
+132,Element,Rahasia Hati,140,2,8,0.014285714285714285,0,0
+133,Seventeen,Tanpa Pesan Terakhir,111,13,2,0.11711711711711711,0,0
+134,Last Child,Sekuat Hatimu,117,0,15,0.0,0,0
+135,Tiara Andini,Merasa Indah,150,18,1,0.12,1,0
+136,Justin Bieber,Ghost,164,19,1,0.11585365853658537,1,0
+137,Ari Lasso,Cinta Terakhir,129,0,65,0.0,0,0
+138,Yura Yunita,Tutur Batin,172,0,16,0.0,0,0
+139,Tulus,Teh Hijau,22,21,1,0.9545454545454546,1,2
+140,The Script,The Man Who Can't Be Moved,205,0,33,0.0,0,0
+141,Juicy Luicy,Lampu Kuning,93,0,16,0.0,0,0
+142,Mahalini,Bohongi Hati,128,0,32,0.0,0,0
+143,One Direction,Right Now,118,0,13,0.0,0,0
+144,Madison Beer,Reckless,183,12,6,0.06557377049180328,0,0
+145,Raim Laode,Dunia Yang Nanti,28,21,2,0.75,1,2
+146,Vionita,"Dia Masa Lalumu, Aku Masa Depanmu",112,5,6,0.044642857142857144,0,0
+147,Kahitna,Titik Nadir,61,13,5,0.21311475409836064,1,2
+148,Ed Sheeran,Photograph,359,0,51,0.0,0,0
+149,Last Child,Diary Depresiku,149,0,40,0.0,0,0
+150,NIKI,Take A Chance With Me,112,4,8,0.03571428571428571,0,0
+151,SAMSONS,Kenangan Terindah,332,0,63,0.0,0,0
+152,Mahalini,Melawan Restu,165,5,9,0.030303030303030304,0,0
+153,For Revenge,Sadrah,103,0,48,0.0,0,0
+154,Perunggu,Ini Abadi,43,23,5,0.5348837209302325,1,2
+155,Mitski,My Love Mine All Mine,96,18,4,0.1875,1,2
+156,Olivia Rodrigo,traitor,181,4,8,0.022099447513812154,0,0
+157,Tulus,Jatuh Suka,75,15,5,0.2,1,2
+158,Sal Priadi,Mesra-mesraannya kecil-kecilan dulu,146,0,60,0.0,0,0
+159,Kerispatih,Tapi Bukan Aku,112,0,55,0.0,0,0
+160,Aku Jeje,Lihat Kebunku (Taman Bunga),61,0,11,0.0,0,0
+161,Hivi!,Remaja,355,0,21,0.0,0,0
+162,Yura Yunita,Cinta Dan Rahasia,437,0,47,0.0,0,0
+163,yung kai,blue,51,18,3,0.35294117647058826,1,2
+164,Anggis Devaki,Dirimu Yang Dulu,55,6,7,0.10909090909090909,0,0
+165,Taylor Swift,Cruel Summer,87,3,8,0.034482758620689655,0,0
+166,Arash Buana,if u could see me cryin' in my room,211,0,19,0.0,0,0
+167,GANGGA,Blue Jeans,151,20,2,0.13245033112582782,1,0
+168,Geisha,Karena Kamu,92,13,2,0.14130434782608695,1,0
+169,Ernie Zakri,Masing Masing,55,15,2,0.2727272727272727,1,2
+170,Virgoun,Saat Kau Telah Mengerti,95,6,10,0.06315789473684211,0,0
+171,SAMSONS,Di Ujung Jalan,72,0,24,0.0,0,0
+172,Naykilla,Kasih Aba Aba,50,2,10,0.04,0,0
+173,Juicy Luicy,Tanpa Tergesa,221,2,9,0.00904977375565611,0,0
+174,Conan Gray,Heather,200,11,5,0.055,0,0
+175,Toton Caribo,Ngapain Repot,53,8,6,0.1509433962264151,1,2
+176,NaFF,Kau Masih Kekasihku,95,0,40,0.0,0,0
+177,One Direction,18,127,0,27,0.0,0,0
+178,NDX A.K.A.,Nemen - Hiphop Dangdut Version,100,0,19,0.0,0,0
+179,Dygta,Tapi Tahukah Kamu?,77,9,4,0.11688311688311688,0,0
+180,Aruma,Muak,74,12,3,0.16216216216216217,1,2
+181,Hindia,Membasuh,177,0,27,0.0,0,0
+182,The Goo Goo Dolls,Iris,162,0,73,0.0,0,0
+183,Hivi!,Pelangi,345,0,27,0.0,0,0
+184,Soegi Bornean,Asmalibrasi,81,19,2,0.2345679012345679,1,2
+185,Yovie & Nuno,Menjaga Hati,136,0,87,0.0,0,0
+186,Afgan,Bawalah Cintaku,140,0,57,0.0,0,0
+187,Vierra,Rasa ini,112,0,74,0.0,0,0
+188,H.E.R.,Best Part,316,16,5,0.05063291139240506,0,0
+189,Bruno Mars,Locked out of Heaven,100,0,52,0.0,0,0
+190,Keane,Somewhere Only We Know,183,0,51,0.0,0,0
+191,Marcell,Takkan Terganti,298,0,50,0.0,0,0
+192,Jamie Miller,Here's Your Perfect,133,27,1,0.20300751879699247,1,2
+193,Katy Perry,The One That Got Away,42,0,12,0.0,0,0
+194,NDX A.K.A.,Kelingan Mantan,126,0,82,0.0,0,0
+195,Batas Senja,Kita Usahakan Lagi,71,3,8,0.04225352112676056,0,0
+196,Bernadya,Kini Mereka Tahu,53,11,7,0.20754716981132076,1,2
+197,Dendi Nata,Abadi - Indo Version,98,0,81,0.0,0,0
+198,Budi Doremi,Mesin Waktu,134,0,24,0.0,0,0
+199,Bernadya,Lama-Lama,53,9,4,0.16981132075471697,1,2
+200,Tenxi,mejikuhibiniu,45,4,7,0.08888888888888889,0,0
+201,Tiara Andini,Cintanya Aku,85,0,11,0.0,0,0
+202,Ed Sheeran,Perfect,276,28,2,0.10144927536231885,0,0
+203,Rizky Febian,Hingga Tua Bersama,100,14,8,0.14,1,0
+204,Tulus,Diri,119,6,3,0.05042016806722689,0,0
+205,Utopia,Hujan,78,0,60,0.0,0,0
+206,Meiska,Hilang Tanpa Bilang,119,0,77,0.0,0,0
+207,Harry Styles,As It Was,92,12,3,0.13043478260869565,1,0
+208,Dewa 19,Separuh Nafas,102,0,31,0.0,0,0
+209,Idgitaf,Satu-Satu,66,9,4,0.13636363636363635,1,2
+210,The Weeknd,Starboy,124,11,7,0.08870967741935484,0,0
+211,Nadin Amizah,Taruh,90,0,58,0.0,0,0
+212,Rizky Febian,Alamak,50,6,1,0.12,0,0
+213,Mahalini,Kisah Sempurna,76,19,4,0.25,1,2
+214,Yura Yunita,Dunia Tipu-Tipu,95,9,4,0.09473684210526316,0,0
+215,Hindia,semua lagu cinta terdengar sama,60,0,18,0.0,0,0
+216,Vierra,Terlalu Lama,84,0,71,0.0,0,0
+217,Maudy Ayunda,Perahu Kertas,117,0,73,0.0,0,0
+218,Pamungkas,One Only,187,16,6,0.0855614973262032,0,0
+219,Nadin Amizah,Di Akhir Perang,68,0,50,0.0,0,0
+220,Yovie & Nuno,Sampai Akhir Waktu,98,0,106,0.0,0,0
+221,Fabio Asher,Tanpa Rasa Bersalah,76,7,5,0.09210526315789473,0,0
+222,Kerispatih,Mengenangmu,87,0,75,0.0,0,0
+223,NIKI,La La Lost You - Acoustic Version,183,0,33,0.0,0,0
+224,Bruno Mars,Risk It All,39,6,9,0.15384615384615385,1,2
+225,Fabio Asher,Bertahan Terluka,90,16,2,0.17777777777777778,1,2
+226,Andmesh,Cinta Luar Biasa,178,34,3,0.19101123595505617,1,2
+227,SZA,Nobody Gets Me,80,0,14,0.0,0,0
+228,Backstreet Boys,Shape of My Heart,38,0,17,0.0,0,0
+229,Neck Deep,Wish You Were Here,129,0,29,0.0,0,0
+230,Hindia,"Berdansalah, Karir Ini Tak Ada Artinya",82,0,83,0.0,0,0
+231,Natasya Sabella,Menerima Luka,48,0,18,0.0,0,0
+232,Nuca,"Masa ini, Nanti, dan Masa Indah Lainnya",39,0,25,0.0,0,0
+233,Yovie Widianto,Kasih Putih,60,0,33,0.0,0,0
+234,Arsy Widianto,Masih Hatiku,57,7,5,0.12280701754385964,0,0
+235,Cigarettes After Sex,Apocalypse,122,0,92,0.0,0,0
+236,Kendis,ours to keep,57,0,14,0.0,0,0
+237,Dongker,Disarankan di Bandung,51,0,28,0.0,0,0
+238,Joji,Glimpse of Us,65,14,1,0.2153846153846154,1,2
+239,Juan Reza,PICA PICA,42,0,12,0.0,0,0
+240,Faris Adam,Stecu Stecu,36,7,2,0.19444444444444445,1,2
+241,Pamungkas,I Love You but I'm Letting Go,212,0,19,0.0,0,0
+242,Banda Neira,Sampai Jadi Debu (Menampilkan Gardika Gigih),255,0,63,0.0,0,0
+243,Lyodra,Sang Dewi,61,15,1,0.2459016393442623,1,2
+244,Aan Story,Trauma,51,5,7,0.09803921568627451,0,0
+245,Troye Sivan,Angel Baby,96,14,2,0.14583333333333334,1,0
+246,NIKI,lowkey,214,0,13,0.0,0,0
+247,Tulus,Labirin,205,3,7,0.014634146341463415,0,0
+248,Yovie Widianto,Menyesal,71,0,13,0.0,0,0
+249,Fiersa Besari,Waktu Yang Salah,180,27,2,0.15,1,0
+250,Taylor Swift,august,92,0,22,0.0,0,0
+251,Pamungkas,Berapa Kali Kita Akan Saling Memaafkan,32,0,15,0.0,0,0
+252,The Weeknd,Die For You,121,0,75,0.0,0,0
+253,Astrid,Terpukau,33,0,13,0.0,0,0
+254,Fiersa Besari,Garis Terdepan,245,0,41,0.0,0,0
+255,Rony Parulian,Sepenuh Hati,51,7,7,0.13725490196078433,1,2
+256,Sheila On 7,Kita,74,0,70,0.0,0,0
+257,Nyoman Paul,Tunggu Apa Lagi,38,3,7,0.07894736842105263,0,0
+258,SIENNA SPIRO,Die On This Hill,50,0,11,0.0,0,0
+259,Sal Priadi,Mencintaimu,74,0,68,0.0,0,0
+260,Justin Bieber,Beauty And A Beat,36,0,11,0.0,0,0
+261,Reality Club,Anything You Want,99,0,23,0.0,0,0
+262,NDX A.K.A.,Tresno Tekan Mati New Version - Remastered 2023,48,1,9,0.020833333333333332,0,0
+263,Element,Rahasia Hati - Remastered 2023,73,0,73,0.0,0,0
+264,NaFF,Kenanglah Aku,94,0,54,0.0,0,0
+265,Tulus,Pamit,313,0,17,0.0,0,0
+266,Nabila Taqiyyah,Ku Ingin Pisah,58,0,14,0.0,0,0
+267,Daniel Caesar,Always,71,0,14,0.0,0,0
+268,Donne Maula,Bercinta Lewat Kata - OST Jatuh Cinta Seperti di Film-Film,37,13,5,0.35135135135135137,1,2
+269,Stephen Sanchez,Until I Found You,79,3,9,0.0379746835443038,0,0
+270,Feby Putri,Halu,173,18,2,0.10404624277456648,0,0
+271,Bruno Mars,That's What I Like,206,16,3,0.07766990291262135,0,0
+272,Cigarettes After Sex,Cry,72,0,89,0.0,0,0
+273,Meiska,Keras Kepala,45,0,30,0.0,0,0
+274,Nadin Amizah,Beranjak Dewasa,102,0,33,0.0,0,0
+275,Coldplay,Fix You,169,0,59,0.0,0,0
+276,Feby Putri,Usik,111,0,114,0.0,0,0
+277,Andmesh,Andaikan Kau Datang,65,4,7,0.06153846153846154,0,0
+278,Sheila On 7,Hari Bersamanya,80,0,75,0.0,0,0
+279,Jaz,Bersamamu,41,14,3,0.34146341463414637,1,2
+280,Kaleb J,It's Only Me - Studio Version,76,22,1,0.2894736842105263,1,2
+281,MikkyZia,Aku Dah Lupa,34,6,1,0.17647058823529413,1,2
+282,FIFTY FIFTY,Cupid - Twin Ver.,41,11,4,0.2682926829268293,1,2
+283,Gracie Abrams,Thatâs So True,51,0,29,0.0,0,0
+284,Alan Walker,Not You,41,10,4,0.24390243902439024,1,2
+285,Stephen Sanchez,Until I Found You,63,17,4,0.2698412698412698,1,2
+286,Lewis Capaldi,Someone You Loved,146,42,4,0.2876712328767123,1,2
+287,Kaleb J,Kebutuhan Hati,81,0,74,0.0,0,0
+288,Tiara Andini,Kupu - Kupu,42,9,2,0.21428571428571427,1,2
+289,.Feast,Peradaban,96,0,35,0.0,0,0
+290,ROSÃ,APT.,29,7,1,0.2413793103448276,1,2
+291,Jung Kook,Seven,41,12,2,0.2926829268292683,1,2
+292,Shawn Mendes,Treat You Better,129,16,3,0.12403100775193798,1,0
+293,Cup of Joe,Multo,56,0,58,0.0,0,0
+294,SZA,Saturn,55,2,9,0.03636363636363636,0,0
+295,Glenn Fredly,Januari,144,1,7,0.006944444444444444,0,0
+296,Seafret,Atlantis,91,0,37,0.0,0,0
+297,One Direction,Strong,89,0,66,0.0,0,0
+298,Rebellion Rose,"Aku, Kamu Dan Samudra",83,0,109,0.0,0,0
+299,Rombongan Bodonk Koplo,Calon Mantu Idaman,36,2,10,0.05555555555555555,0,0
+300,Juicy Luicy,Tak Di Tanganku,47,0,34,0.0,0,0
+301,yuji,Old Love,56,0,15,0.0,0,0
+302,Marcell,Firasat,51,0,53,0.0,0,0
+303,Naykilla,SO ASU,42,0,27,0.0,0,0
+304,Rex Orange County,THE SHADE,69,7,5,0.10144927536231885,0,0
+305,Yovie Widianto,Terlalu Cinta,36,0,13,0.0,0,0
+306,Lyodra,Ego,70,0,40,0.0,0,0
+307,Maroon 5,Memories,120,23,1,0.19166666666666668,1,2
+308,Khifnu,Merindumu lagi,44,0,39,0.0,0,0
+309,Last Child,Bernafas Tanpamu,71,0,67,0.0,0,0
+310,Justin Bieber,Favorite Girl,72,2,5,0.027777777777777776,0,0
+311,Payung Teduh,Akad,177,17,1,0.096045197740113,0,0
+312,Lana Del Rey,Cinnamon Girl,65,0,118,0.0,0,0
+313,Daniel Caesar,Who Knows,54,0,59,0.0,0,0
+314,John Mayer,You're Gonna Live Forever in Me,107,0,29,0.0,0,0
+315,Mario G klau,Semata Karenamu,44,11,2,0.25,1,2
+316,Lyodra,Tak Selalu Memiliki - Ipar Adalah Maut Original Soundtrack,43,2,9,0.046511627906976744,0,0
+317,Adele,Easy On Me,78,20,1,0.2564102564102564,1,2
+318,Afgan,Jodoh Pasti Bertemu,60,0,73,0.0,0,0
+319,Afgan,Ku Dengannya Kau Dengan Dia,86,0,70,0.0,0,0
+320,James Arthur,A Thousand Years,48,0,17,0.0,0,0
+321,Ariana Grande,Stuck with U,136,21,2,0.15441176470588236,1,2
+322,Katy Perry,Wide Awake,51,0,16,0.0,0,0
+323,Sheila On 7,Seberapa Pantas,209,0,48,0.0,0,0
+324,Ghea Indrawari,1000X,34,0,33,0.0,0,0
+325,Sezairi,It's You,78,18,3,0.23076923076923078,1,2
+326,Aziz Hedra,Somebody's Pleasure (Extended Version),42,0,15,0.0,0,0
+327,Benson Boone,In The Stars,61,0,42,0.0,0,0
+328,Ziva Magnolya,Pilihan Yang Terbaik,59,2,9,0.03389830508474576,0,0
+329,Stacey Ryan,Fall In Love Alone,45,9,3,0.2,1,2
+330,The Kid LAROI,Stay,80,14,1,0.175,1,2
+331,HONNE,Location Unknown â - Brooklyn Session,156,16,2,0.10256410256410256,0,0
+332,NIKI,Every Summertime,80,11,1,0.1375,1,0
+333,Raim Laode,Menari-nari,26,0,12,0.0,0,0
+334,Naif,Benci Untuk Mencinta,109,0,49,0.0,0,0
+335,Skinnyfabs,happy,164,0,12,0.0,0,0
+336,Idgitaf,"Berakhir di Aku - Original Soundtrack From ""Home Sweet Loan""",51,0,25,0.0,0,0
+337,Justin Bieber,That Should Be Me,35,0,13,0.0,0,0
+338,Yovie Widianto,Adu Rayu,150,15,3,0.1,0,0
+339,Troye Sivan,Strawberries & Cigarettes,153,0,19,0.0,0,0
+340,Ecko Show,Orang Baru Lebe Gacor,23,8,6,0.34782608695652173,1,2
+341,Lyodra,Teganya Kau,45,0,46,0.0,0,0
+342,Ziva Magnolya,Cukup,57,0,91,0.0,0,0
+343,Stephanie Poetri,I Love You 3000,125,23,2,0.184,1,2
+344,keshi,LIMBO,36,0,12,0.0,0,0
+345,Salma Salsabil,Bunga Hati,36,5,3,0.1388888888888889,1,2
+346,Taylor Swift,Blank Space,71,0,67,0.0,0,0
+347,Judika,Bagaimana Kalau Aku Tidak Baik Baik Saja,81,3,7,0.037037037037037035,0,0
+348,Idgitaf,Takut,79,8,4,0.10126582278481013,0,0
+349,Ardhito Pramono,I Just Couldn't Save You Tonight,122,9,8,0.07377049180327869,0,0
+350,Ricky Montgomery,Line Without a Hook,103,0,37,0.0,0,0
+351,Guyon Waton,Sanes,62,0,56,0.0,0,0
+352,Lavora,Rasah Bali,77,0,107,0.0,0,0
+353,Afgan,Bukan Cinta Biasa,79,0,129,0.0,0,0
+354,Tenxi,Bintang 5,31,0,23,0.0,0,0
+355,Guyon Waton,Pelanggaran,59,0,69,0.0,0,0
+356,Shawn Mendes,SeÃ±orita,91,26,1,0.2857142857142857,1,2
+357,Radiohead,Let Down,53,0,84,0.0,0,0
+358,Fourtwnty,Aku Tenang,198,0,29,0.0,0,0
+359,Bruno Mars,Versace on the Floor,184,11,6,0.059782608695652176,0,0
+360,Jin,Donât Say You Love Me,43,0,49,0.0,0,0
+361,Taylor Swift,Enchanted,103,0,63,0.0,0,0
+362,Seventeen,Yang Tlah Merelakanmu,50,0,24,0.0,0,0
+363,Ariana Grande,intro (end of the world),36,6,5,0.16666666666666666,1,2
+364,Chrisye,Andai Aku Bisa,65,0,54,0.0,0,0
+365,Anne-Marie,2002,191,40,1,0.2094240837696335,1,2
+366,Mahalini,Aku Yang Salah,125,0,33,0.0,0,0
+367,Olivia Rodrigo,drop dead,31,0,35,0.0,0,0
+368,Pink Sweat$,At My Worst,91,21,1,0.23076923076923078,1,2
+369,Virgoun,Orang Yang Sama,130,0,98,0.0,0,0
+370,Overnight,Kita Lewati Berdua,16,8,5,0.5,1,2
+371,Jogja Hip Hop Foundation,Cintamu Sepahit Topi Miring,35,6,3,0.17142857142857143,1,2
+372,Tulus,Sewindu,148,0,78,0.0,0,0
+373,NewJeans,Ditto,36,9,2,0.25,1,2
+374,Budi Doremi,123456,39,0,28,0.0,0,0
+375,Charlie Puth,Cheating on You,92,8,6,0.08695652173913043,0,0
+376,Fourtwnty,"Zona Nyaman (From ""Filosofi Kopi 2: Ben & Jody"")",159,6,6,0.03773584905660377,0,0
+377,Budi Doremi,Tolong,115,22,3,0.19130434782608696,1,2
+378,Arctic Monkeys,No. 1 Party Anthem,47,0,63,0.0,0,0
+379,NewJeans,OMG,37,4,9,0.10810810810810811,0,0
+380,Virgoun,Bukti,85,0,117,0.0,0,0
+381,Fiersa Besari,Celengan Rindu,158,3,7,0.0189873417721519,0,0
+382,Budi Doremi,Melukis Senja,81,28,1,0.345679012345679,1,2
+383,JKT48,Rapsodi,83,0,32,0.0,0,0
+384,Conan Gray,The Cut That Always Bleeds,50,0,85,0.0,0,0
+385,BTS,Boy With Luv,128,14,1,0.109375,0,0
+386,JVKE,golden hour,61,0,33,0.0,0,0
+387,Denny Caknan,Negoro Angin,34,0,26,0.0,0,0
+388,Lewis Capaldi,Before You Go,117,20,3,0.17094017094017094,1,2
+389,Sal Priadi,Foto kita blur,24,0,25,0.0,0,0
+390,Jeremy Zucker,comethru,135,12,6,0.08888888888888889,0,0
+391,Tiara Andini,Maafkan Aku #terlanjurmencinta,100,18,1,0.18,1,2
+392,Nadhif Basalamah,kota ini tak sama tanpamu,28,0,16,0.0,0,0
+393,Lauv,I Like Me Better,258,0,19,0.0,0,0
+394,Glass Animals,Heat Waves,73,8,3,0.1095890410958904,0,0
+395,Mahalini,Sampai Menutup Mata,24,0,11,0.0,0,0
+396,Akbar Chalay,Astaga Bercanda,21,0,18,0.0,0,0
+397,Olivia Rodrigo,drivers license,92,9,4,0.09782608695652174,0,0
+398,BTS,Dynamite,81,19,1,0.2345679012345679,1,2
+399,Fiersa Besari,"Pelukku Untuk Pelikmu - OST Imperfect: Karier, Cinta, & Timbangan",122,3,9,0.02459016393442623,0,0
+400,Adhitia Sofyan,Sesuatu Di Jogja,189,0,28,0.0,0,0
+401,TheOvertunes,I Still Love You,202,0,36,0.0,0,0
+402,Acha Septriasa,My Heart,44,0,71,0.0,0,0
+403,Naykilla,MMG (My Mine Gueh),21,0,17,0.0,0,0
+404,Gloria Jessica,Terbelah Jadi Dua,15,7,5,0.4666666666666667,1,2
+405,Judika,Tenang,35,0,45,0.0,0,0
+406,OMWAWES,Dumes,47,0,46,0.0,0,0
+407,Taylor Swift,The Fate of Ophelia,38,0,46,0.0,0,0
+408,Olivia Rodrigo,deja vu,96,6,5,0.0625,0,0
+409,James Arthur,Can I Be Him,80,0,94,0.0,0,0
+410,Rizky Febian,Terlukis Indah,81,0,27,0.0,0,0
+411,Rony Parulian,Angin Rindu,40,0,66,0.0,0,0
+412,NDX A.K.A.,Ngertenono Ati - NDX A.K.A. Version,41,0,55,0.0,0,0
+413,SZA,Snooze,58,0,68,0.0,0,0
+414,Charlie Puth,Left and Right (Feat. Jung Kook of BTS),52,8,5,0.15384615384615385,1,2
+415,Ravyn Lenae,Love Me Not,42,0,90,0.0,0,0
+416,Tiara Andini,Tega,44,0,23,0.0,0,0
+417,Andmesh,Hanya Rindu,90,24,3,0.26666666666666666,1,2
+418,The Rain,Terlatih Patah Hati,91,0,111,0.0,0,0
+419,GIVÄON,Heartbreak Anniversary,83,14,1,0.1686746987951807,1,2
+420,Perunggu,Gemilang,35,0,80,0.0,0,0
+421,Fiersa Besari,April,165,0,19,0.0,0,0
+422,Judika,Jikalau Kau Cinta,128,0,54,0.0,0,0
+423,TheOvertunes,Bicara,152,0,11,0.0,0,0
+424,Katy Perry,Unconditionally,91,0,32,0.0,0,0
+425,Ziva Magnolya,Peri Cintaku,49,8,3,0.16326530612244897,1,2
+426,Dewa,Pupus,45,0,102,0.0,0,0
+427,Hivi!,Mata Ke Hati (Acoustic Version),167,0,21,0.0,0,0
+428,MALIQ & D'Essentials,Pilihanku,57,0,79,0.0,0,0
+429,The Weeknd,Die For You,31,0,11,0.0,0,0
+430,Kapthenpurek,Kaka Main Salah,31,0,39,0.0,0,0
+431,Alan Walker,On My Way,62,22,1,0.3548387096774194,1,2
+432,Tate McRae,greedy,33,0,40,0.0,0,0
+433,Ari Lasso,Hampa,215,0,78,0.0,0,0
+434,Barsena Bestandhi,"Ruang Baru (From ""My Annoying Brother"")",37,0,95,0.0,0,0
+435,Ardhito Pramono,bitterlove,139,0,27,0.0,0,0
+436,Andmesh,Jangan Rubah Takdirku,173,0,53,0.0,0,0
+437,Bleachers,"Merry Christmas, Please Don't Call",22,0,33,0.0,0,0
+438,Paul Partohap,P.S. I LOVE YOU,52,0,39,0.0,0,0
+439,Bernadya,"Sialnya, Hidup Harus Tetap Berjalan",23,0,15,0.0,0,0
+440,Halsey,Without Me,127,21,4,0.16535433070866143,1,2
+441,Kaleb J,Now I Know,80,2,10,0.025,0,0
+442,Sabrina Carpenter,Espresso,29,0,29,0.0,0,0
+443,Fourtwnty,Fana Merah Jambu,206,0,26,0.0,0,0
+444,Ali Gatie,It's You,106,10,5,0.09433962264150944,0,0
+445,Calum Scott,You Are The Reason,158,19,3,0.12025316455696203,1,0
+446,Mawar de Jongh,Lebih Dari Egoku,76,17,4,0.2236842105263158,1,2
+447,Anneth,Mungkin Hari Ini Esok Atau Nanti,71,17,3,0.23943661971830985,1,2
+448,Akbar Chalay,Ngga Dulu,22,0,19,0.0,0,0
+449,Taylor Swift,Anti-Hero,44,2,6,0.045454545454545456,0,0
+450,Ed Sheeran,I Don't Care,68,22,2,0.3235294117647059,1,2
+451,Bilal Indrajaya,Niscaya,26,0,23,0.0,0,0
+452,NIKI,Oceans & Engines,49,0,38,0.0,0,0
+453,Idgitaf,Terpikat Senyummu,88,0,96,0.0,0,0
+454,Taylor Swift,Style,42,0,64,0.0,0,0
+455,Adrian Khalif,2001x,25,0,24,0.0,0,0
+456,The Lantis,Lampu Merah,29,0,15,0.0,0,0
+457,Diskoria,C.H.R.I.S.Y.E.,86,0,24,0.0,0,0
+458,NewJeans,Super Shy,27,0,12,0.0,0,0
+459,Sabrina Carpenter,Nonsense,45,0,52,0.0,0,0
+460,Arsy Widianto,Bahaya,74,6,7,0.08108108108108109,0,0
+461,Alan Walker,Lily,77,20,2,0.2597402597402597,1,2
+462,Ardhito Pramono,Sudah - Story of Kale - Original Motion Picture Soundtrack,86,5,2,0.05813953488372093,0,0
+463,Diego Gonzalez,You & I,37,0,45,0.0,0,0
+464,My Chemical Romance,Disenchanted,37,0,45,0.0,0,0
+465,Boyz II Men,On Bended Knee,28,0,35,0.0,0,0
+466,Olivia Rodrigo,the cure,22,0,16,0.0,0,0
+467,Billie Eilish,Happier Than Ever,63,3,9,0.047619047619047616,0,0
+468,NIKI,High School in Jakarta,34,4,2,0.11764705882352941,0,0
+469,Stand Here Alone,Wanita Masih Banyak,38,0,103,0.0,0,0
+470,Rex Orange County,Best Friend,200,0,59,0.0,0,0
+471,Rosa Linn,SNAP,45,0,19,0.0,0,0
+472,James Arthur,Car's Outside - Sped Up Version,41,0,67,0.0,0,0
+473,Sal Priadi,I'd like to watch you sleeping,36,0,124,0.0,0,0
+474,Yahya,keepyousafe,91,0,27,0.0,0,0
+475,Bernadya,Rabun Jauh,27,0,56,0.0,0,0
+476,Masdddho,KISINAN 2,31,0,15,0.0,0,0
+477,Ariana Grande,"thank u, next",97,22,1,0.2268041237113402,1,2
+478,Anggis Devaki,Kisah Tanpa Dirimu,36,0,94,0.0,0,0
+479,Andmesh,Nyaman,85,8,4,0.09411764705882353,0,0
+480,Devano,Surat Hati,26,0,23,0.0,0,0
+481,Why Don't We,8 Letters,47,0,58,0.0,0,0
+482,Rizky Febian,Cuek,74,20,2,0.2702702702702703,1,2
+483,BLACKPINK,Pink Venom,37,6,2,0.16216216216216217,1,2
+484,Silet Open Up,Tabola Bale MIX MF,19,0,24,0.0,0,0
+485,Bruno Mars,Leave The Door Open,58,14,2,0.2413793103448276,1,2
+486,Betrand Putra Onsu,Bila Memang Kamu,23,0,22,0.0,0,0
+487,Seventeen,Jaga Slalu Hatimu,36,0,51,0.0,0,0
+488,BLACKPINK,Shut Down,39,3,3,0.07692307692307693,0,0
+489,Powfu,death bed,58,18,1,0.3103448275862069,1,2
+490,Charlie Puth,We Don't Talk Anymore,143,11,5,0.07692307692307693,0,0
+491,Dere,Kota,75,0,17,0.0,0,0
+492,Alex Crichton,"Merry Christmas, i miss you",22,0,58,0.0,0,0
+493,Red Velvet,Psycho,91,7,2,0.07692307692307693,0,0
+494,Bernadya,Masa Sepi,18,0,22,0.0,0,0
+495,Adele,Love In The Dark,57,0,72,0.0,0,0
+496,NIKI,Lose,83,8,3,0.0963855421686747,0,0
+497,Justin Bieber,Intentions,71,14,2,0.19718309859154928,1,2
+498,Marion Jola,Tak Ingin Pisah Lagi,89,0,14,0.0,0,0
+499,BLACKPINK,Tally,28,0,21,0.0,0,0
+500,Al-Ghazali,Amnesia,10,5,2,0.5,1,2
+501,Nidji,Sumpah & Cinta Matiku,36,0,129,0.0,0,0
+502,Ada Band,Manusia Bodoh,264,0,54,0.0,0,0
+503,BABYMONSTER,SHEESH,19,3,7,0.15789473684210525,1,2
+504,Surfaces,Sunday Best,47,16,1,0.3404255319148936,1,2
+505,Sabrina Carpenter,Please Please Please,21,0,19,0.0,0,0
+506,Tiara Andini,Menjadi Dia,63,0,63,0.0,0,0
+507,Tones And I,Dance Monkey,52,14,1,0.2692307692307692,1,2
+508,ZAYN,A Whole New World (End Title),67,14,1,0.208955223880597,1,2
+509,James Arthur,A Year Ago,34,0,59,0.0,0,0
+510,Joji,Sanctuary,86,0,26,0.0,0,0
+511,P!nk,Just Give Me a Reason,31,0,85,0.0,0,0
+512,Alphaville,Forever Young,20,0,21,0.0,0,0
+513,Juicy Luicy,Bukan Orangnya,27,0,73,0.0,0,0
+514,Sam Smith,Too Good At Goodbyes,165,14,2,0.08484848484848485,0,0
+515,Coldplay,Viva La Vida,58,0,34,0.0,0,0
+516,Hanin Dhiya,Pupus,138,3,8,0.021739130434782608,0,0
+517,Tiara Andini,Lagu Pernikahan Kita,24,0,23,0.0,0,0
+518,mrld,An Art Gallery Could Never Be As Unique As You,75,0,123,0.0,0,0
+519,SHAUN,Way Back Home,93,9,7,0.0967741935483871,0,0
+520,BTS,Butter,57,8,1,0.14035087719298245,1,2
+521,Virzha,Tentang Rindu,149,0,13,0.0,0,0
+522,The Chainsmokers,Closer,203,30,1,0.1477832512315271,1,0
+523,NewJeans,Hype Boy,43,0,26,0.0,0,0
+524,Little Mix,Secret Love Song,113,0,16,0.0,0,0
+525,Dan + Shay,"10,000 Hours",97,0,15,0.0,0,0
+526,Tulus,1000 Tahun Lamanya,207,0,70,0.0,0,0
+527,New Hope Club,Know Me Too Well,50,10,4,0.2,1,2
+528,Ricky Montgomery,Mr Loverman,33,0,129,0.0,0,0
+529,Kerispatih,Demi Cinta,33,0,122,0.0,0,0
+530,Dendi Nata,Abadi,31,0,54,0.0,0,0
+531,Maroon 5,Girls Like You,97,33,1,0.3402061855670103,1,2
+532,The Chainsmokers,Something Just Like This,154,19,1,0.12337662337662338,1,0
+533,Ten2Five,You,252,0,48,0.0,0,0
+534,BLACKPINK,How You Like That,56,16,1,0.2857142857142857,1,2
+535,Denny Caknan,Sinarengan,21,0,54,0.0,0,0
+536,Bunga Citra Lestari,Cinta Sejati - Remastered 2024,30,0,126,0.0,0,0
+537,Demi Lovato,Heart Attack,33,0,65,0.0,0,0
+538,BTS,Life Goes On,67,10,1,0.14925373134328357,1,2
+539,Jaz,Teman Bahagia,145,0,11,0.0,0,0
+540,Alex Crichton,What If I Call,16,0,43,0.0,0,0
+541,wave to earth,seasons,39,0,135,0.0,0,0
+542,She & Him,I Thought I Saw Your Face Today,23,0,60,0.0,0,0
+543,Rizky Febian,Makna Cinta,79,0,17,0.0,0,0
+544,.Feast,Kami Belum Tentu,33,0,39,0.0,0,0
+545,Iwan Fals,Jendela Kelas 1,23,0,34,0.0,0,0
+546,Taylor Swift,cardigan,43,0,18,0.0,0,0
+547,Maher Zain,Rahmatun LilâAlameen,24,0,12,0.0,0,0
+548,Arsy Widianto,Dengan Caraku,110,25,3,0.22727272727272727,1,2
+549,Yovie Widianto,Tanpa Cinta,15,0,11,0.0,0,0
+550,Olivia Rodrigo,good 4 u,65,2,8,0.03076923076923077,0,0
+551,Judika,Sampai Akhir,28,0,56,0.0,0,0
+552,Juan Reza,Pica Pica 2,19,0,42,0.0,0,0
+553,SIENNA SPIRO,Great Expectation,15,0,30,0.0,0,0
+554,Taylor Swift,Lover,41,0,14,0.0,0,0
+555,Prince Poetiray,"Selalu Ada di Nadimu (Original Soundtrack From âJUMBO"")",13,2,8,0.15384615384615385,1,0
+556,NDX A.K.A.,Nemen HipHop Dangdut Version,14,0,15,0.0,0,0
+557,Coldplay,My Universe,47,4,2,0.0851063829787234,0,0
+558,JISOO,FLOWER,17,1,6,0.058823529411764705,0,0
+559,Rony Parulian,Mengapa,31,0,68,0.0,0,0
+560,Guyon Waton,Klebus,48,0,111,0.0,0,0
+561,Letto,Ruang Rindu,203,0,83,0.0,0,0
+562,Doja Cat,Kiss Me More,56,0,13,0.0,0,0
+563,dia,MALU MALU,19,0,39,0.0,0,0
+564,Ed Sheeran,Shape of You,141,27,1,0.19148936170212766,1,2
+565,Adele,Send My Love (To Your New Lover),73,8,6,0.1095890410958904,0,0
+566,Juicy Luicy,Asing,30,0,123,0.0,0,0
+567,Adele,Set Fire to the Rain,33,0,77,0.0,0,0
+568,LEEHI,ONLY,37,9,2,0.24324324324324326,1,2
+569,Ghea Indrawari,Teramini,20,0,22,0.0,0,0
+570,Kunto Aji,Rehat,92,0,22,0.0,0,0
+571,TREASURE,DARARI,32,9,1,0.28125,1,2
+572,Marion Jola,Rayu,94,0,24,0.0,0,0
+573,JENNIE,SOLO,63,21,1,0.3333333333333333,1,2
+574,Ariana Grande,positions,61,9,6,0.14754098360655737,1,2
+575,JENNIE,like JENNIE,17,0,32,0.0,0,0
+576,Aftershine,Aku Ikhlas,41,0,132,0.0,0,0
+577,RAN,Dekat Di Hati,243,0,62,0.0,0,0
+578,Libianca,People,29,0,46,0.0,0,0
+579,NaFF,Akhirnya Ku Menemukanmu,23,0,88,0.0,0,0
+580,Yovie Widianto,Semenjak Ada Dirimu,18,0,47,0.0,0,0
+581,ILLIT,Magnetic,18,0,12,0.0,0,0
+582,Rizky Febian,Indah Pada Waktunya,153,0,39,0.0,0,0
+583,Noh Salleh,Angin Kencang,27,0,24,0.0,0,0
+584,Raim Laode,Sang Badut,20,0,78,0.0,0,0
+585,PUBLIC,Make You Mine,52,8,4,0.15384615384615385,1,2
+586,The Virgin,Cinta Terlarang,18,0,54,0.0,0,0
+587,Rizky Febian,Bermuara,17,0,12,0.0,0,0
+588,Stevan Pasaribu,Belum Siap Kehilangan,60,0,22,0.0,0,0
+589,Rizky Febian,Seperti Kisah,49,0,18,0.0,0,0
+590,Eclat Story,Bentuk Cinta,49,6,5,0.12244897959183673,0,0
+591,IV OF SPADES,Come Inside Of My Heart,34,0,27,0.0,0,0
+592,Olivia Dean,So Easy (To Fall In Love),23,0,98,0.0,0,0
+593,Rex Orange County,Pluto Projector,90,0,87,0.0,0,0
+594,Salma Salsabil,Rumah,26,0,70,0.0,0,0
+595,Rizwan Fadilah,Tanpa Bicara,20,0,45,0.0,0,0
+596,Taylor Swift,Fearless (Taylorâs Version),23,0,39,0.0,0,0
+597,Vierra,Kesepian,25,0,139,0.0,2,0
+598,Ariana Grande,7 rings,64,16,1,0.25,1,2
+599,Trevor Daniel,Falling,39,9,5,0.23076923076923078,1,2
+600,Justin Bieber,Peaches,54,1,10,0.018518518518518517,0,0
+601,Pamungkas,Sorry,97,0,46,0.0,0,0
+602,MALIQ & D'Essentials,Aduh,22,0,31,0.0,0,0
+603,Sia,Snowman,41,12,3,0.2926829268292683,1,2
+604,MASDO,Dinda,27,0,24,0.0,0,0
+605,Adera,Muara,154,0,29,0.0,0,0
+606,Pasto,Tanya Hati,82,0,43,0.0,0,0
+607,Rich Brian,100 Degrees,43,9,4,0.20930232558139536,1,2
+608,Charlie Puth,One Call Away,71,0,17,0.0,0,0
+609,Coldplay,The Scientist,143,0,65,0.0,0,0
+610,dia,SENCY,19,0,66,0.0,0,0
+611,Sam Smith,Unholy,26,0,22,0.0,0,0
+612,Astrid,Mendua,19,0,30,0.0,0,0
+613,Imagine Dragons,Bad Liar,83,0,20,0.0,0,0
+614,Guyon Waton,Perlahan,65,6,7,0.09230769230769231,0,0
+615,Radja,Cinderella,15,4,3,0.26666666666666666,1,2
+616,Banda Neira,"Yang Patah Tumbuh, Yang Hilang Berganti",144,0,106,0.0,0,0
+617,Billie Eilish,bad guy,73,2,10,0.0273972602739726,0,0
+618,Marshmello,Silence,70,13,6,0.18571428571428572,1,2
+619,Witt Lowry,Into Your Arms,60,0,20,0.0,0,0
+620,Billie Eilish,lovely,143,0,60,0.0,0,0
+621,BTS,Permission to Dance,42,4,1,0.09523809523809523,0,0
+622,Ariana Grande,34+35,51,9,7,0.17647058823529413,1,2
+623,Sam Smith,I'm Not The Only One,100,0,54,0.0,0,0
+624,Andmesh,Senyumlah,54,0,117,0.0,0,0
+625,Rossa,Terlalu Cinta,81,0,16,0.0,0,0
+626,Tulus,Sepatu,54,0,115,0.0,0,0
+627,Weeekly,After School,49,7,3,0.14285714285714285,1,2
+628,Justin Bieber,Baby,19,0,40,0.0,0,0
+629,Melanie Martinez,Play Date,47,11,2,0.23404255319148937,1,2
+630,Ed Sheeran,Beautiful People,45,1,10,0.022222222222222223,0,0
+631,Brisia Jodie,Ternyata Hanya Kamu,32,0,19,0.0,0,0
+632,Nuh...,Teruntuk Mia,21,0,95,0.0,0,0
+633,Umay Shahab,perayaan mati rasa,26,0,64,0.0,0,0
+634,Mawar de Jongh,Sedang Sayang Sayangnya,68,0,24,0.0,0,0
+635,Putri Ariani,Loneliness,16,0,20,0.0,0,0
+636,Lil Nas X,INDUSTRY BABY,43,0,20,0.0,0,0
+637,Avenged Sevenfold,A Little Piece of Heaven,21,0,38,0.0,0,0
+638,BLACKPINK,Kill This Love,57,9,1,0.15789473684210525,1,2
+639,Larissa Lambert,Weak,50,5,7,0.1,0,0
+640,LISA,MONEY,34,7,5,0.20588235294117646,1,2
+641,Justin Bieber,Yummy,35,12,2,0.34285714285714286,1,2
+642,Salma Salsabil,Boleh Juga,15,0,20,0.0,0,0
+643,Sheila On 7,Pemuja Rahasia,22,0,131,0.0,2,0
+644,Luke Chiang,Shouldn't Be,53,0,39,0.0,0,0
+645,HUNTR/X,Golden,18,0,68,0.0,0,0
+646,MALIQ & D'Essentials,Untitled,207,0,59,0.0,0,0
+647,Doechii,What It Is (Solo Version),20,0,50,0.0,0,0
+648,Ariana Grande,hate that i made you love me,19,0,89,0.0,0,0
+649,Kunto Aji,Pilu Membiru,75,1,8,0.013333333333333334,0,0
+650,24kGoldn,Mood,60,0,33,0.0,0,0
+651,Charlie Puth,Attention,126,20,2,0.15873015873015872,1,2
+652,Joseph Vincent,Can't Take My Eyes Off You,127,0,13,0.0,0,0
+653,Kezia,AKU MASIH MEMIKIRKANMU,31,0,14,0.0,0,0
+654,Rex Orange County,AMAZING,26,0,15,0.0,0,0
+655,Bunga Citra Lestari,"Selalu Ada di Nadimu (Original Soundtrack From âJUMBO"")",12,0,17,0.0,0,0
+656,Naomi Scott,Speechless (Full),44,8,7,0.18181818181818182,1,2
+657,Armada,Asal Kau Bahagia,81,9,5,0.1111111111111111,0,0
+658,Ava Max,So Am I,56,0,18,0.0,0,0
+659,Panji Sakti,Kepada Noor,25,0,56,0.0,0,0
+660,Post Malone,Sunflower - Spider-Man: Into the Spider-Verse,72,11,5,0.1527777777777778,1,2
+661,Wijaya 80,"Bulan Bintang, Garis Menyilang",21,0,119,0.0,0,0
+662,Raisa,Bahasa Kalbu,53,0,12,0.0,0,0
+663,GAYLE,abcdefu,28,6,4,0.21428571428571427,1,2
+664,Kahitna,Mantan Terindah,21,0,145,0.0,2,0
+665,Abe Parker,Butterflies,35,0,21,0.0,0,0
+666,Andmesh,Kumau Dia,58,0,21,0.0,0,0
+667,Neck Deep,December,28,0,84,0.0,0,0
+668,MALIQ & D'Essentials,Kita Bikin Romantis,16,0,16,0.0,0,0
+669,Coldplay,Sparks,23,0,112,0.0,0,0
+670,dia,EEEE A,16,0,51,0.0,0,0
+671,Arsy Widianto,Rindu Dalam Hati,76,0,27,0.0,0,0
+672,Madison Beer,bittersweet,16,0,76,0.0,0,0
+673,Dua Lipa,IDGAF,102,18,1,0.17647058823529413,1,2
+674,Armada,Harusnya Aku,89,0,39,0.0,0,0
+675,Nadin Amizah,Rumpang,112,0,64,0.0,0,0
+676,Oasis,Wonderwall - Remastered,33,0,76,0.0,0,0
+677,Arizona Zervas,ROXANNE,39,0,12,0.0,0,0
+678,Weird Genius,Sweet Scar,100,0,74,0.0,0,0
+679,Clean Bandit,Symphony,132,18,3,0.13636363636363635,1,0
+680,Ariana Grande,One Last Time,48,0,156,0.0,0,0
+681,Aisha Retno,W.H.U.T,37,0,15,0.0,0,0
+682,Bunga Citra Lestari,Kecewa,111,0,33,0.0,0,0
+683,Tate McRae,you broke me first,58,0,11,0.0,0,0
+684,BLACKPINK,Ice Cream,38,10,2,0.2631578947368421,1,2
+685,Adele,Don't You Remember,19,0,97,0.0,0,0
+686,Raim Laode,Babak Terakhir,20,0,115,0.0,0,0
+687,boy pablo,Sick Feeling,43,0,40,0.0,0,0
+688,Clairo,Sofia,44,5,5,0.11363636363636363,0,0
+689,Kendrick Lamar,luther,18,0,50,0.0,0,0
+690,Rizky Febian,Cukup Tau,137,0,13,0.0,0,0
+691,Meghan Trainor,Made You Look,25,0,30,0.0,0,0
+692,Tulus,Adaptasi,72,0,36,0.0,0,0
+693,Natalie Taylor,Surrender,38,10,3,0.2631578947368421,1,2
+694,VIDI,Nuansa Bening,16,0,32,0.0,0,0
+695,Mahen,Luka Yang Kurindu,51,0,13,0.0,0,0
+696,Ndarboy Genk,Mendung Tanpo Udan,37,0,19,0.0,0,0
+697,Marshmello,FRIENDS,91,17,1,0.18681318681318682,1,2
+698,Maudy Ayunda,Kamu & Kenangan - Original Soundtrack Habibie & Ainun 3,82,0,33,0.0,0,0
+699,Lauv,Mean It,35,0,30,0.0,0,0
+700,Mac Miller,Cinderella,13,0,72,0.0,0,0
+701,SZA,Open Arms,25,0,122,0.0,0,0
+702,Ava Max,Sweet but Psycho,81,0,26,0.0,0,0
+703,KATSEYE,Gabriela,19,0,139,0.0,2,1
+704,Dave,Raindance,18,0,96,0.0,0,0
+705,ABBA,The Winner Takes It All,19,0,138,0.0,2,1
+706,Billie Eilish,"What Was I Made For? [From The Motion Picture ""Barbie""]",21,0,42,0.0,0,0
+707,Mahalini,Percuma,12,0,58,0.0,0,0
+708,Lukas Graham,Love Someone,70,2,9,0.02857142857142857,0,0
+709,Dandy Barakati,MODE PESAWAT,18,0,101,0.0,0,0
+710,Denny Caknan,Kartonyono Medot Janji,67,0,34,0.0,0,0
+711,Lady Gaga,Shallow,90,1,10,0.011111111111111112,0,0
+712,Dua Lipa,New Rules,88,23,2,0.26136363636363635,1,2
+713,Jin,Running Wild,16,0,57,0.0,0,0
+714,Lauv,i'm so tired...,63,3,9,0.047619047619047616,0,0
+715,88rising,Midsummer Madness,93,0,14,0.0,0,0
+716,John Mayer,New Light,78,4,7,0.05128205128205128,0,0
+717,Rossa,Tak Sanggup Lagi,17,0,96,0.0,0,0
+718,Camila Cabello,Havana,78,29,1,0.3717948717948718,1,2
+719,Denny Caknan,Sigar,18,0,93,0.0,0,0
+720,BLACKPINK,Lovesick Girls,39,6,1,0.15384615384615385,1,2
+721,Dewa,Satu,14,0,71,0.0,0,0
+722,Bernadya,Terlintas,14,0,55,0.0,0,0
+723,Jung Kook,3D,17,0,35,0.0,0,0
+724,DJ Snake,Let Me Love You,85,23,2,0.27058823529411763,1,2
+725,IU,eight(Prod.&Feat. SUGA of BTS),56,3,2,0.05357142857142857,0,0
+726,Justin Bieber,Love Yourself,108,5,3,0.046296296296296294,0,0
+727,Juicy Luicy,HAHAHA,21,0,117,0.0,0,0
+728,Mitty Zasia,Sesuatu Di Jogja,12,0,37,0.0,0,0
+729,Selena Gomez,Wolves,92,22,2,0.2391304347826087,1,2
+730,Weird Genius,LATHI (ê¦­ê¦ê¦¶),20,15,1,0.75,1,2
+731,Tri Suaka,Aku Bukan Jodohnya,35,0,17,0.0,0,0
+732,Dewa 19,Risalah Hati,12,0,34,0.0,0,0
+733,Mahen,Seamin Tak Seiman,38,0,133,0.0,0,0
+734,Dua Lipa,Don't Start Now,48,0,25,0.0,0,0
+735,Alan Walker,All Falls Down,98,7,6,0.07142857142857142,0,0
+736,Sheila On 7,Film Favorit,110,0,24,0.0,0,0
+737,aespa,Drama,22,0,116,0.0,0,0
+738,MÃ¥neskin,Beggin',31,6,8,0.1935483870967742,1,2
+739,Tenxi,hoRRReg,15,0,89,0.0,0,0
+740,BLMD,Body Pata Pata - Thailand Edit,15,0,77,0.0,0,0
+741,Arctic Monkeys,505,38,0,64,0.0,0,0
+742,Petra Sihombing,Denting,18,0,75,0.0,0,0
+743,Marion Jola,Jangan,74,19,2,0.25675675675675674,1,2
+744,The Macarons Project,Fly Me to the Moon,74,0,69,0.0,0,0
+745,Anji,Menunggu Kamu,92,3,6,0.03260869565217391,0,0
+746,Jonas Blue,Mama,110,14,4,0.12727272727272726,1,0
+747,Diskoria,Badai Telah Berlalu,25,0,99,0.0,0,0
+748,Zedd,The Middle,88,18,2,0.20454545454545456,1,2
+749,Seventeen,Hal Terindah,21,0,109,0.0,0,0
+750,Petra Sihombing,Mine,57,0,69,0.0,0,0
+751,Marshmello,Happier,74,5,6,0.06756756756756757,0,0
+752,Nyoman Paul,Mundur Perlahan,19,0,111,0.0,0,0
+753,Shabrina Leanor,Pendampingmu #TahtaHatiku,18,0,122,0.0,2,0
+754,Hailee Steinfeld,Let Me Go,98,12,6,0.12244897959183673,1,0
+755,Yura Yunita,Tenang,37,0,16,0.0,0,0
+756,Rombongan Bodonk Koplo,Kasih Tau Mama (Malam Minggu),13,0,73,0.0,0,0
+757,Brisia Jodie,Kisahku,47,0,14,0.0,0,0
+758,Lil Nas X,MONTERO (Call Me By Your Name),42,1,10,0.023809523809523808,0,0
+759,Shawn Mendes,If I Can't Have You,56,1,10,0.017857142857142856,0,0
+760,Rizky Febian,Berpisah Itu Mudah,69,14,5,0.2028985507246377,1,2
+761,Doja Cat,Need To Know,32,0,12,0.0,0,0
+762,Zedd,Happy Now,75,10,5,0.13333333333333333,1,0
+763,Bazzi,Beautiful,72,0,11,0.0,0,0
+764,d4vd,Romantic Homicide,31,0,103,0.0,0,0
+765,Chrisye,Seperti Yang Kau Minta,185,0,85,0.0,0,0
+766,Taylor Swift,"""Slut!"" (Taylor's Version) (From The Vault)",20,0,100,0.0,0,0
+767,Ardhito Pramono,cigarettes of ours,83,0,68,0.0,0,0
+768,Guyon Waton,Wirang,19,0,83,0.0,0,0
+769,Muslih Fvnky,Negoro Angin,8,0,35,0.0,0,0
+770,Salma Salsabil,Berharap Pada Timur,15,0,102,0.0,0,0
+771,aespa,Armageddon,15,0,48,0.0,0,0
+772,Gery Gany,Sesaat Kau Hadir,25,0,72,0.0,0,0
+773,The Chainsmokers,Takeaway,45,0,23,0.0,0,0
+774,Peach Tree Rascals,Mariposa,33,4,8,0.12121212121212122,0,0
+775,Gilga Sahid,Nemu,21,0,106,0.0,0,0
+776,Last Child,Seluruh Nafas Ini,17,0,147,0.0,2,1
+777,Rex Orange County,Happiness,53,0,103,0.0,0,0
+778,Post Malone,Circles,51,0,28,0.0,0,0
+779,Bryan Adams,Heaven,14,0,108,0.0,0,0
+780,Celine & Nadya,Kau Lagi,43,0,13,0.0,0,0
+781,Tom Odell,Another Love,35,0,120,0.0,0,0
+782,Lealona,"Sekian, Terima Kasih",9,0,39,0.0,0,0
+783,ZAYN,Dusk Till Dawn,91,17,3,0.18681318681318682,1,2
+784,Ardhito Pramono,fine today (Nanti Kita Cerita Tentang Hari Ini - Original Motion Picture Soundtrack),53,0,15,0.0,0,0
+785,Imagine Dragons,Thunder,93,2,9,0.021505376344086023,0,0
+786,Pamungkas,Closure,53,0,30,0.0,0,0
+787,Glenn Fredly,Sekali Ini Saja,64,1,5,0.015625,0,0
+788,ENHYPEN,Polaroid Love,30,0,17,0.0,0,0
+789,Kina,Can We Kiss Forever?,40,0,27,0.0,0,0
+790,OneRepublic,I Ain't Worried,31,0,40,0.0,0,0
+791,BENEE,Supalonely,33,5,8,0.15151515151515152,1,2
+792,Donne Maula,Bercinta Lewat Kata,15,0,39,0.0,0,0
+793,keshi,UNDERSTAND,19,0,66,0.0,0,0
+794,Glenn Fredly,Terserah,90,0,20,0.0,0,0
+795,bbno$,edamame,25,0,11,0.0,0,0
+796,Tiara Andini,Cantik,12,0,41,0.0,0,0
+797,LISA,Moonlit Floor,10,0,40,0.0,0,0
+798,Fujii Kaze,Shinunoga E-Wa,22,0,67,0.0,0,0
+799,Judika,Putus Atau Terus,21,8,8,0.38095238095238093,1,2
+800,Endah N Rhesa,When You Love Someone,146,0,93,0.0,0,0
+801,Elmatu,Aku Yang Salah,62,0,43,0.0,0,0
+802,Sammy Simorangkir,Dia,45,0,82,0.0,0,0
+803,SMLHD,Rutinitas Radong,17,0,118,0.0,2,0
+804,NewJeans,Attention,28,0,48,0.0,0,0
+805,Tulus,Ruang Sendiri,160,1,6,0.00625,0,0
+806,Louis Tomlinson,Back to You,83,12,3,0.14457831325301204,1,0
+807,Celina Sharma,24/7,30,0,24,0.0,0,0
+808,Prinsa Mandagie,Sahabat Dulu,29,0,29,0.0,0,0
+809,Dua Lipa,Kiss and Make Up,50,14,1,0.28,1,2
+810,IVE,ELEVEN,31,0,16,0.0,0,0
+811,Taylor Swift,Fortnight,12,0,25,0.0,0,0
+812,Hearts2Hearts,RUDE!,12,0,80,0.0,0,0
+813,Anna Hamilton,Bad Liar,51,0,25,0.0,0,0
+814,SIENNA SPIRO,Pure,12,0,100,0.0,0,0
+815,rumahsakit,Panasea,12,0,59,0.0,0,0
+816,Bella Poarch,Build a Bitch,22,5,3,0.22727272727272727,1,2
+817,TheOvertunes,Sayap Pelindungmu,84,0,138,0.0,0,0
+818,DJ Snake,Taki Taki,48,12,3,0.25,1,2
+819,50 Cent,Baby By Me,17,0,114,0.0,0,0
+820,IVE,LOVE DIVE,29,0,16,0.0,0,0
+821,BLACKPINK,As If It's Your Last,114,0,13,0.0,0,0
+822,Maroon 5,What Lovers Do,82,16,6,0.1951219512195122,1,2
+823,Bazzi,I.F.L.Y.,76,0,86,0.0,0,0
+824,Raiden,Yours,33,0,11,0.0,0,0
+825,Okin,Ekspektasi,35,0,15,0.0,0,0
+826,Alan Walker,Darkside,65,0,20,0.0,0,0
+827,Red Velvet,Feel My Rhythm,25,2,6,0.08,0,0
+828,Fadhilah Intan,"Dawai (From ""Air Mata Di Ujung Sajadah"")",15,0,55,0.0,0,0
+829,Sadewok,Sabar (Sinau Bareng),11,0,80,0.0,0,0
+830,Lil Nas X,THATS WHAT I WANT,35,0,19,0.0,0,0
+831,IVE,After LIKE,23,0,37,0.0,0,0
+832,Alan Walker,"Alone, Pt. II",42,0,19,0.0,0,0
+833,Weird Genius,LATHI,45,3,7,0.06666666666666667,0,0
+834,Luthfi Aulia,Langit Favorit,31,0,52,0.0,0,0
+835,Surf Mesa,ily,36,0,12,0.0,0,0
+836,Ziva Magnolya,Tak Sanggup Melupa #terlanjurmencinta,34,6,5,0.17647058823529413,1,2
+837,Sean Kingston,Eenie Meenie,11,0,47,0.0,0,0
+838,Northsle,Tresno liyane,14,0,150,0.0,2,1
+839,Taylor Swift,Daylight,15,0,84,0.0,0,0
+840,BLACKPINK,DDU-DU DDU-DU - KR Ver.,30,26,1,0.8666666666666667,1,2
+841,Ten2Five,I Will Fly,191,0,91,0.0,0,0
+842,The Weeknd,Blinding Lights,62,0,40,0.0,0,0
+843,Jaz,Kasmaran,114,0,31,0.0,0,0
+844,Lyodra,Ada,17,0,94,0.0,0,0
+845,aespa,Next Level,42,0,16,0.0,0,0
+846,Miley Cyrus,Flowers,16,0,28,0.0,0,0
+847,Ashe,Stop The Wedding!,6,0,24,0.0,0,0
+848,Nidji,Sumpah Dan Cinta Matiku,17,0,127,0.0,2,0
+849,Justin Bieber,Lonely,38,0,17,0.0,0,0
+850,ECLIPSE,Sudden Shower,12,0,54,0.0,0,0
+851,ROSÃ,On The Ground,31,6,2,0.1935483870967742,1,2
+852,Sam Smith,How Do You Sleep?,31,0,14,0.0,0,0
+853,Dean Lewis,Be Alright,80,0,22,0.0,0,0
+854,NCT DREAM,Candy,21,0,53,0.0,0,0
+855,Ariana Grande,supernatural,11,0,78,0.0,0,0
+856,Doja Cat,Say So,28,0,15,0.0,0,0
+857,DJ Khaled,I'm the One,81,16,2,0.19753086419753085,1,2
+858,ZICO,Any song,22,5,6,0.22727272727272727,1,2
+859,V,Christmas Tree,33,0,36,0.0,0,0
+860,Denise Julia,NVMD,29,0,58,0.0,0,0
+861,BTS,SWIM,10,0,38,0.0,0,0
+862,BLACKPINK,Typa Girl,24,0,27,0.0,0,0
+863,Al-Ghazali,Kesayanganku,12,0,100,0.0,0,0
+864,Hanin Dhiya,Roman Picisan,26,0,19,0.0,0,0
+865,Mahalini,Mencintaimu - (From: 2nd Miracle in Cell No.7),11,0,61,0.0,0,0
+866,Rossa,Aku Bukan Untukmu,59,0,61,0.0,0,0
+867,Aldi Haqq,Peak of Love,15,0,79,0.0,0,0
+868,ADÃLA,Ain't In LA,10,0,94,0.0,0,0
+869,Zac Efron,Rewrite The Stars,84,10,1,0.11904761904761904,0,0
+870,Nosstress,Tunjukkan Cintamu,14,0,78,0.0,0,0
+871,Chris Brown,Under The Influence,25,0,72,0.0,0,0
+872,Rizky Febian,Mantra Cinta,53,0,16,0.0,0,0
+873,Andmesh,Bisa Tanpamu,45,0,111,0.0,0,0
+874,Lauv,"fuck, i'm lonely",36,0,24,0.0,0,0
+875,Bruno Major,Nothing,39,0,56,0.0,0,0
+876,Selena Gomez,Back To You,66,11,2,0.16666666666666666,1,2
+877,Judika,Cinta Karena Cinta,44,0,27,0.0,0,0
+878,iKON,LOVE SCENARIO,83,0,11,0.0,0,0
+879,Vira Talisa,Walking Back Home,16,0,96,0.0,0,0
+880,Calvin Harris,One Kiss,52,9,4,0.17307692307692307,1,2
+881,ANGGA DERMAWAN,DOLA,11,0,41,0.0,0,0
+882,Tulus,Tukar Jiwa,90,0,63,0.0,0,0
+883,Bernadya,Sinyal-Sinyal,11,0,86,0.0,0,0
+884,Olivia Rodrigo,vampire,14,0,69,0.0,0,0
+885,Rossa,Tegar,68,0,60,0.0,0,0
+886,Jung Kook,Dreamers [Music from the FIFA World Cup Qatar 2022 Official Soundtrack],14,0,26,0.0,0,0
+887,Noah,Kala Cinta Menggoda,48,0,32,0.0,0,0
+888,Judika,Aku Yang Tersakiti,13,0,146,0.0,2,1
+889,Rex Orange County,Sunflower,87,0,80,0.0,0,0
+890,Raisa,Tetap Bukan Kamu,10,0,89,0.0,0,0
+891,Charlie Puth,Light Switch,32,0,59,0.0,0,0
+892,Gihon Marel,Nyong Timur,12,0,99,0.0,0,0
+893,Alex Porat,Don't Watch Me Cry,52,0,66,0.0,0,0
+894,salem ilese,Mad at Disney,34,0,14,0.0,0,0
+895,Vancouver Sleep Clinic,Someone To Stay,18,0,150,0.0,2,1
+896,USHER,Hey Daddy (Daddy's Home),15,0,102,0.0,0,0
+897,wave to earth,bad,15,0,80,0.0,0,0
+898,Doja Cat,Woman,41,0,53,0.0,0,0
+899,LANY,Stuck,4,0,11,0.0,0,0
+900,Harry Styles,Watermelon Sugar,56,0,76,0.0,0,0
+901,LISA,LALISA,18,3,6,0.16666666666666666,1,2
+902,IVE,I AM,15,0,67,0.0,0,0
+903,LE SSERAFIM,Smart,12,0,68,0.0,0,0
+904,Martin Garrix,Scared to Be Lonely,98,12,4,0.12244897959183673,1,0
+905,Reza,Berharap Tak Berpisah,47,0,35,0.0,0,0
+906,LE SSERAFIM,FEARLESS,24,0,20,0.0,0,0
+907,ZICO,SPOT!,10,0,44,0.0,0,0
+908,Maman Fvndy,Tia Monika - Remix,11,0,77,0.0,0,0
+909,Kaleb J,Di Balik Pertanda,8,0,52,0.0,0,0
+910,Isyana Sarasvati,Heaven,86,0,18,0.0,0,0
+911,3 Composers,Bangun Cinta,45,0,23,0.0,0,0
+912,Selena Gomez,Lose You To Love Me,24,2,8,0.08333333333333333,0,0
+913,Bebe Rexha,I'm a Mess,54,0,13,0.0,0,0
+914,Jawsh 685,Savage Love (Laxed - Sired Beat),20,7,6,0.35,1,2
+915,Marshmello,Here With Me,38,0,19,0.0,0,0
+916,Khalid,Young Dumb & Broke,78,2,10,0.02564102564102564,0,0
+917,Dewa,Risalah Hati,33,0,109,0.0,0,0
+918,Alec Benjamin,Let Me Down Slowly,73,0,65,0.0,0,0
+919,Luis Fonsi,Despacito - Remix,40,19,1,0.475,1,2
+920,Axwell /\ Ingrosso,More Than You Know,66,0,14,0.0,0,0
+921,Taylor Swift,You Belong With Me (Taylorâs Version),17,0,143,0.0,2,1
+922,LE SSERAFIM,ANTIFRAGILE,19,0,77,0.0,0,0
+923,Maggie Lindemann,Pretty Girl - Cheat Codes X CADE Remix,94,0,18,0.0,0,0
+924,HONNE,Day 1 â,77,0,28,0.0,0,0
+925,NCT DREAM,Hot Sauce,26,3,6,0.11538461538461539,0,0
+926,Zedd,Stay,82,14,4,0.17073170731707318,1,2
+927,DJ PIMI,DJ MALAM PAGI X HAMIL DULUAN,9,0,21,0.0,0,0
+928,Astrid S,Hurts So Good,50,0,11,0.0,0,0
+929,Phoebe Bridgers,Scott Street,24,0,146,0.0,2,0
+930,Martin Garrix,There for You,67,11,5,0.16417910447761194,1,2
+931,JENNIE,Mantra,9,0,52,0.0,0,0
+932,Zack Tabudlo,Give Me Your Forever,38,0,88,0.0,0,0
+933,Rafi Sudirman,That Somebody,10,0,99,0.0,2,0
+934,COPACABANA,Anak Kampung - Thailand Edit,10,0,125,0.0,2,1
+935,Bunga Citra Lestari,Cinta Sejati,36,0,53,0.0,0,0
+936,Bruno Mars,After Last Night,18,0,90,0.0,0,0
+937,Jaymes Young,Infinity,23,0,33,0.0,0,0
+938,Justin Bieber,One Less Lonely Girl,9,0,86,0.0,0,0
+939,The Weeknd,Reminder,16,0,92,0.0,0,0
+940,Green Day,Last Night on Earth,12,0,132,0.0,2,1
+941,Nabila Taqiyyah,Terpatah Terluka,11,0,119,0.0,2,1
+942,Metro Boomin,Creepin',17,0,103,0.0,0,0
+943,Hearts2Hearts,STYLE,9,0,64,0.0,0,0
+944,Denny Caknan,Sugeng Dalu,57,0,97,0.0,0,0
+945,NCT DREAM,Hello Future,27,0,21,0.0,0,0
+946,ROSÃ,number one girl,10,0,76,0.0,0,0
+947,benny blanco,Eastside,56,2,8,0.03571428571428571,0,0
+948,Dewa,Dua Sedjoli,12,0,85,0.0,0,0
+949,GOT the beat,Step Back,23,0,23,0.0,0,0
+950,ROSÃ,toxic till the end,10,0,76,0.0,0,0
+951,HYBS,Tip Toe,13,0,112,0.0,2,0
+952,ITZY,WANNABE,32,1,9,0.03125,0,0
+953,Ed Sheeran,Bad Habits,32,0,28,0.0,0,0
+954,Sam Kim,Love Me Like That,20,0,17,0.0,0,0
+955,aespa,Supernova,9,0,39,0.0,0,0
+956,ITZY,LOCO,29,0,32,0.0,0,0
+957,Wijaya 80,Terakhir Kali,10,0,97,0.0,2,0
+958,Ardhito Pramono,Waking Up Together With You,11,0,151,0.0,2,1
+959,Beach Bunny,Prom Queen,22,0,92,0.0,0,0
+960,NCT DREAM,Beatbox,18,0,29,0.0,0,0
+961,Chintya Gabriella,Percaya Aku,30,0,26,0.0,0,0
+962,Alan Walker,Faded,100,18,3,0.18,1,2
+963,Tenxi,Berubah,10,0,124,0.0,2,1
+964,ROSÃ,Gone,23,3,5,0.13043478260869565,0,0
+965,Taylor Swift,ME!,33,0,11,0.0,0,0
+966,David Kushner,Daylight,15,0,127,0.0,2,0
+967,Armada,Apa Kabar Sayang,25,0,64,0.0,0,0
+968,Barsena Bestandhi,Ruang Baru,10,0,129,0.0,2,1
+969,Ade Govinda,Tanpa Batas Waktu - 8D Version,33,0,31,0.0,0,0
+970,Sarah Suhairi,SAH,9,0,36,0.0,0,0
+971,Ndarboy Genk,Kicau Mania,7,0,66,0.0,0,0
+972,Justine Skye,Collide,19,0,117,0.0,0,0
+973,Ed Sheeran,Happier,107,0,24,0.0,0,0
+974,Sabrina Carpenter,Taste,10,0,134,0.0,2,1
+975,Hailee Steinfeld,Starving,89,19,5,0.21348314606741572,1,2
+976,Justin Bieber,Hold On,27,0,18,0.0,0,0
+977,TWICE,FANCY,41,0,11,0.0,0,0
+978,MAX,Blueberry Eyes,28,0,17,0.0,0,0
+979,Clean Bandit,Rockabye,87,9,7,0.10344827586206896,0,0
+980,Avicii,Without You,61,0,12,0.0,0,0
+981,Faouzia,"RIP, Love",21,0,42,0.0,0,0
+982,FIFTY FIFTY,Cupid,12,0,81,0.0,0,0
+983,BLACKPINK,Pretty Savage,32,1,6,0.03125,0,0
+984,BABYMONSTER,DRIP,9,0,85,0.0,0,0
+985,Kali Uchis,Melting,17,0,80,0.0,0,0
+986,Jonas Brothers,Sucker,33,0,15,0.0,0,0
+987,aespa,Savage,26,0,18,0.0,0,0
+988,My Chemical Romance,Cancer,19,0,124,0.0,2,0
+989,Mighfar Suganda,Anti â Hero,10,0,113,0.0,2,0
+990,Ungu,Cinta Dalam Hati,37,0,37,0.0,0,0
+991,ST12,Putri Iklan,9,0,65,0.0,0,0
+992,Sammy Simorangkir,Tak Mampu Pergi,40,0,131,0.0,0,0
+993,BABYMONSTER,FOREVER,9,0,66,0.0,0,0
+994,Khifnu,Katakan Saja,23,0,11,0.0,0,0
+995,Calvin Harris,Feels,47,12,5,0.2553191489361702,1,2
+996,Noah,"Hidup Untukmu, Mati Tanpamu",6,0,54,0.0,0,0
+997,Sam Smith,Dancing With A Stranger,39,0,19,0.0,0,0
+998,Dialog Senja,Lara,40,0,54,0.0,0,0
+999,Sia,Chandelier,27,0,139,0.0,2,0
+1000,Oliver Tree,Life Goes On,20,0,24,0.0,0,0
+1001,Juan Reza,Ubur Ubur Ikan Lele,10,0,151,0.0,2,1
+1002,Vedo,You Got It,30,0,29,0.0,0,0
+1003,Taylor Swift,Love Story,26,0,26,0.0,0,0
+1004,Post Malone,Goodbyes (Feat. Young Thug),24,0,20,0.0,0,0
+1005,Juice WRLD,Lucid Dreams,62,0,21,0.0,0,0
+1006,Ariana Grande,no tears left to cry,53,10,6,0.18867924528301888,1,2
+1007,Sheila On 7,Hari Bersamanya - Accoustic Version,117,0,121,0.0,0,0
+1008,Yura Yunita,Reflection,32,0,33,0.0,0,0
+1009,ZAYN,Let Me,42,13,1,0.30952380952380953,1,2
+1010,Jikustik,Puisi,54,0,131,0.0,0,0
+1011,Ellie Goulding,Close To Me,50,0,28,0.0,0,0
+1012,Liam Payne,Strip That Down,56,8,8,0.14285714285714285,1,2
+1013,Take That,Patience,11,0,84,0.0,0,0
+1014,The Chainsmokers,Who Do You Love,36,0,26,0.0,0,0
+1015,Perunggu,"Kalibata, 2012",9,0,133,0.0,2,1
+1016,Shawn Mendes,There's Nothing Holdin' Me Back,70,0,14,0.0,0,0
+1017,Stand Here Alone,Hilang Harapan,10,0,149,0.0,2,1
+1018,BTS,ON,38,0,17,0.0,0,0
+1019,Dua Lipa,Levitating,36,0,40,0.0,0,0
+1020,BTS,Black Swan,25,1,5,0.04,0,0
+1021,Keisya Levronka,Jadi Kekasihku Saja,13,0,75,0.0,0,0
+1022,Olivia Rodrigo,honeybee,7,0,97,0.0,2,0
+1023,David Guetta,2U,40,13,2,0.325,1,2
+1024,NMIXX,O.O,18,0,30,0.0,0,0
+1025,Fujii Kaze,æ­»ã¬ã®ãããã,13,0,47,0.0,0,0
+1026,Avenged Sevenfold,Dear God,9,0,83,0.0,0,0
+1027,Hivi!,Siapkah Kau 'Tuk Jatuh Cinta Lagi,97,0,78,0.0,0,0
+1028,Elliot James Reay,I Think They Call This Love,8,0,120,0.0,2,1
+1029,IU,Celebrity,24,0,16,0.0,0,0
+1030,Utopia,Serpihan Hati,9,0,154,0.0,2,1
+1031,ITZY,In the morning,21,3,6,0.14285714285714285,1,0
+1032,Kahitna,Cantik,49,0,109,0.0,0,0
+1033,Yura Yunita,Jalan Pulang,14,0,81,0.0,0,0
+1034,Nuha Bahrin,CASABLANCA,11,0,14,0.0,0,0
+1035,Kygo,It Ain't Me,59,11,3,0.1864406779661017,1,2
+1036,Jonas Blue,Rise,45,5,6,0.1111111111111111,0,0
+1037,Clean Bandit,I Miss You,48,1,10,0.020833333333333332,0,0
+1038,Jessi,ZOOM,13,0,12,0.0,0,0
+1039,Pasto,Aku Pasti Kembali,121,0,117,0.0,0,0
+1040,Charlie Puth,How Long,40,10,6,0.25,1,2
+1041,Dudy Oris,Laksana Surgaku,9,0,148,0.0,2,1
+1042,The Chainsmokers,All We Know,57,18,2,0.3157894736842105,1,2
+1043,NCT U,Make A Wish (Birthday Song),24,0,11,0.0,0,0
+1044,Cash Cash,Hero,35,0,69,0.0,0,0
+1045,Bernadya,Berlari,8,0,111,0.0,2,0
+1046,Eclat Story,Berakhir Sama,23,0,43,0.0,0,0
+1047,Lavina,Pilihan Hatiku,10,0,96,0.0,2,0
+1048,Jaz,Berdua Bersama (Milly & Mamet Original Motion Picture Soundtrack),39,0,21,0.0,0,0
+1049,Eminem,Mockingbird,17,0,116,0.0,0,0
+1050,Guyon Waton,Gampil,10,0,91,0.0,0,0
+1051,Rex Orange County,Hannah Montana,5,0,52,0.0,0,0
+1052,MALIQ & D'Essentials,Begini Begitu,9,0,83,0.0,0,0
+1053,BTS,FAKE LOVE,58,3,1,0.05172413793103448,0,0
+1054,Langit Sore,Rumit,42,0,76,0.0,0,0
+1055,Clean Bandit,Solo,45,5,8,0.1111111111111111,0,0
+1056,BABYMONSTER,BATTER UP,9,0,75,0.0,0,0
+1057,Tulus,Manusia Kuat,43,0,79,0.0,0,0
+1058,Tulus,Tujuh Belas,18,0,11,0.0,0,0
+1059,Vierra,Perih,21,0,101,0.0,0,0
+1060,Nicky Youre,Sunroof,24,0,99,0.0,0,0
+1061,Doja Cat,Paint The Town Red,9,0,65,0.0,0,0
+1062,Aziz Hedra,Somebody's Pleasure - Sped Up,12,0,134,0.0,2,1
+1063,The Panasdalam Bank,Berpisah,43,0,21,0.0,0,0
+1064,Jawsh 685,Savage Love (Laxed â Siren Beat) [BTS Remix],25,0,16,0.0,0,0
+1065,Pop Smoke,What You Know Bout Love,27,0,37,0.0,0,0
+1066,Lyodra,Mengapa Kita #terlanjurmencinta,18,2,10,0.1111111111111111,0,0
+1067,DEABDIL,SPONTAN ( tanpa ) UHUY!,7,0,115,0.0,2,0
+1068,BTS,Yet To Come,9,1,5,0.1111111111111111,0,0
+1069,Geisha,Jika Cinta Dia,9,0,148,0.0,2,1
+1070,5 Seconds of Summer,Youngblood,62,0,19,0.0,0,0
+1071,Adrian Khalif,Asumsi,7,0,112,0.0,2,0
+1072,Jimin,With you,13,0,23,0.0,0,0
+1073,Terry,Di Persimpangan Dilema,31,0,42,0.0,0,0
+1074,Calum Scott,Heaven,21,0,82,0.0,0,0
+1075,Masked Wolf,Astronaut In The Ocean,28,0,55,0.0,0,0
+1076,aespa,Black Mamba,26,0,11,0.0,0,0
+1077,The Chainsmokers,This Feeling,43,0,16,0.0,0,0
+1078,Yura Yunita,Tanda,7,0,106,0.0,2,0
+1079,Angga Candra,Sekecewa Itu,9,0,146,0.0,2,1
+1080,Elley DuhÃ©,MIDDLE OF THE NIGHT,23,0,77,0.0,0,0
+1081,Acha Septriasa,Sampai Menutup Mata,9,0,142,0.0,2,1
+1082,LISA,Rockstar,7,0,73,0.0,0,0
+1083,Kodaline,All I Want,92,0,63,0.0,0,0
+1084,Noah,Yang Terdalam,15,0,26,0.0,0,0
+1085,Roddy Ricch,The Box,27,0,46,0.0,0,0
+1086,Justin Bieber,Confident - Single Version,7,0,104,0.0,2,0
+1087,Olivia Rodrigo,favorite crime,30,0,57,0.0,0,0
+1088,Major Lazer,Cold Water,57,20,1,0.3508771929824561,1,2
+1089,Sheryl Sheinafia,Sweet Talk,58,0,18,0.0,0,0
+1090,Justin Bieber,Holy,31,0,36,0.0,0,0
+1091,DJ Snake,Middle,76,15,2,0.19736842105263158,1,2
+1092,ZAYN,I Donât Wanna Live Forever (Fifty Shades Darker),62,14,4,0.22580645161290322,1,2
+1093,Ed Sheeran,Shivers,27,0,59,0.0,0,0
+1094,The Weeknd,Save Your Tears,26,0,34,0.0,0,0
+1095,Monair B,One in a Million,7,0,121,0.0,2,0
+1096,Jourdy Pranata,Hujan,20,0,49,0.0,0,0
+1097,Paul Partohap,THANK YOU 4 LOVINâ ME,18,0,87,0.0,0,0
+1098,Brisia Jodie,Seandainya,36,0,25,0.0,0,0
+1099,Billie Eilish,everything i wanted,26,0,31,0.0,0,0
+1100,Rizky Febian,Ragu,34,0,49,0.0,0,0
+1101,CKay,love nwantiti (ah ah ah),22,0,48,0.0,0,0
+1102,Oasis,Don't Look Back in Anger - Remastered,38,0,93,0.0,0,0
+1103,The Chainsmokers,Paris,55,14,2,0.2545454545454545,1,2
+1104,Hearts2Hearts,The Chase,7,0,83,0.0,2,0
+1105,Billie Eilish,when the party's over,47,0,55,0.0,0,0
+1106,Jung Kook,Standing Next to You,7,0,51,0.0,0,0
+1107,Labrinth,Jealous,59,0,12,0.0,0,0
+1108,ITZY,Not Shy,25,2,6,0.08,0,0
+1109,BoyWithUke,Toxic,21,0,52,0.0,0,0
+1110,Celine & Nadya,Lugu,30,0,58,0.0,0,0
+1111,Nosstress,"Semoga, Ya",45,0,150,0.0,0,0
+1112,Martin Garrix,So Far Away,36,9,6,0.25,1,2
+1113,Denny Caknan,Ropang,7,0,119,0.0,2,0
+1114,Fourtwnty,Kusut,55,0,94,0.0,0,0
+1115,Ghost,Mary On A Cross,20,0,129,0.0,2,0
+1116,Rizky Febian,Malam Rawan,6,0,81,0.0,2,0
+1117,Denny Caknan,Widodari,29,0,100,0.0,0,0
+1118,Wahyu Selow,Selow,27,7,4,0.25925925925925924,1,2
+1119,Tulus,Ingkar,16,0,14,0.0,0,0
+1120,JP Saxe,If The World Was Ending,43,0,140,0.0,0,0
+1121,Justin Bieber,Sorry,53,0,24,0.0,0,0
+1122,TWICE,Feel Special,27,0,14,0.0,0,0
+1123,Shanna Shannon,Rela,18,0,50,0.0,0,0
+1124,Queen,Bohemian Rhapsody - Remastered 2011,34,3,4,0.08823529411764706,0,0
+1125,USHER,Hey Daddy (Daddy's Home),9,0,126,0.0,2,1
+1126,BLACKPINK,DDU-DU DDU-DU,34,2,1,0.058823529411764705,0,0
+1127,TREASURE,JIKJIN,17,0,35,0.0,0,0
+1128,Fatin,Kaulah Kamuku,6,0,93,0.0,2,0
+1129,Dewa,Mistikus Cinta,7,0,149,0.0,2,1
+1130,Taylor Swift,All Too Well (10 Minute Version) (Taylor's Version) (From The Vault),11,2,7,0.18181818181818182,1,2
+1131,PinkPantheress,Boy's a liar Pt. 2,11,0,108,0.0,2,0
+1132,Avicii,Lonely Together,45,0,16,0.0,0,0
+1133,Naif,Jikalau,39,0,113,0.0,0,0
+1134,Bebe Rexha,Meant to Be,50,0,25,0.0,0,0
+1135,BOL4,Some,25,0,33,0.0,0,0
+1136,Tyla,Water,10,0,153,0.0,2,1
+1137,Nabila Taqiyyah,Tak Semudah Hompimpa,6,0,109,0.0,2,0
+1138,TWICE,What is Love?,53,0,40,0.0,0,0
+1139,BLACKPINK,JUMP,5,0,41,0.0,0,0
+1140,The Chainsmokers,Don't Let Me Down,74,26,1,0.35135135135135137,1,2
+1141,Cheat Codes,No Promises,51,0,12,0.0,0,0
+1142,NAYEON,POP!,14,0,56,0.0,0,0
+1143,Julia Michaels,Issues,68,0,17,0.0,0,0
+1144,Claire Rosinkranz,Backyard Boy,23,0,35,0.0,0,0
+1145,SEVENTEEN,Super,8,0,56,0.0,0,0
+1146,Dengarkan Dia,Teman Tapi Menikah,72,0,78,0.0,0,0
+1147,Drake,Toosie Slide,19,0,26,0.0,0,0
+1148,Ariana Grande,Side To Side,69,13,7,0.18840579710144928,1,2
+1149,Justin Bieber,Off My Face,26,0,100,0.0,0,0
+1150,Ariana Grande,boyfriend,20,0,22,0.0,0,0
+1151,88rising,Indigo,24,0,26,0.0,0,0
+1152,Adele,When We Were Young,99,0,19,0.0,0,0
+1153,Jonas Blue,Perfect Strangers,73,0,11,0.0,0,0
+1154,Lil Mosey,Blueberry Faygo,22,0,30,0.0,0,0
+1155,Post Malone,Better Now,53,0,20,0.0,0,0
+1156,Doja Cat,Like That,17,0,22,0.0,0,0
+1157,Aya Nakamura,Copines,20,0,29,0.0,0,0
+1158,SZA,Good Days,19,0,30,0.0,0,0
+1159,Jonas Blue,By Your Side,64,0,15,0.0,0,0
+1160,Ed Sheeran,Perfect Duet (Ed Sheeran & BeyoncÃ©),47,3,6,0.06382978723404255,0,0
+1161,Gryffin,Tie Me Down,24,0,24,0.0,0,0
+1162,Lady Gaga,Sour Candy,18,2,2,0.1111111111111111,0,0
+1163,Utopia,Antara Ada dan Tiada,7,0,159,0.0,2,1
+1164,Khalid,Better,39,0,15,0.0,0,0
+1165,AZKA SLIDE,Rock My Body,3,0,35,0.0,0,0
+1166,Drake,In My Feelings,22,7,1,0.3181818181818182,1,2
+1167,Dua Lipa,Levitating,24,0,38,0.0,0,0
+1168,Zack Tabudlo,Pano,14,0,133,0.0,2,1
+1169,Ariana Grande,Daydreamin',16,0,146,0.0,2,1
+1170,Rizky Febian,Salah,20,0,59,0.0,0,0
+1171,Adele,All I Ask,74,0,22,0.0,0,0
+1172,Feby Putri,Bernaung,6,0,104,0.0,2,0
+1173,V,Love Me Again,8,0,81,0.0,0,0
+1174,Devano,Menyimpan Rasa,35,0,28,0.0,0,0
+1175,Tyla,CHANEL,6,0,141,0.0,2,1
+1176,gamaliÃ©l,A Whole New World,15,2,9,0.13333333333333333,0,0
+1177,Sunjae,I'm Missing You,16,0,26,0.0,0,0
+1178,Tiara Andini,365,18,0,45,0.0,0,0
+1179,King Promise,Terminator,8,0,117,0.0,2,0
+1180,Tommy Richman,MILLION DOLLAR BABY,8,0,147,0.0,2,1
+1181,Lil Nas X,Old Town Road - Remix,25,0,35,0.0,0,0
+1182,Justine Skye,Collide (Sped Up Remix),14,0,146,0.0,2,1
+1183,G-Eazy,Good Life,42,8,3,0.19047619047619047,1,2
+1184,Armada,Bebaskan Diriku,15,0,110,0.0,0,0
+1185,Reality Club,Am I Bothering You?,8,0,103,0.0,2,0
+1186,DJ Xen,DJ SO ASU - Pelukan Yang Hangat,4,0,56,0.0,0,0
+1187,TheOvertunes,Takkan Kemana,38,0,47,0.0,0,0
+1188,HWASA,Maria,18,0,20,0.0,0,0
+1189,MASDO,Janji Manis,17,0,45,0.0,0,0
+1190,Sheila On 7,Sephia,6,0,148,0.0,2,1
+1191,Shawn Mendes,In My Blood,47,0,12,0.0,0,0
+1192,Faris Adam,Stecu,1,1,3,1.0,1,2
+1193,TWICE,The Feels,22,0,68,0.0,0,0
+1194,BTS,Make It Right,18,0,23,0.0,0,0
+1195,Martin Garrix,In the Name of Love,57,13,4,0.22807017543859648,1,2
+1196,TWICE,I CAN'T STOP ME,21,0,15,0.0,0,0
+1197,Rihanna,Kiss It Better,8,0,124,0.0,2,1
+1198,Mahalini,Janji Kita,23,0,136,0.0,2,0
+1199,ITZY,ë¬ë¼ë¬ë¼ (DALLA DALLA),26,4,6,0.15384615384615385,1,2
+1200,.Feast,Berita Kehilangan,27,0,100,0.0,0,0
+1201,Miguel,Sure Thing,10,0,106,0.0,2,0
+1202,BLACKPINK,FOREVER YOUNG - KR Ver.,30,0,17,0.0,0,0
+1203,Sheila On 7,Tunggu Aku Di Jakarta,5,0,82,0.0,2,0
+1204,Dere,Berisik,20,0,94,0.0,0,0
+1205,Niall Horan,Too Much To Ask,36,0,12,0.0,0,0
+1206,Aldy Maldini,Biar Aku Yang Pergi,81,0,86,0.0,0,0
+1207,Demi Lovato,Sorry Not Sorry,37,0,13,0.0,0,0
+1208,Drake,God's Plan,35,7,4,0.2,1,2
+1209,aespa,Dreams Come True,16,0,50,0.0,0,0
+1210,Ten2Five,Hanya Untuk-Mu,5,0,102,0.0,2,1
+1211,Maman Fvndy,Body Pata Pata,5,0,118,0.0,2,1
+1212,Khalid,Talk,27,0,27,0.0,0,0
+1213,Alan Walker,Alone,52,1,10,0.019230769230769232,0,0
+1214,EXO,Love Shot,33,1,7,0.030303030303030304,0,0
+1215,RAYE,Escapism.,11,0,130,0.0,2,1
+1216,RealestK,Love Me,13,0,50,0.0,0,0
+1217,Utha Likumahuwa,Sesaat Kau Hadir,17,0,76,0.0,0,0
+1218,Jeremy Zucker,comethru (bonus track),21,0,36,0.0,0,0
+1219,Evan Loss,Full Senyum Sayang,13,0,58,0.0,0,0
+1220,BTS,Film out,18,1,9,0.05555555555555555,0,0
+1221,Hanin Dhiya,Suatu Saat Nanti,32,0,41,0.0,0,0
+1222,Noah,Bintang Di Surga,9,0,80,0.0,0,0
+1223,One Direction,Story of My Life,6,0,79,0.0,2,0
+1224,DâMASIV,Pergilah Kasih,34,0,139,0.0,0,0
+1225,BLACKPINK,BOOMBAYAH - KR Ver.,57,0,79,0.0,0,0
+1226,Bernadya,Ambang Pintu,6,0,129,0.0,2,1
+1227,Olivia Rodrigo,stupid song,6,0,185,0.0,2,1
+1228,Conan Gray,Memories,11,0,154,0.0,2,1
+1229,Sia,Thunderclouds,27,3,7,0.1111111111111111,0,0
+1230,Post Malone,rockstar,45,0,24,0.0,0,0
+1231,Shania Yan,Nothing's Gonna Change My Love For You,20,0,53,0.0,0,0
+1232,Billie Eilish,idontwannabeyouanymore,41,0,80,0.0,0,0
+1233,Faouzia,Minefields,19,0,62,0.0,0,0
+1234,Honey Jemlan,"I Like You So Much, You'll Know It",17,0,20,0.0,0,0
+1235,Shawn Mendes,Imagination,49,0,126,0.0,0,0
+1236,BLACKPINK,Don't Know What To Do,22,1,10,0.045454545454545456,0,0
+1237,Taylor Swift,You Need To Calm Down,18,0,25,0.0,0,0
+1238,Maroon 5,Don't Wanna Know,39,18,3,0.46153846153846156,1,2
+1239,d4vd,Sleep Well,9,0,168,0.0,2,1
+1240,ENHYPEN,FEVER,20,0,53,0.0,0,0
+1241,Ed Sheeran,Thinking out Loud,133,0,86,0.0,0,0
+1242,Kaash Paige,Love Songs - Bonus,11,0,101,0.0,2,0
+1243,NCT DREAM,Broken Melodies,6,0,59,0.0,0,0
+1244,Chase Atlantic,Swim,6,0,137,0.0,2,1
+1245,SAINt JHN,Roses - Imanbek Remix,21,0,53,0.0,0,0
+1246,vaultboy,everything sucks,15,0,34,0.0,0,0
+1247,Joji,Die For You,12,0,92,0.0,0,0
+1248,Fiersa Besari,Juara Kedua,41,0,92,0.0,0,0
+1249,88rising,La La Lost You,25,0,56,0.0,0,0
+1250,Jung Seung Hwan,Day & Night,21,0,48,0.0,0,0
+1251,Jaz,Dari Mata,76,0,25,0.0,0,0
+1252,Hivi!,Siapkah Kau 'Tuk Jatuh Cinta Lagi,45,0,109,0.0,0,0
+1253,TWICE,Alcohol-Free,14,0,17,0.0,0,0
+1254,My Chemical Romance,I Don't Love You,6,0,157,0.0,2,1
+1255,raissa anggiani,Losing Us.,13,0,162,0.0,2,1
+1256,Elton John,Cold Heart - PNAU Remix,22,0,110,0.0,0,0
+1257,Christina Perri,A Thousand Years,11,0,168,0.0,2,1
+1258,Beach Bunny,Cloud 9,25,0,89,0.0,0,0
+1259,Justin Bieber,Anyone,18,0,18,0.0,0,0
+1260,Reality Club,Alexandra,9,0,163,0.0,2,1
+1261,Khalid,Location,61,0,56,0.0,0,0
+1262,Hindia,Evakuasi,14,0,121,0.0,2,1
+1263,Shawn Mendes,Monster (Shawn Mendes & Justin Bieber),15,0,28,0.0,0,0
+1264,Yellow Claw,Hush,13,1,7,0.07692307692307693,0,0
+1265,The Chainsmokers,Call You Mine,23,0,27,0.0,0,0
+1266,Naughty Boy,La La La,5,0,108,0.0,2,1
+1267,Guyon Waton,Menepi Cover,27,0,96,0.0,0,0
+1268,V,Sweet Night,24,0,40,0.0,0,0
+1269,Marshmello,Alone,55,4,9,0.07272727272727272,0,0
+1270,Arvian Dwi,Ajarkan Aku...,18,0,62,0.0,0,0
+1271,Bruno Mars,24K Magic,47,3,9,0.06382978723404255,0,0
+1272,Woro Widowati,Dalan Liyane,30,0,131,0.0,0,0
+1273,Naura Ayu,Jalan Tengah,17,0,82,0.0,0,0
+1274,Troye Sivan,YOUTH,66,0,26,0.0,0,0
+1275,Kygo,Stargazing,35,0,14,0.0,0,0
+1276,Masdddho,KISINAN,7,0,149,0.0,2,1
+1277,Doel Sumbang,Teteh,6,0,124,0.0,2,0
+1278,The Weeknd,I Feel It Coming,45,0,11,0.0,0,0
+1279,POTRET,Mungkin,30,0,99,0.0,0,0
+1280,Jeff Bernat,Call You Mine,25,0,81,0.0,0,0
+1281,Sam Smith,Too Good At Goodbyes - Edit,8,8,1,1.0,1,2
+1282,Rich Brian,Glow Like Dat,38,0,14,0.0,0,0
+1283,The Weeknd,Call Out My Name,24,0,11,0.0,0,0
+1284,NCT DREAM,Life Is Still Going On,21,0,77,0.0,0,0
+1285,Taylor Swift,Look What You Made Me Do,23,7,2,0.30434782608695654,1,2
+1286,BTS,Blue & Grey,19,1,4,0.05263157894736842,0,0
+1287,BABYMONSTER,LIKE THAT,7,0,157,0.0,2,1
+1288,Rizky Febian,Penantian Berharga,57,0,22,0.0,0,0
+1289,JEON SOMI,BIRTHDAY,17,0,20,0.0,0,0
+1290,Ariana Grande,"break up with your girlfriend, i'm bored",21,2,8,0.09523809523809523,0,0
+1291,BTS,DNA,47,3,5,0.06382978723404255,0,0
+1292,Peggy Gou,(It Goes Like) Nanana - Edit,7,0,123,0.0,2,0
+1293,Raisa,Kali Kedua,89,1,7,0.011235955056179775,0,0
+1294,Ada Band,Haruskah Kumati,79,0,139,0.0,0,0
+1295,Cheat Codes,Stay With You,44,0,31,0.0,0,0
+1296,Rony Parulian,Pesona Sederhana,5,0,141,0.0,2,1
+1297,Duncan Laurence,Arcade,22,0,70,0.0,0,0
+1298,TWICE,MORE & MORE,15,1,9,0.06666666666666667,0,0
+1299,Anji,Dia - Hits Single,54,0,12,0.0,0,0
+1300,BTS,Stay Gold,18,0,18,0.0,0,0
+1301,Kep1er,WA DA DA,15,0,60,0.0,0,0
+1302,Nabih Fvnky Remix,Menungso Oratoto,4,0,119,0.0,2,1
+1303,JP Saxe,"Hey Stupid, I Love You",21,0,75,0.0,0,0
+1304,NF,Let You Down,28,0,15,0.0,0,0
+1305,Olivia Rodrigo,All I Want,18,0,53,0.0,0,0
+1306,Bazzi,Mine,36,0,15,0.0,0,0
+1307,YK FVNKY,DJ TIWAS TAK GONDELI TENANAN ( KISINAN ),7,0,172,0.0,2,1
+1308,T.R.I.A.D,Selir Hati,12,0,91,0.0,0,0
+1309,Dipha Barus,All Good,50,0,19,0.0,0,0
+1310,BLACKPINK,Bet You Wanna,9,2,4,0.2222222222222222,1,2
+1311,SEVENTEEN,HOT,16,0,80,0.0,0,0
+1312,mgk,Bad Things - With Camila Cabello,29,11,5,0.3793103448275862,1,2
+1313,Arvian Dwi,Hatimu Milik Dia,5,0,155,0.0,2,1
+1314,Ziva Magnolya,Munafik,12,0,61,0.0,0,0
+1315,Float,Pulang,102,0,105,0.0,0,0
+1316,Yellow Claw,Till It Hurts,95,0,30,0.0,0,0
+1317,Kate Bush,Running Up That Hill (A Deal With God),11,0,50,0.0,0,0
+1318,BLACKPINK,Love To Hate Me,12,1,7,0.08333333333333333,0,0
+1319,Rudimental,These Days,28,6,8,0.21428571428571427,1,2
+1320,Doja Cat,Boss Bitch,16,0,31,0.0,0,0
+1321,Arsy Widianto,Sejauh Dua Benua,19,0,60,0.0,0,0
+1322,Kendrick Lamar,All The Stars,25,8,4,0.32,1,2
+1323,Logic,1-800-273-8255,39,0,27,0.0,0,0
+1324,Woro Widowati,Menepi,24,0,104,0.0,0,0
+1325,Post Malone,Wow.,28,0,35,0.0,0,0
+1326,Haico,Bahagia Bersamamu,17,0,37,0.0,0,0
+1327,LANY,XXL,4,0,114,0.0,2,1
+1328,Sheila On 7,Kita - Acoustic,112,0,90,0.0,0,0
+1329,Calvin Harris,This Is What You Came For,50,19,1,0.38,1,2
+1330,Bernadya,Kita Kubur Sampai Mati,5,0,155,0.0,2,1
+1331,HONNE,Location Unknown â,22,0,48,0.0,0,0
+1332,Post Malone,Psycho,30,5,6,0.16666666666666666,1,2
+1333,James Arthur,Naked,37,0,32,0.0,0,0
+1334,James Arthur,Impossible,5,0,174,0.0,2,1
+1335,*NSYNC,Bye Bye Bye,5,0,145,0.0,2,1
+1336,Maroon 5,Beautiful Mistakes,18,0,49,0.0,0,0
+1337,LANY,you!,5,0,147,0.0,2,1
+1338,Twenty One Pilots,Heathens,45,11,3,0.24444444444444444,1,2
+1339,Martin Garrix,Ocean,24,4,8,0.16666666666666666,1,2
+1340,Jaz,Katakan,17,0,42,0.0,0,0
+1341,Taylor Swift,exile,7,0,28,0.0,0,0
+1342,Kunto Aji,Selaras,18,0,49,0.0,0,0
+1343,Nyoman Paul,The Way You Look At Me,6,0,151,0.0,2,1
+1344,Harry Styles,Coming Up Roses,4,0,124,0.0,2,1
+1345,LANY,'Cause You Have To,4,0,130,0.0,2,1
+1346,AURORA,Runaway,21,0,75,0.0,0,0
+1347,One Direction,Perfect,23,0,63,0.0,0,0
+1348,Kendrick Lamar,HUMBLE.,48,0,23,0.0,0,0
+1349,Sia,Cheap Thrills,64,7,9,0.109375,0,0
+1350,Justin Bieber,Never Say Never,4,0,118,0.0,2,1
+1351,Shawn Mendes,Wonder,15,0,28,0.0,0,0
+1352,iCannn,DJ Tor Monitor Ketua,3,0,65,0.0,2,0
+1353,IU,Love wins all,6,0,147,0.0,2,1
+1354,Lana Del Rey,Radio,7,0,158,0.0,2,1
+1355,Billie Eilish,wish you were gay,23,0,31,0.0,0,0
+1356,Sasya Arkhisna,NEMEN,6,0,111,0.0,2,0
+1357,Judika,Putus Atau Terus,19,0,36,0.0,0,0
+1358,Dua Lipa,Break My Heart,17,0,52,0.0,0,0
+1359,Lomba Sihir,Ribuan Memori,5,0,165,0.0,2,1
+1360,Starley,Call On Me - Ryan Riback Extended Remix,38,0,19,0.0,0,0
+1361,Zara Larsson,Lush Life,55,0,21,0.0,0,0
+1362,Cakra Khan,Kepada Hati,7,0,161,0.0,2,1
+1363,Shawn Mendes,Lost In Japan,39,0,27,0.0,0,0
+1364,Maher Zain,Qalbi Fil Madinah,4,0,89,0.0,2,1
+1365,Naif,Air & Api,25,0,114,0.0,0,0
+1366,girl in red,we fell in love in october,11,0,112,0.0,2,0
+1367,Camila Cabello,Never Be the Same,29,0,20,0.0,0,0
+1368,Jimin,Who,5,0,139,0.0,2,1
+1369,Ekhsan,Pergi Tak Meninggalkan,10,0,54,0.0,0,0
+1370,Alan Walker,Tired,37,0,31,0.0,0,0
+1371,iKON,KILLING ME,23,0,15,0.0,0,0
+1372,LANY,Malibu Nights,25,0,126,0.0,0,0
+1373,JENNIE,You & Me,5,0,98,0.0,2,1
+1374,Marion Jola,Pergi Menjauh,21,0,24,0.0,0,0
+1375,NCT DREAM,Dive Into You,16,0,26,0.0,0,0
+1376,Ed Sheeran,Castle on the Hill,43,2,8,0.046511627906976744,0,0
+1377,Happy Asmara,Rungkad,9,0,135,0.0,2,1
+1378,Sam Smith,Like I Can,14,0,56,0.0,0,0
+1379,Lauv,Paris in the Rain,33,0,27,0.0,0,0
+1380,DJ Buncit,Dj Gak Pake Lama,5,0,123,0.0,2,1
+1381,Brisia Jodie,Rekah,14,0,46,0.0,0,0
+1382,TOMORROW X TOGETHER,0X1=LOVESONG (I Know I Love You) feat. Seori,16,0,45,0.0,0,0
+1383,The Weeknd,Die For You - Remix,2,1,8,0.5,1,2
+1384,Justin Timberlake,"CAN'T STOP THE FEELING! (Original Song from DreamWorks Animation's ""TROLLS"")",54,11,3,0.2037037037037037,1,2
+1385,Ed Sheeran,Dive,61,0,32,0.0,0,0
+1386,Loreen,Tattoo,6,0,163,0.0,2,1
+1387,Girls' Generation,FOREVER 1,9,0,50,0.0,0,0
+1388,IZ*ONE,La Vie en Rose,24,0,18,0.0,0,0
+1389,Red Velvet,Queendom,13,0,38,0.0,0,0
+1390,Rich Brian,Dat $tick,84,0,73,0.0,0,0
+1391,Mark Lee,Child,9,0,38,0.0,0,0
+1392,i-dle,Nxde,10,0,98,0.0,2,0
+1393,BTS,Take Two,4,0,39,0.0,0,0
+1394,Ariana Grande,My Everything,20,0,69,0.0,0,0
+1395,The Weeknd,Popular,6,0,176,0.0,2,1
+1396,Tangga,Cinta Begini,38,0,107,0.0,0,0
+1397,Barasuara,Pancarona,4,0,138,0.0,2,1
+1398,Red Velvet,Bad Boy,43,0,16,0.0,0,0
+1399,Monita Tahalea,Memulai Kembali,106,0,74,0.0,0,0
+1400,gnash,"i hate u, i love u",52,0,12,0.0,0,0
+1401,88rising,History,32,0,49,0.0,0,0
+1402,Benson Boone,Beautiful Things,5,0,120,0.0,2,1
+1403,Glenn Fredly,Kembali Ke Awal,16,0,46,0.0,0,0
+1404,ENHYPEN,Bite Me,6,0,136,0.0,2,1
+1405,Tulus,Nala,10,0,38,0.0,0,0
+1406,Keala Settle,This Is Me,25,3,3,0.12,0,0
+1407,Rey Mbayang,Di Sepertiga Malam,11,0,29,0.0,0,0
+1408,Tulus,Satu Kali,8,0,18,0.0,0,0
+1409,DJ Snake,A Different Way,29,0,33,0.0,0,0
+1410,Via Vallen,Meraih Bintang,15,5,1,0.3333333333333333,1,2
+1411,Hindia,Apapun Yang Terjadi,18,0,69,0.0,0,0
+1412,Alessia Cara,How Far I'll Go,33,0,11,0.0,0,0
+1413,Cash Cash,All My Love,37,0,24,0.0,0,0
+1414,Tiko,Stressed Out,10,0,55,0.0,0,0
+1415,Drake,One Dance,47,12,6,0.2553191489361702,1,2
+1416,TWICE,YES or YES,21,0,14,0.0,0,0
+1417,AyUb YETE,DJ KARNA SU SAYANG SKA 86 MENGKANE,4,0,54,0.0,0,0
+1418,Justin Bieber,Friends,22,3,7,0.13636363636363635,1,0
+1419,Mike Posner,I Took A Pill In Ibiza - Seeb Remix,61,17,4,0.2786885245901639,1,2
+1420,USHER,My Boo,14,0,35,0.0,0,0
+1421,DâMASIV,Cinta Ini Membunuhku,8,0,79,0.0,0,0
+1422,SZA,BMF,4,0,128,0.0,2,1
+1423,Cardi B,WAP,14,0,41,0.0,0,0
+1424,BTS,Run BTS,7,0,16,0.0,0,0
+1425,Rita Ora,Anywhere,35,0,34,0.0,0,0
+1426,Arctic Monkeys,Do I Wanna Know?,12,0,120,0.0,2,1
+1427,Harry Styles,Falling,18,0,118,0.0,0,0
+1428,The Vamps,All Night,38,0,16,0.0,0,0
+1429,KISS OF LIFE,Igloo,4,0,176,0.0,2,1
+1430,JKT48,Fortune Cookie Yang Mencinta,10,0,46,0.0,0,0
+1431,Khalid,Love Lies,22,2,7,0.09090909090909091,0,0
+1432,Lukas Graham,7 Years,43,7,5,0.16279069767441862,1,2
+1433,Coldplay,Hymn for the Weekend,70,5,9,0.07142857142857142,0,0
+1434,LE SSERAFIM,EASY,5,0,149,0.0,2,1
+1435,Joji,SLOW DANCING IN THE DARK,23,0,86,0.0,0,0
+1436,SHAUN,Way Back Home,22,0,80,0.0,0,0
+1437,Tiara Andini,Gemintang Hatiku,12,0,50,0.0,0,0
+1438,Billie Eilish,bury a friend,21,0,30,0.0,0,0
+1439,Maman Fvndy,Nan Ko Paham,3,0,100,0.0,2,1
+1440,DJ ManikCi,DJ STECU STELAN CUEK - KALAU MEMANG COCOK BISA DATANG KERUMAH,3,0,97,0.0,2,1
+1441,Guyon Waton,Nemen,5,0,175,0.0,2,1
+1442,OKAAY,Peneman Malam Sepi,10,0,74,0.0,0,0
+1443,David Guetta,Don't Leave Me Alone,23,0,33,0.0,0,0
+1444,i-dle,TOMBOY,12,0,80,0.0,0,0
+1445,Steve Lacy,Bad Habit,12,0,136,0.0,2,1
+1446,DJ Mamang,Aku Dah Lupa,4,0,135,0.0,2,1
+1447,LE SSERAFIM,UNFORGIVEN,5,0,117,0.0,2,1
+1448,Imagine Dragons,Enemy,13,0,98,0.0,0,0
+1449,Red Velvet,Future,16,0,56,0.0,0,0
+1450,Macklemore,Glorious,28,0,28,0.0,0,0
+1451,EXO,Tempo,18,2,2,0.1111111111111111,0,0
+1452,Kalia Siska,Ku Puja Puja - DJ Kentrung Remix,18,0,109,0.0,0,0
+1453,Rizky Febian,Menari,18,0,21,0.0,0,0
+1454,Dipha Barus,Money Honey (Count Me In),22,0,21,0.0,0,0
+1455,Tulus,Kelana,8,0,31,0.0,0,0
+1456,Tulus,Teman Hidup,22,0,140,0.0,2,0
+1457,Budi Doremi,Ada Untukmu,4,0,176,0.0,2,1
+1458,blackbear,hot girl bummer,16,0,76,0.0,0,0
+1459,BTS,Butter,7,0,28,0.0,0,0
+1460,Glenn Fredly,Kasih Putih,15,0,17,0.0,0,0
+1461,Kygo,First Time,27,0,12,0.0,0,0
+1462,JEON SOMI,XOXO,11,0,50,0.0,0,0
+1463,IVE,Kitsch,6,0,130,0.0,2,1
+1464,Lady Gaga,I'll Never Love Again - Film Version,23,0,33,0.0,0,0
+1465,Glenn Fredly,Sedih Tak Berujung,18,0,30,0.0,0,0
+1466,Raisa,Usai Di Sini,75,0,60,0.0,0,0
+1467,Rossa,Bulan Dikekang Malam,5,0,84,0.0,2,0
+1468,Bruno Mars,Smokin Out The Window,10,0,51,0.0,0,0
+1469,NewJeans,New Jeans,5,0,96,0.0,2,1
+1470,EVERGLOW,DUN DUN,12,0,29,0.0,0,0
+1471,Rita Ora,Your Song,29,0,23,0.0,0,0
+1472,Kali Uchis,telepatÃ­a,14,0,53,0.0,0,0
+1473,Jason Derulo,Swalla,30,0,22,0.0,0,0
+1474,Billie Eilish,bad guy,8,0,20,0.0,0,0
+1475,PSY,That That (prod. & feat. SUGA of BTS),7,0,41,0.0,0,0
+1476,Lil Uzi Vert,XO TOUR Llif3,45,0,52,0.0,0,0
+1477,Mike Perry,The Ocean,48,0,18,0.0,0,0
+1478,Payung Teduh,Di Atas Meja,30,1,9,0.03333333333333333,0,0
+1479,The Weeknd,Save Your Tears,13,0,37,0.0,0,0
+1480,Raisa,Mantan Terindah,81,0,123,0.0,0,0
+1481,NCT 127,Favorite (Vampire),11,0,39,0.0,0,0
+1482,Stray Kids,Godâs Menu,12,0,53,0.0,0,0
+1483,Axwell /\ Ingrosso,Dreamer,28,0,27,0.0,0,0
+1484,DaBaby,ROCKSTAR,17,0,86,0.0,0,0
+1485,JEON SOMI,DUMB DUMB,11,0,43,0.0,0,0
+1486,NCT U,90's Love,14,0,50,0.0,0,0
+1487,Vierra,Jadi Yang Kuinginkan,10,0,155,0.0,2,1
+1488,TOMORROW X TOGETHER,Anti-Romantic,15,0,54,0.0,0,0
+1489,Post Malone,Congratulations,49,0,48,0.0,0,0
+1490,Tulus,Remedi,8,0,32,0.0,0,0
+1491,Niall Horan,Slow Hands,31,0,28,0.0,0,0
+1492,Hailee Steinfeld,Capital Letters,28,0,29,0.0,0,0
+1493,Glenn Fredly,Akhir Cerita Cinta - Ost. Cinta Silver (Re-arrange Version),20,0,36,0.0,0,0
+1494,Steve Aoki,Waste It On Me,17,1,3,0.058823529411764705,0,0
+1495,Twenty One Pilots,Ride,50,0,11,0.0,0,0
+1496,BLACKPINK,You Never Know,9,1,10,0.1111111111111111,0,0
+1497,Noah,Menunggumu,5,0,182,0.0,2,1
+1498,Siti Badriah,Lagi Syantik,18,1,8,0.05555555555555555,0,0
+1499,Remember of Today,Pergi Hilang Dan Lupakan,18,0,131,0.0,2,0
+1500,Ed Sheeran,Galway Girl,40,0,14,0.0,0,0
+1501,TAEYEON,Fine,24,0,69,0.0,0,0
+1502,Pamungkas,Wait a Minute,18,0,120,0.0,2,0
+1503,Rizky Febian,Hargai Cinta,23,0,37,0.0,0,0
+1504,Ariana Grande,God is a woman,18,0,11,0.0,0,0
+1505,RM,Wild Flower,7,0,125,0.0,2,0
+1506,BLACKPINK,Forever Young,23,1,8,0.043478260869565216,0,0
+1507,Lil Dicky,Earth,16,0,39,0.0,0,0
+1508,Olivia Rodrigo,"jealousy, jealousy",18,0,121,0.0,2,0
+1509,HONNE,no song without you,11,0,34,0.0,0,0
+1510,Taylor Swift,willow,13,0,35,0.0,0,0
+1511,FIFTY FIFTY,Cupid - Twin Version,3,0,23,0.0,0,0
+1512,One Direction,Walking in the Wind,11,0,44,0.0,0,0
+1513,BLACKPINK,PLAYING WITH FIRE - KR Ver.,40,0,112,0.0,0,0
+1514,Shawn Mendes,Mercy,45,0,24,0.0,0,0
+1515,Hindia,Besok Mungkin Kita Sampai,16,0,102,0.0,0,0
+1516,BTS,ON (Feat. Sia),7,0,11,0.0,0,0
+1517,Red Velvet,IRENE & SEULGI - Monster,11,0,16,0.0,0,0
+1518,Lana Del Rey,Doin' Time,10,0,140,0.0,2,1
+1519,Camila Cabello,Liar,15,0,90,0.0,0,0
+1520,Lady Gaga,Rain On Me,10,0,26,0.0,0,0
+1521,88rising,California,10,0,40,0.0,0,0
+1522,Taylor Swift,Guilty as Sin?,4,0,167,0.0,2,1
+1523,Tata Janeeta,Sang Penggoda,25,0,34,0.0,0,0
+1524,Bruno Mars,Finesse - Remix; feat. Cardi B,23,0,18,0.0,0,0
+1525,Anneth,Tetap Untukmu,14,0,83,0.0,0,0
+1526,Sabyan Gambus,Ya Jamalu,18,1,10,0.05555555555555555,0,0
+1527,Heyek Crew,Suwung,6,0,144,0.0,2,1
+1528,Seventeen,Kemarin,11,4,4,0.36363636363636365,1,2
+1529,Last Child,Tak Pernah Ternilai,5,0,171,0.0,2,1
+1530,kira,Meant 2 Be,14,0,132,0.0,2,1
+1531,Kharis Sopan,Jauh Ko Pergi,3,0,140,0.0,2,1
+1532,Chase Atlantic,HEAVEN AND BACK,5,0,172,0.0,2,1
+1533,Rizky Febian,Kesempurnaan Cinta,58,0,22,0.0,0,0
+1534,Billie Eilish,Therefore I Am,12,0,48,0.0,0,0
+1535,Calvin Harris,Slide,27,0,14,0.0,0,0
+1536,Dewa 19,Laskar Cinta (Chapter One),3,0,144,0.0,2,1
+1537,Gaho,Running,14,0,56,0.0,0,0
+1538,Rio Febrian,Aku Bertahan,35,0,131,0.0,0,0
+1539,Gaho,ìì,17,0,97,0.0,0,0
+1540,DJ Xen,DJ SO ASU â Pelukan Yang Hangat,3,0,81,0.0,2,1
+1541,Tulus,Cahaya,74,0,59,0.0,0,0
+1542,Fifth Harmony,Work from Home,57,15,3,0.2631578947368421,1,2
+1543,TAEYANG,Shoong!,5,0,159,0.0,2,1
+1544,Kunto Aji,Sulung,16,0,105,0.0,0,0
+1545,RAN,Si Lemah,12,0,50,0.0,0,0
+1546,Daya,"Sit Still, Look Pretty",64,0,52,0.0,0,0
+1547,Megan Thee Stallion,Savage Remix,10,0,46,0.0,0,0
+1548,JEDAG JEDUG SOUND,Tor Monitor Ketua - JEDAG JEDUG SOUND Mix,3,0,145,0.0,2,1
+1549,Hindia,Ramai Sepi Bersama,13,0,56,0.0,0,0
+1550,Skylar Grey,Everything I Need (From Aquaman: Original Motion Picture Soundtrack) - Film Version,14,0,26,0.0,0,0
+1551,aespa,UP - KARINA Solo,3,0,128,0.0,2,1
+1552,Lauv,There's No Way,26,0,51,0.0,0,0
+1553,Pamungkas,One Only - Acoustic,18,0,142,0.0,2,1
+1554,Marion Jola,So In Love,17,0,31,0.0,0,0
+1555,The Chainsmokers,Roses,62,8,5,0.12903225806451613,1,0
+1556,Harry Styles,Late Night Talking,7,0,67,0.0,0,0
+1557,AVIWKILA,Karna Su Sayang (Acoustic Version),11,4,4,0.36363636363636365,1,2
+1558,Hearts2Hearts,Lemon Tang,3,0,139,0.0,2,1
+1559,D.O.,Rose - English Version,8,0,33,0.0,0,0
+1560,Atta Music,Hari Bahhagia,7,0,34,0.0,0,0
+1561,BTS,IDOL,18,2,3,0.1111111111111111,0,0
+1562,JEON SOMI,What You Waiting For,10,0,26,0.0,0,0
+1563,Imagine Dragons,Believer,38,0,28,0.0,0,0
+1564,Lyodra,Kalau Bosan,12,0,75,0.0,0,0
+1565,Alessia Cara,Scars To Your Beautiful,47,0,26,0.0,0,0
+1566,TAEYONG,ZOO,10,0,85,0.0,0,0
+1567,Jeremy Zucker,all the kids are depressed,21,0,84,0.0,0,0
+1568,Jin,The Astronaut,6,0,53,0.0,0,0
+1569,The Weeknd,Take My Breath,8,0,36,0.0,0,0
+1570,Stephanie Poetri,Do You Love Me,11,0,61,0.0,0,0
+1571,TREASURE,I LOVE YOU,11,0,51,0.0,0,0
+1572,Panic! At The Disco,High Hopes,22,0,36,0.0,0,0
+1573,BAEKHYUN,Candy,12,0,35,0.0,0,0
+1574,Ghea Indrawari,Rasa Cinta Ini,5,0,163,0.0,2,1
+1575,melo,Rock My Body,3,0,152,0.0,2,1
+1576,Steve Aoki,Just Hold On,30,0,19,0.0,0,0
+1577,Raisa,Anganku Anganmu,23,0,12,0.0,0,0
+1578,CORTIS,REDRED,3,0,162,0.0,2,1
+1579,DripReport,Skechers,13,0,82,0.0,0,0
+1580,Nicole Rossi,Birds Call Your Name,2,0,76,0.0,2,0
+1581,NaFF,Kenanglah Aku - Live,3,0,134,0.0,2,1
+1582,Travis Scott,SICKO MODE,29,0,79,0.0,0,0
+1583,Efek Rumah Kaca,Desember,37,0,140,0.0,0,0
+1584,BLACKPINK,Hard to Love,5,0,43,0.0,0,0
+1585,DJ Khaled,No Brainer,13,2,9,0.15384615384615385,1,0
+1586,LANY,Super Far,37,0,50,0.0,0,0
+1587,Coldplay,A Sky Full of Stars,41,0,90,0.0,0,0
+1588,Lyn Lapid,In My Mind,9,0,65,0.0,0,0
+1589,aespa,Life's Too Short (English Version),7,0,60,0.0,0,0
+1590,The Smiths,There Is a Light That Never Goes Out - 2011 Remaster,8,0,137,0.0,2,1
+1591,Demeises,Dengarlah Bintang Hatiku,3,0,178,0.0,2,1
+1592,The Script,Rain,38,0,66,0.0,0,0
+1593,NewJeans,Cookie,7,0,143,0.0,2,1
+1594,Ardhito Pramono,Here We Go Again / Fanboi,10,0,31,0.0,0,0
+1595,Maroon 5,One More Night,4,0,155,0.0,2,1
+1596,Isyana Sarasvati,"Sekali Lagi (from ""Critical Eleven"")",40,0,41,0.0,0,0
+1597,Jessie Murph,Pray,5,0,133,0.0,2,1
+1598,ZAYN,Entertainer,17,0,23,0.0,0,0
+1599,Jung Kook,Still With You,4,0,127,0.0,2,1
+1600,Taylor Swift,Love Story (Taylorâs Version),6,0,75,0.0,0,0
+1601,HAECHAN,Good Person (2022),6,0,51,0.0,0,0
+1602,Maroon 5,Cold,22,0,12,0.0,0,0
+1603,EXO,Obsession,10,0,20,0.0,0,0
+1604,Queen,Love Of My Life - Remastered 2011,20,0,36,0.0,0,0
+1605,Andy Grammer,"Don't Give Up On Me - (From ""Five Feet Apart"")",16,0,66,0.0,0,0
+1606,IU,BBIBBI,17,0,33,0.0,0,0
+1607,Hozier,Take Me To Church,12,0,73,0.0,0,0
+1608,Maman Fvndy,Rindu Aku Rindu Kamu,3,0,161,0.0,2,1
+1609,XXXTENTACION,SAD!,27,0,37,0.0,0,0
+1610,BTS,MIC Drop,24,0,15,0.0,0,0
+1611,Shabrina Leanor,Tak Kan Terganti,3,0,171,0.0,2,1
+1612,Armada,Awas Jatuh Cinta,13,0,68,0.0,0,0
+1613,BLACKPINK,Crazy Over You,7,1,9,0.14285714285714285,0,0
+1614,Danilla,Jika,3,0,157,0.0,2,1
+1615,BTS,Fly To My Room,8,1,5,0.125,0,0
+1616,Loren Allred,Never Enough,25,0,28,0.0,0,0
+1617,JVKE,this is what falling in love feels like,12,0,145,0.0,2,1
+1618,SECRET NUMBER,Who Dis?,9,0,26,0.0,0,0
+1619,Sarah McLachlan,When She Loved Me,13,0,74,0.0,0,0
+1620,Melly Goeslaw,Denting,10,0,65,0.0,0,0
+1621,SZA,I Hate U,10,0,69,0.0,0,0
+1622,Billie Eilish,Happier Than Ever - Edit,13,0,125,0.0,2,1
+1623,Imagine Dragons,Enemy,11,0,106,0.0,2,0
+1624,Los Retros,Someone To Spend Time With,9,0,87,0.0,0,0
+1625,NCT DREAM,Never Goodbye,9,0,84,0.0,0,0
+1626,Sabrina Carpenter,Alien,18,0,14,0.0,0,0
+1627,Luis Fonsi,Despacito (Featuring Daddy Yankee),34,0,29,0.0,0,0
+1628,Calvin Harris,My Way,26,0,14,0.0,0,0
+1629,Rita Ora,Let You Love Me,24,0,76,0.0,0,0
+1630,Diskoria,Serenata Jiwa Lara,8,0,39,0.0,0,0
+1631,Charlie Puth,Dangerously,6,0,103,0.0,2,0
+1632,Yovie & Nuno,Manusia Biasa (CLB),3,0,178,0.0,2,1
+1633,Avenged Sevenfold,So Far Away,3,0,137,0.0,2,1
+1634,Kygo,Lose Somebody,9,0,43,0.0,0,0
+1635,NCT DREAM,BOOM,13,0,49,0.0,0,0
+1636,Camila Cabello,My Oh My,14,0,87,0.0,0,0
+1637,The Chainsmokers,Somebody,18,0,25,0.0,0,0
+1638,Shawn Mendes,When You're Gone,10,0,108,0.0,2,0
+1639,Cardi B,I Like It,27,0,53,0.0,0,0
+1640,GFRIEND,MAGO,11,0,51,0.0,0,0
+1641,Maroon 5,Wait,28,0,45,0.0,0,0
+1642,Selena Gomez,Bad Liar,20,0,12,0.0,0,0
+1643,HONNE,Crying Over You â,19,0,100,0.0,0,0
+1644,Jung Kook,Stay Alive (Prod. SUGA of BTS),6,0,24,0.0,0,0
+1645,Via Vallen,Sayang,35,0,57,0.0,0,0
+1646,Shine Of Black,Janggan Ganggu,10,0,81,0.0,0,0
+1647,Yellow Claw,Both of Us,20,0,33,0.0,0,0
+1648,Selena Gomez,Fetish,21,1,9,0.047619047619047616,0,0
+1649,Internet Money,Lemonade,12,0,110,0.0,2,0
+1650,Peterpan,Menghapus Jejakmu,37,0,142,0.0,0,0
+1651,NCT U,From Home,13,0,99,0.0,0,0
+1652,Payung Teduh,Resah,32,0,54,0.0,0,0
+1653,TheOvertunes,I Still Love You (Acoustic Version),14,0,129,0.0,2,0
+1654,Khalid,Saturday Nights,19,0,58,0.0,0,0
+1655,Brisia Jodie,Tabu - Original Soundtrack Merindu Cahaya de Amstel,12,0,148,0.0,2,1
+1656,Justin Bieber,One Time,2,0,116,0.0,2,1
+1657,BTS,Make It Right,12,1,10,0.08333333333333333,0,0
+1658,Raisa,Lagu Untukmu,21,0,41,0.0,0,0
+1659,aelle,One in a Million - Reggae,2,0,107,0.0,2,1
+1660,Octavian,Papi Chulo,12,0,81,0.0,0,0
+1661,Adam Levine,Lost Stars,76,0,109,0.0,0,0
+1662,Gotye,Somebody That I Used To Know,11,0,57,0.0,0,0
+1663,Ada Band,Setengah Hati,38,0,143,0.0,0,0
+1664,BIGBANG,Still Life,5,0,37,0.0,0,0
+1665,Lady Gaga,The Cure,27,0,21,0.0,0,0
+1666,STAYC,STEREOTYPE,9,0,66,0.0,0,0
+1667,Rossa,Lupakan Cinta,4,0,113,0.0,2,1
+1668,DJ Khaled,Wild Thoughts,19,0,20,0.0,0,0
+1669,NCT DREAM,Glitch Mode,8,0,68,0.0,0,0
+1670,Glenn Fredly,Akhir Cerita Cinta,13,0,51,0.0,0,0
+1671,Olivia Rodrigo,enough for you,10,0,35,0.0,0,0
+1672,JOY,Hello,11,0,75,0.0,0,0
+1673,Kali Uchis,Moonlight,4,0,172,0.0,2,1
+1674,JISOO,EYES CLOSED,2,0,97,0.0,2,1
+1675,Avenged Sevenfold,Gunslinger,3,0,145,0.0,2,1
+1676,Lupe Fiasco,Battle Scars,9,0,72,0.0,0,0
+1677,Katy Perry,Never Really Over,13,0,49,0.0,0,0
+1678,Maman Fvndy,DJ Karna Su Sayang Kalian Cari!!,3,0,84,0.0,2,1
+1679,WENDY,Like Water,9,0,45,0.0,0,0
+1680,Harry Styles,Sign of the Times,22,0,15,0.0,0,0
+1681,Bebe Rexha,The Way I Are (Dance with Somebody),29,0,45,0.0,0,0
+1682,Coldplay,Hymn for the Weekend - Seeb Remix,41,0,19,0.0,0,0
+1683,Red Velvet,Zimzalabim,10,0,31,0.0,0,0
+1684,Devano,"Teman Cintaku (From ""Melodylan"" Original Motion Pictures)",12,0,54,0.0,0,0
+1685,TWICE,Talk that Talk,6,0,90,0.0,2,0
+1686,MOMOLAND,BBoom BBoom,36,0,112,0.0,0,0
+1687,BTS,Mikrokosmos,11,1,7,0.09090909090909091,0,0
+1688,Idgitaf,Hal Indah Butuh Waktu Untuk Datang,12,0,71,0.0,0,0
+1689,Rossa,Masih,10,0,170,0.0,2,1
+1690,David Guetta,Like I Do,17,0,22,0.0,0,0
+1691,Lauv,The Other,38,0,41,0.0,0,0
+1692,Yura Yunita,Intuisi,51,0,72,0.0,0,0
+1693,Marshmello,Be Kind,12,0,73,0.0,0,0
+1694,Lizzo,About Damn Time,8,0,91,0.0,2,0
+1695,ITZY,SNEAKERS,8,0,110,0.0,2,0
+1696,Martin Jensen,Solo Dance,31,0,35,0.0,0,0
+1697,Deborah Hanna,Takkan Berpaling DariMu,3,0,152,0.0,2,1
+1698,DNCE,Cake By The Ocean,48,0,12,0.0,0,0
+1699,Stray Kids,MANIAC,8,0,76,0.0,0,0
+1700,Douglas & Vinicius,Figurinha - Ao Vivo,10,0,50,0.0,0,0
+1701,R. City,Locked Away,13,0,134,0.0,2,1
+1702,Farel Prayoga,Ojo Dibandingke,5,0,56,0.0,0,0
+1703,TOMORROW X TOGETHER,CROWN,11,0,12,0.0,0,0
+1704,BTS,Spring Day,38,0,23,0.0,0,0
+1705,Isyana Sarasvati,Kau Adalah,70,0,25,0.0,0,0
+1706,ITZY,ICY,13,0,48,0.0,0,0
+1707,Rich Brian,Bali,11,0,59,0.0,0,0
+1708,A-Wall,Loverboy,11,0,98,0.0,0,0
+1709,Ariana Grande,Into You,41,0,19,0.0,0,0
+1710,Hailee Steinfeld,Most Girls,23,0,27,0.0,0,0
+1711,FRENSHIP,Capsize,43,0,32,0.0,0,0
+1712,Yovie & Nuno,Merindu Lagi (Pada Kekasih Orang),4,0,160,0.0,2,1
+1713,P!nk,What About Us,25,0,42,0.0,0,0
+1714,Galantis,No Money,44,4,9,0.09090909090909091,0,0
+1715,Chord Overstreet,Hold On,9,0,107,0.0,2,0
+1716,aespa,Girls,6,0,66,0.0,0,0
+1717,MeloMance,"Love, Maybe",8,0,75,0.0,0,0
+1718,Taylor Swift,ME!,3,3,6,1.0,1,2
+1719,Harry Styles,Adore You,11,0,61,0.0,0,0
+1720,LEEHI,NO ONE,11,0,36,0.0,0,0
+1721,Taylor Swift,Delicate,16,0,15,0.0,0,0
+1722,EXO,Ko Ko Bop,32,0,14,0.0,0,0
+1723,NCT DREAM,Rainbow,12,0,68,0.0,0,0
+1724,DNCE,Toothbrush,47,0,33,0.0,0,0
+1725,ILUX,Mundur Alon Alon,12,0,99,0.0,0,0
+1726,NMIXX,DICE,6,0,110,0.0,2,0
+1727,YB,Hello Goodbye,10,0,89,0.0,0,0
+1728,Ariana Grande,pov,11,0,97,0.0,0,0
+1729,Dewa,Kangen,14,0,148,0.0,2,1
+1730,Lalahuta,Tunggu Apa Lagi,18,0,84,0.0,0,0
+1731,TREASURE,HELLO,5,0,85,0.0,2,0
+1732,Doja Cat,You Right,10,0,86,0.0,0,0
+1733,MALIQ & D'Essentials,Semoga,3,0,180,0.0,2,1
+1734,Mike Posner,Please Don't Go,11,0,79,0.0,0,0
+1735,Snakehips,Don't Leave,32,0,33,0.0,0,0
+1736,JAEHYUN,Try Again,9,0,99,0.0,2,0
+1737,Ariana Grande,Donât Call Me Angel (Charlieâs Angels),7,0,30,0.0,0,0
+1738,Adera,Dengarkan Hatiku,17,0,75,0.0,0,0
+1739,French Montana,Unforgettable,31,0,52,0.0,0,0
+1740,BTS,Euphoria,14,0,15,0.0,0,0
+1741,BTS,Dream Glow (BTS World Original Soundtrack) - Pt. 1,7,0,14,0.0,0,0
+1742,BTS,Body to Body,2,0,97,0.0,2,1
+1743,Kygo,Born To Be Yours,13,0,19,0.0,0,0
+1744,Connie Francis,Pretty Little Baby,2,0,145,0.0,2,1
+1745,CHANYEOL,Stay With Me,46,0,53,0.0,0,0
+1746,Didi Kempot,Pamer Bojo,12,0,63,0.0,0,0
+1747,Peterpan,Yang Terdalam,13,0,122,0.0,2,1
+1748,Maman Fvndy,DJ GOYANG DAYUNG X MALAM PAGI,3,0,160,0.0,2,1
+1749,Rosa Linn,SNAP - High and Fast,7,0,123,0.0,2,0
+1750,benny blanco,Bad Decisions,5,0,60,0.0,0,0
+1751,Daya,New,23,0,35,0.0,0,0
+1752,SEVENTEEN,Darl+ing,8,0,71,0.0,0,0
+1753,Chintya Gabriella,Aku Sayang Aku,10,0,113,0.0,2,0
+1754,MAX,Blueberry Eyes,11,0,69,0.0,0,0
+1755,D.O.,I'm Gonna Love You,10,0,85,0.0,0,0
+1756,TOMORROW X TOGETHER,LO$ER=LOâ¡ER,9,0,58,0.0,0,0
+1757,Idgitaf,Mengudara,2,0,146,0.0,2,1
+1758,BTS,Telepathy,6,1,8,0.16666666666666666,1,0
+1759,Jaz,Teman Bahagia (Acoustic Version),15,0,166,0.0,2,1
+1760,Just Stef,Miss U Miss Me,8,0,65,0.0,0,0
+1761,Kina,Get You The Moon,14,0,160,0.0,2,1
+1762,Billie Eilish,Bored,9,0,83,0.0,0,0
+1763,AJR,Weak,25,0,30,0.0,0,0
+1764,George Benson,Nothing's Gonna Change My Love for You,10,0,108,0.0,2,0
+1765,Rony Parulian,Tak Ada Yang Sepertimu,2,0,143,0.0,2,1
+1766,Chrisye,Kala Cinta Menggoda,7,0,82,0.0,2,0
+1767,SALES,Chinese New Year,10,0,83,0.0,0,0
+1768,BÃRNS,Electric Love,10,0,98,0.0,2,0
+1769,BTS,Your eyes tell,10,0,59,0.0,0,0
+1770,BTS,Filter,8,0,32,0.0,0,0
+1771,DJ Teloor,Black Hole,2,0,137,0.0,2,1
+1772,NCT DREAM,Ridin',10,0,33,0.0,0,0
+1773,Rich Brian,Yellow,8,0,37,0.0,0,0
+1774,Lil Dicky,Freaky Friday,14,0,18,0.0,0,0
+1775,NCT 127,Sticker,8,0,51,0.0,0,0
+1776,Hanin Dhiya,Kau Yang Sembunyi,30,0,60,0.0,0,0
+1777,MÃ,Final Song,37,0,24,0.0,0,0
+1778,Raisa,Apalah (Arti Menunggu),9,0,174,0.0,2,1
+1779,Gryffin,Nobody Compares To You,32,0,96,0.0,0,0
+1780,Aku Jeje,Ceritanya Jatuh Cinta,2,0,141,0.0,2,1
+1781,Dua Lipa,Training Season (Live from the Royal Albert Hall),2,0,155,0.0,2,1
+1782,G-Eazy,Him & I,17,0,26,0.0,0,0
+1783,TOMORROW X TOGETHER,Good Boy Gone Bad,6,0,77,0.0,2,0
+1784,SECRET NUMBER,"Love, Maybe",8,0,117,0.0,2,0
+1785,Little Mix,Touch,29,0,22,0.0,0,0
+1786,Bondan Prakoso,Not With Me,12,0,150,0.0,2,1
+1787,Keisya Levronka,Better On My Own,3,0,127,0.0,2,1
+1788,BTS,The Truth Untold,19,1,3,0.05263157894736842,0,0
+1789,Hivi!,Satu-Satunya,15,0,69,0.0,0,0
+1790,Juicy Luicy,Gurun Hujan,2,0,158,0.0,2,1
+1791,Charli xcx,Boys,32,0,70,0.0,0,0
+1792,The Chainsmokers,Sick Boy,15,0,26,0.0,0,0
+1793,Denny Caknan,Wirang,3,0,172,0.0,2,1
+1794,Dewa 19,Roman Picisan,3,0,175,0.0,2,1
+1795,iCannn,DJ Bintang 5,2,0,160,0.0,2,1
+1796,Eminem,River,15,0,34,0.0,0,0
+1797,Hindia,Dehidrasi,11,0,109,0.0,2,0
+1798,LE SSERAFIM,Perfect Night,3,0,181,0.0,2,1
+1799,no na,rollerblade,2,0,151,0.0,2,1
+1800,Lil Pump,Gucci Gang,21,0,47,0.0,0,0
+1801,XXXTENTACION,changes,18,0,42,0.0,0,0
+1802,Lana Del Rey,Summertime Sadness,6,0,148,0.0,2,1
+1803,Cardi B,Please Me,10,0,44,0.0,0,0
+1804,Raim Laode,Arti Hidup,2,0,181,0.0,2,1
+1805,Sam Smith,Fire On Fire,10,0,66,0.0,0,0
+1806,347aidan,Dancing in My Room,11,0,99,0.0,0,0
+1807,Twenty One Pilots,Stressed Out,47,0,15,0.0,0,0
+1808,.Feast,Tarian Penghancur Raya,10,0,42,0.0,0,0
+1809,BTS,Dis-ease,6,0,15,0.0,0,0
+1810,David Guetta,This One's for You,35,6,3,0.17142857142857143,1,2
+1811,Ziv Zaifman,A Million Dreams,20,0,25,0.0,0,0
+1812,Lauv,Chasing Fire,15,0,25,0.0,0,0
+1813,BLACKPINK,WHISTLE - KR Ver.,27,0,143,0.0,2,0
+1814,ENHYPEN,Drunk-Dazed,8,0,40,0.0,0,0
+1815,Ariana Grande,breathin,13,0,28,0.0,0,0
+1816,The Chainsmokers,The One,16,1,10,0.0625,0,0
+1817,TWICE,Dance The Night Away,18,0,50,0.0,0,0
+1818,TREASURE,THANK YOU (ASAHI x HARUTO Unit),5,0,137,0.0,2,1
+1819,SuperM,Jopping,7,0,25,0.0,0,0
+1820,CHUNG HA,Gotta Go,15,0,82,0.0,0,0
+1821,Jin,Yours,6,0,52,0.0,0,0
+1822,IU,LILAC,7,0,44,0.0,0,0
+1823,Liam Payne,For You (Fifty Shades Freed) (& Rita Ora),19,0,51,0.0,0,0
+1824,Ada Band,Karena Wanita (Ingin Dimengerti),2,0,183,0.0,2,1
+1825,Sabyan Gambus,Ya Habibal Qolbi,16,0,28,0.0,0,0
+1826,DJ Snake,SG,6,0,54,0.0,0,0
+1827,Ed Sheeran,The Joker And The Queen,7,0,92,0.0,2,0
+1828,Zoe Wees,Control,3,0,147,0.0,2,1
+1829,Jon Bellion,All Time Low,23,0,28,0.0,0,0
+1830,Ne-Yo,Miss Independent,8,0,88,0.0,2,0
+1831,Major Lazer,Light It Up,44,0,16,0.0,0,0
+1832,Dua Lipa,Training Season,2,0,176,0.0,2,1
+1833,CHA NI (SF9),Starlight,8,0,56,0.0,0,0
+1834,Petit Biscuit,Sunset Lover,31,0,41,0.0,0,0
+1835,Rahmania Astrini,Aku Cinta Dia,27,0,113,0.0,0,0
+1836,K-391,Play,8,0,52,0.0,0,0
+1837,R3HAB,I Just Can't,26,0,64,0.0,0,0
+1838,Lauv,Enemies,12,0,28,0.0,0,0
+1839,Timeflies,Once In a While,47,0,23,0.0,0,0
+1840,Tiara Andini,Bukan Untukku,2,0,165,0.0,2,1
+1841,Charlie Puth,Done for Me,19,0,42,0.0,0,0
+1842,Drake,Fake Love,27,0,27,0.0,0,0
+1843,Armada,Mau Dibawa Kemana,2,0,194,0.0,2,1
+1844,WILLOW,Wait a Minute!,7,0,101,0.0,2,0
+1845,Camila Cabello,Crying in the Club,16,0,27,0.0,0,0
+1846,NCT 127,Lemonade,6,0,43,0.0,0,0
+1847,BTS,Go Go,26,0,32,0.0,0,0
+1848,OneRepublic,Rich Love,19,0,39,0.0,0,0
+1849,Mariah Carey,All I Want for Christmas Is You,17,0,63,0.0,0,0
+1850,BTS,Blood Sweat & Tears,47,0,54,0.0,0,0
+1851,Dipha Barus,No One Can Stop Us,59,0,46,0.0,0,0
+1852,Iwan Fals,Tikus - Tikus Kantor,2,0,158,0.0,2,1
+1853,Andi Rianto,Kau Selalu Di Hati,2,0,188,0.0,2,1
+1854,Denny Caknan,satru,11,0,135,0.0,2,1
+1855,Isaiah Firebrace,It's Gotta Be You,31,0,45,0.0,0,0
+1856,Drake,Too Good,32,0,27,0.0,0,0
+1857,TAEYONG,Love Theory,7,0,105,0.0,2,0
+1858,Zara Larsson,Ain't My Fault,29,0,23,0.0,0,0
+1859,Billie Eilish,Your Power,5,0,35,0.0,0,0
+1860,Stray Kids,Thunderous,7,0,46,0.0,0,0
+1861,DJ Mamang,I Don't Know Why Jedag Jedug,2,0,166,0.0,2,1
+1862,NAYEON,LOVE COUNTDOWN,7,0,129,0.0,2,1
+1863,Pamungkas,Deeper,6,0,33,0.0,0,0
+1864,Khalid,Talk,8,0,34,0.0,0,0
+1865,TAEYANG,VIBE,3,0,76,0.0,2,1
+1866,Mahalini,Ini Laguku,3,0,167,0.0,2,1
+1867,BTS,For Youth,4,0,34,0.0,0,0
+1868,Billie Eilish,my future,6,0,29,0.0,0,0
+1869,Bernadya,Kita Buat Menyenangkan,2,0,173,0.0,2,1
+1870,BTS,Airplane pt.2,16,1,9,0.0625,0,0
+1871,Miley Cyrus,Malibu,21,0,19,0.0,0,0
+1872,CafunÃ©,Tek It - Sped Up,7,0,171,0.0,2,1
+1873,Flume,Never Be Like You,42,0,32,0.0,0,0
+1874,Major Lazer,Know No Better,16,0,31,0.0,0,0
+1875,Niall Horan,This Town,30,0,22,0.0,0,0
+1876,NCT 2021,Beautiful,6,0,59,0.0,0,0
+1877,David Guetta,Flames,19,0,55,0.0,0,0
+1878,The Weeknd,In Your Eyes,8,0,70,0.0,0,0
+1879,salem ilese,PS5,7,0,117,0.0,2,0
+1880,Liam Payne,Bedroom Floor,26,0,50,0.0,0,0
+1881,Harry Styles,Lights Up,8,0,68,0.0,0,0
+1882,Halsey,Now Or Never,18,0,30,0.0,0,0
+1883,Alan Walker,Lost Control,13,0,100,0.0,0,0
+1884,Kat Dahlia,I Think I'm In Love,8,0,56,0.0,0,0
+1885,BLACKPINK,The Happiest Girl,3,0,44,0.0,0,0
+1886,Mena Massoud,A Whole New World,8,0,36,0.0,0,0
+1887,NDX A.K.A.,Tewas Tertimbun Masa Lalu (TTM),2,0,149,0.0,2,1
+1888,RAN,Salamku Untuk Kekasihmu Yang Baru,39,0,71,0.0,0,0
+1889,The Weeknd,Is There Someone Else?,7,0,162,0.0,2,1
+1890,aespa,Whiplash,2,0,199,0.0,2,1
+1891,Chelsea Cutler,Your Shirt,7,0,68,0.0,0,0
+1892,Calum Scott,You Are The Reason - Duet Version,27,0,121,0.0,0,0
+1893,Lyla,Kamu Cantik Kamu Baik,3,0,138,0.0,2,1
+1894,Lady Gaga,Always Remember Us This Way,16,0,61,0.0,0,0
+1895,Keenan Te,Dependent,7,0,60,0.0,0,0
+1896,Jonas Blue,Fast Car,47,0,18,0.0,0,0
+1897,NCT U,My Everything,9,0,101,0.0,2,0
+1898,Meghan Trainor,Title,8,0,115,0.0,2,0
+1899,Zara Larsson,Ruin My Life,15,0,78,0.0,0,0
+1900,Red Velvet,Power Up,12,0,28,0.0,0,0
+1901,Sheila On 7,Anugerah Terindah Yang Pernah Kumiliki,37,0,126,0.0,0,0
+1902,Alan Walker,The Spectre,18,0,122,0.0,2,0
+1903,LISA,New Woman,2,0,162,0.0,2,1
+1904,Andy Grammer,Fresh Eyes,35,0,28,0.0,0,0
+1905,Joel Adams,Please Don't Go,32,0,30,0.0,0,0
+1906,Alan Walker,Sing Me to Sleep,47,0,56,0.0,0,0
+1907,SHAED,Trampoline,8,0,73,0.0,0,0
+1908,Agust D,Daechwita,7,0,27,0.0,0,0
+1909,Sista Prod,Eyes Blue Like The Atlantic,7,0,74,0.0,0,0
+1910,Jimin,Like Crazy,3,0,130,0.0,2,1
+1911,BLACKPINK,Kick It,9,0,18,0.0,0,0
+1912,TREASURE,BOY,6,0,32,0.0,0,0
+1913,Tulus,Jangan Cintai Aku Apa Adanya,7,0,158,0.0,2,1
+1914,JKT48,Pesawat Kertas 365 Hari,6,0,106,0.0,2,0
+1915,Unknown Artist,Wes Tatas,9,0,141,0.0,2,1
+1916,Red Velvet,í¼ì¹´ë¶ Peek-A-Boo,22,0,37,0.0,0,0
+1917,Marc E. Bassy,You & Me,31,0,33,0.0,0,0
+1918,BTS,Hooligan,2,0,165,0.0,2,1
+1919,aespa,Illusion,6,0,116,0.0,2,0
+1920,Taylor Swift,...Ready For It?,17,0,17,0.0,0,0
+1921,AVIWKILA,"I Like You so Much, Youâll Know It",10,0,178,0.0,2,1
+1922,Portugal. The Man,Feel It Still,24,0,62,0.0,0,0
+1923,Alan Walker,Diamond Heart,15,0,128,0.0,2,0
+1924,Denny Caknan,Ojo Di Bandingke,5,0,110,0.0,2,1
+1925,BTS,Stay,4,0,14,0.0,0,0
+1926,Dante Klein,Let Me Hold You (Turn Me On),29,0,34,0.0,0,0
+1927,Jonas Blue,Polaroid,17,0,121,0.0,2,0
+1928,Kygo,Remind Me to Forget,14,0,38,0.0,0,0
+1929,Teddy Adhitya,Just You,6,0,179,0.0,2,1
+1930,Lauv,Who,5,0,47,0.0,0,0
+1931,Avenged Sevenfold,Seize the Day,2,0,161,0.0,2,1
+1932,The Panasdalam Bank,Voor Dilan #III - Dulu Kita Masih Remaja,12,0,19,0.0,0,0
+1933,Sleeping At Last,You Are Enough,7,0,74,0.0,0,0
+1934,X1,FLASH,7,0,32,0.0,0,0
+1935,Skylar Grey,Everything I Need - Film Version,9,0,64,0.0,0,0
+1936,One Direction,Steal My Girl,2,0,190,0.0,2,1
+1937,Post Malone,I Fall Apart,23,0,72,0.0,0,0
+1938,StarBoi3,Dick,9,0,92,0.0,2,0
+1939,Stray Kids,Christmas EveL,6,0,87,0.0,2,0
+1940,The Chainsmokers,Setting Fires,18,0,16,0.0,0,0
+1941,SZA,The Weekend - Funk Wav Remix,8,0,106,0.0,2,0
+1942,Selena Gomez,Kill Em With Kindness,34,0,16,0.0,0,0
+1943,GANGGA,Whiskey Bottle,9,0,140,0.0,2,1
+1944,NCT 127,Kick It,8,0,74,0.0,0,0
+1945,Jessi,NUNU NANA,9,0,129,0.0,2,1
+1946,Halsey,Graveyard,9,0,122,0.0,2,1
+1947,Megan Thee Stallion,Savage,6,0,55,0.0,0,0
+1948,Ariana Grande,imagine,11,0,37,0.0,0,0
+1949,Kygo,Stranger Things,19,0,56,0.0,0,0
+1950,J Balvin,Mi Gente,20,0,54,0.0,0,0
+1951,Lauv,Getting Over You,14,0,28,0.0,0,0
+1952,Fifth Harmony,Down,15,0,34,0.0,0,0
+1953,James Arthur,Train Wreck,8,0,89,0.0,2,0
+1954,Kungs,This Girl - Kungs Vs. Cookin' On 3 Burners,24,0,20,0.0,0,0
+1955,Luke Christopher,Lot to Learn,27,0,45,0.0,0,0
+1956,Bunga Citra Lestari,12 Tahun Terindah,6,0,47,0.0,0,0
+1957,Mahen,Ldr,7,0,134,0.0,2,1
+1958,Red Velvet,RBB (Really Bad Boy),11,0,27,0.0,0,0
+1959,Taylor Swift,Snow On The Beach,3,0,60,0.0,2,0
+1960,BTS,00:00 (Zero OâClock),5,0,29,0.0,0,0
+1961,Avenged Sevenfold,Afterlife,2,0,169,0.0,2,1
+1962,Hugh Jackman,The Greatest Show,17,0,30,0.0,0,0
+1963,Lauv,Feelings,9,0,131,0.0,2,1
+1964,XXXTENTACION,Jocelyn Flores,19,0,40,0.0,0,0
+1965,Idina Menzel,Into the Unknown,6,0,71,0.0,0,0
+1966,Afgan,Wajahmu Mengalihkan Duniaku,3,0,176,0.0,2,1
+1967,Lil Wayne,Sucker For Pain,28,0,20,0.0,0,0
+1968,Jimin,Like Crazy (English Version),3,0,141,0.0,2,1
+1969,Raffa Affar,Tiara,6,0,152,0.0,2,1
+1970,Olivia Holt,History,24,0,44,0.0,0,0
+1971,Ellie Goulding,Close To Me - Red Velvet Remix,9,0,64,0.0,0,0
+1972,Calvin Harris,Promises,11,0,38,0.0,0,0
+1973,Mighfar Suganda,Gemuruh Riuh,2,0,183,0.0,2,1
+1974,Shawn Mendes,Summer of Love (Shawn Mendes & Tainy),7,0,113,0.0,2,0
+1975,Sia,Genius,10,0,112,0.0,2,0
+1976,NewJeans,Cool With You,2,0,95,0.0,2,1
+1977,Pamungkas,Flying Solo,9,0,176,0.0,2,1
+1978,Lil Nas X,Old Town Road,12,0,107,0.0,2,0
+1979,Sia,The Greatest,12,0,12,0.0,0,0
+1980,Major Lazer,Run Up,15,0,29,0.0,0,0
+1981,Katy Perry,Harleys In Hawaii,7,0,130,0.0,2,1
+1982,MAMAMOO,HIP,9,0,130,0.0,2,1
+1983,Billie Eilish,No Time To Die,6,0,59,0.0,0,0
+1984,Tuty Wibowo,No Comment,4,0,128,0.0,2,1
+1985,TOMORROW X TOGETHER,0X1=LOVESONG (I Know I Love you),3,0,25,0.0,0,0
+1986,Fools Garden,Lemon Tree,7,0,92,0.0,2,0
+1987,Ed Sheeran,South of the Border,9,0,98,0.0,2,0
+1988,SEVENTEEN,Rock with you,4,0,51,0.0,0,0
+1989,Happy Asmara,Rungkad,3,0,169,0.0,2,1
+1990,NIKI,Before,5,0,104,0.0,2,1
+1991,Maman Fvndy,Goyang Dayung,2,0,160,0.0,2,1
+1992,Crush,Love You With All My Heart,2,0,170,0.0,2,1
+1993,Ariana Grande,Beauty and the Beast,10,0,11,0.0,0,0
+1994,Andre Hehanussa,KKEB,59,0,111,0.0,0,0
+1995,TiÃ«sto,Jackie Chan,16,0,65,0.0,0,0
+1996,EXO,Don't fight the feeling,5,0,40,0.0,0,0
+1997,Tyok Satrio,Ada Untukmu - Ada Untukmu,6,0,132,0.0,2,1
+1998,BTS,IDOL,10,1,6,0.1,0,0
+1999,BTS,Dionysus,7,0,18,0.0,0,0
+2000,Brisia Jodie,Hari Ini Esok Lusa,9,0,149,0.0,2,1
+2001,Jack Harlow,First Class,6,0,138,0.0,2,1
+2002,Sabyan Gambus,Ya Asyiqol,13,0,34,0.0,0,0
+2003,The Weeknd,Pray For Me,11,0,29,0.0,0,0
+2004,Happy Asmara,Lemah Teles,8,0,173,0.0,2,1
+2005,Sabyan Gambus,Deen Assalam,13,0,38,0.0,0,0
+2006,Tove Lo,Cool Girl,21,0,39,0.0,0,0
+2007,Ed Sheeran,Afterglow,7,0,70,0.0,0,0
+2008,Lil Nas X,Panini,9,0,115,0.0,2,0
+2009,KYLE,Playinwitme,13,0,41,0.0,0,0
+2010,Drake,Passionfruit,17,0,24,0.0,0,0
+2011,BANG YEDAM,WAYO,5,0,37,0.0,0,0
+2012,Avicii,SOS,10,0,87,0.0,0,0
+2013,Stray Kids,Back Door,6,0,71,0.0,0,0
+2014,Fiersa Besari,Melawan Hati,7,0,106,0.0,2,0
+2015,Raisa,Love You Longer - Acoustic,16,0,51,0.0,0,0
+2016,Kiana LedÃ©,Wicked Games,6,0,143,0.0,2,1
+2017,Desiigner,Panda,38,0,23,0.0,0,0
+2018,LISA,FXCK UP THE WORLD,1,0,66,0.0,2,0
+2019,LISA,Born Again,1,0,71,0.0,2,0
+2020,Ardhito Pramono,925,7,0,100,0.0,2,0
+2021,Justin Timberlake,Mirrors,8,0,158,0.0,2,1
+2022,BTS,HOME,6,0,13,0.0,0,0
+2023,Billie Eilish,Lost Cause,4,0,52,0.0,0,0
+2024,Dawin,Dessert,38,0,13,0.0,0,0
+2025,Ariana Grande,ç¾å¥³ã¨éç£,22,0,26,0.0,0,0
+2026,CÃ©line Dion,It's All Coming Back to Me Now,5,0,92,0.0,2,0
+2027,BTS,Jamais Vu,6,0,14,0.0,0,0
+2028,Future,Mask Off,21,0,48,0.0,0,0
+2029,Taylor Swift,Midnight Rain,3,0,84,0.0,2,1
+2030,Shawn Hook,Reminding Me,17,0,34,0.0,0,0
+2031,Dwipa Nation,DJ Pipi Mimi,2,0,190,0.0,2,1
+2032,Jonas Blue,We Could Go Back,14,0,52,0.0,0,0
+2033,Ritt Momney,Put Your Records On,7,0,138,0.0,2,1
+2034,iKON,IâM OK,8,0,13,0.0,0,0
+2035,BLACKPINK,PLAYING WITH FIRE,36,0,39,0.0,0,0
+2036,Little Mix,Love Me Like You,8,0,113,0.0,2,0
+2037,SUNMI,Gashina,23,0,83,0.0,0,0
+2038,Doja Cat,Say So,6,0,62,0.0,0,0
+2039,NewJeans,ETA,2,0,130,0.0,2,1
+2040,EVERGLOW,Adios,7,0,54,0.0,0,0
+2041,V,Slow Dancing,2,0,158,0.0,2,1
+2042,MahadewA,Immortal Love Song,2,0,186,0.0,2,1
+2043,Nicki Minaj,Bed,8,0,29,0.0,0,0
+2044,Isyana Sarasvati,Anganku Anganmu (With Raisa),19,0,62,0.0,0,0
+2045,Katy Perry,Chained To The Rhythm,14,0,21,0.0,0,0
+2046,ZAYN,PILLOWTALK,35,7,1,0.2,1,2
+2047,Coldplay,Paradise,4,0,152,0.0,2,1
+2048,Denny Caknan,Dahlia,1,0,105,0.0,2,1
+2049,Sabyan,Ya Maulana,14,0,55,0.0,0,0
+2050,Taylor Swift,Wildest Dreams (Taylor's Version),6,0,93,0.0,2,0
+2051,Kiiara,Gold,34,0,41,0.0,0,0
+2052,Silk City,Electricity,8,0,35,0.0,0,0
+2053,RM,Wild Flower,2,0,82,0.0,2,1
+2054,Adele,Water Under the Bridge,28,0,60,0.0,0,0
+2055,Raisa,Apalah - Arti Menunggu,31,0,113,0.0,0,0
+2056,Zara Larsson,I Would Like,19,0,36,0.0,0,0
+2057,Cashmere Cat,Quit,15,0,31,0.0,0,0
+2058,Taylor Swift,I Can See You (Taylorâs Version) (From The Vault),2,0,156,0.0,2,1
+2059,Rita Ora,Girls,10,0,32,0.0,0,0
+2060,NIKI,Switchblade,5,0,46,0.0,0,0
+2061,The Panturas,Sunshine,8,0,186,0.0,2,1
+2062,Jessi,Cold Blooded,6,0,124,0.0,2,0
+2063,ZAYN,Still Got Time,16,0,33,0.0,0,0
+2064,Future,Life Is Good,7,0,136,0.0,2,1
+2065,Ed Sheeran,How Would You Feel (Paean),22,0,30,0.0,0,0
+2066,Payung Teduh,Berdua Saja,24,0,58,0.0,0,0
+2067,BTS,Heartbeat (BTS World Original Soundtrack),5,0,32,0.0,0,0
+2068,Little Mix,Shout Out to My Ex,19,0,23,0.0,0,0
+2069,Refa Fvnky Rimex,Garam & Madu,1,0,90,0.0,2,1
+2070,Linkin Park,Heavy,20,0,24,0.0,0,0
+2071,Robin Schulz,Shed a Light,20,0,41,0.0,0,0
+2072,Queen,Don't Stop Me Now - Remastered 2011,11,0,59,0.0,0,0
+2073,Akon,Right Now (Na Na Na),2,0,154,0.0,2,1
+2074,Raisa,Kali Kedua - Acoustic,19,0,105,0.0,0,0
+2075,BTS,We are Bulletproof : the Eternal,5,0,52,0.0,0,0
+2076,Raisa,You,6,0,76,0.0,0,0
+2077,Macklemore,Good Old Days,13,0,47,0.0,0,0
+2078,Rich Brian,Kids,5,0,25,0.0,0,0
+2079,Rihanna,Work,29,4,2,0.13793103448275862,1,2
+2080,Jason Mraz,Lucky,6,0,109,0.0,2,0
+2081,Nino,Benar Nyata,14,0,50,0.0,0,0
+2082,Felix,Aku Masih Seperti Yang Dulu,6,0,95,0.0,2,0
+2083,Nella Kharisma,Jaran Goyang,18,0,61,0.0,0,0
+2084,Little Mix,Woman Like Me,10,0,71,0.0,0,0
+2085,EVERGLOW,Bon Bon Chocolat,8,0,71,0.0,0,0
+2086,Lyodra,Tentang Kamu,5,0,56,0.0,0,0
+2087,Zedd,Good Thing,7,0,134,0.0,2,1
+2088,Fifth Harmony,All In My Head (Flex),30,0,41,0.0,0,0
+2089,Cash Cash,How to Love,45,0,68,0.0,0,0
+2090,BTS,My Time,4,0,42,0.0,0,0
+2091,Girls' Generation-Oh!GG,Lilâ Touch,9,0,30,0.0,0,0
+2092,Zara Larsson,Never Forget You,30,0,16,0.0,0,0
+2093,Ilir7,Salah Apa Aku,5,0,51,0.0,0,0
+2094,BLACKPINK,Hope Not,6,0,20,0.0,0,0
+2095,5 Seconds of Summer,Easier,8,0,45,0.0,0,0
+2096,mgk,Bad Things,23,0,62,0.0,0,0
+2097,"Car, the garden",Romantic Sunday,6,0,136,0.0,2,1
+2098,The Weeknd,Hong Kong,1,0,126,0.0,2,1
+2099,LANY,Thru These Tears,12,0,75,0.0,0,0
+2100,Hindia,Untuk Apa / Untuk Apa?,7,0,151,0.0,2,1
+2101,benny blanco,"I Canât Get Enough (benny blanco, Selena Gomez, J Balvin, Tainy)",8,0,63,0.0,0,0
+2102,John Legend,Love Me Now,19,0,42,0.0,0,0
+2103,For Revenge,Museum Duka,1,0,130,0.0,2,1
+2104,BLACKPINK,Yeah Yeah Yeah,2,0,56,0.0,2,0
+2105,Travis Scott,HIGHEST IN THE ROOM,6,0,107,0.0,2,0
+2106,HYO,DESSERT,6,0,122,0.0,2,0
+2107,Claire Rosinkranz,Backyard Boy,6,0,113,0.0,2,0
+2108,Choi Yu Ree,Wish,5,0,106,0.0,2,1
+2109,NCT DREAM,My Youth,6,0,82,0.0,2,0
+2110,BLACKPINK,WHISTLE,37,0,51,0.0,0,0
+2111,Fourtwnty,Diam Diam Ku Bawa,22,0,122,0.0,0,0
+2112,CKay,love nwantiti,6,0,166,0.0,2,1
+2113,SuperM,Tiger Inside,5,0,71,0.0,2,0
+2114,Queen,Somebody To Love - Remastered 2011,8,0,40,0.0,0,0
+2115,Agust D,Haegeum,2,0,123,0.0,2,1
+2116,Eminem,Godzilla,5,0,60,0.0,0,0
+2117,aespa,Life's Too Short - English Version,2,0,52,0.0,2,0
+2118,Rivan,Gadis Di Ujung Sana,32,0,102,0.0,0,0
+2119,Selena Gomez,Rare,5,0,64,0.0,0,0
+2120,BLACKPINK,BOOMBAYAH,40,0,60,0.0,0,0
+2121,Olivia Rodrigo,brutal,7,0,135,0.0,2,1
+2122,Tyga,Taste,12,0,57,0.0,0,0
+2123,LEEHI,HOLO,5,0,54,0.0,0,0
+2124,JP Cooper,September Song,21,0,52,0.0,0,0
+2125,TAEYEON,All about you,8,0,149,0.0,2,1
+2126,Drake,Donât Matter To Me,6,0,16,0.0,0,0
+2127,5 Seconds of Summer,Want You Back,10,0,36,0.0,0,0
+2128,Lady Gaga,I'll Never Love Again - Extended Version,9,0,57,0.0,0,0
+2129,DAY6,You make Me,5,0,52,0.0,0,0
+2130,ZAYN,Better,5,0,89,0.0,2,0
+2131,Selena Gomez,Look At Her Now,5,0,66,0.0,0,0
+2132,Bunga Citra Lestari,Menghapus Jejakmu,7,0,181,0.0,2,1
+2133,TREASURE,MY TREASURE,5,0,63,0.0,0,0
+2134,Taylor Swift,Gorgeous,13,0,14,0.0,0,0
+2135,IZ*ONE,Panorama,6,0,108,0.0,2,0
+2136,21 Savage,Bank Account,20,0,96,0.0,0,0
+2137,Rich Brian,Drive Safe,7,0,87,0.0,2,0
+2138,Bunga Citra Lestari,Dance Tonight - Asian Games 2018 Official Song,9,0,62,0.0,0,0
+2139,Denny Caknan,Pulung,1,0,144,0.0,2,1
+2140,Childish Gambino,This Is America,8,1,8,0.125,0,0
+2141,Juice WRLD,Girl Of My Dreams,4,0,81,0.0,2,1
+2142,Gloria Jessica,Setia,15,0,95,0.0,0,0
+2143,Ziva Magnolya,Mata-Mata Harimu,5,0,86,0.0,2,0
+2144,Yura Yunita,Buka Hati,8,0,68,0.0,0,0
+2145,Maher Zain,Baraka Allahu Lakuma,2,0,124,0.0,2,1
+2146,Keenan Te,Scars,2,0,149,0.0,2,1
+2147,Near,Karna Su Sayang,9,0,65,0.0,0,0
+2148,Major Lazer,Lean On,43,0,41,0.0,0,0
+2149,Zycan,Kaka Pu Manis Bikin Sa Suka,1,0,144,0.0,2,1
+2150,Taylor Swift,Lavender Haze,2,0,70,0.0,2,0
+2151,SEUNGKWAN,As It Was - Spotify Singles,3,0,123,0.0,2,1
+2152,Carolina GaitÃ¡n,La Gaita - We Don't Talk About Bruno,5,0,165,0.0,2,1
+2153,James Bay,Let It Go,51,0,67,0.0,0,0
+2154,Maher Zain,Sepanjang Hidup,2,0,143,0.0,2,1
+2155,j-hope,MORE,3,0,73,0.0,2,0
+2156,DJ Gesang Lifestyle 2017,Nan Ko Paham,1,0,138,0.0,2,1
+2157,Cashmere Cat,Trust Nobody,18,0,44,0.0,0,0
+2158,Jimin,Set Me Free Pt.2,2,0,142,0.0,2,1
+2159,Adele,Hello,46,0,33,0.0,0,0
+2160,BTS,A Brand New Day (BTS World Original Soundtrack) [Pt. 2],4,0,25,0.0,0,0
+2161,Why Don't We,Big Plans,9,0,132,0.0,2,1
+2162,BLACKPINK,Ready For Love,2,0,62,0.0,2,0
+2163,Camila Cabello,Bam Bam,5,0,167,0.0,2,1
+2164,Justin Bieber,DAISIES,1,0,174,0.0,2,1
+2165,BLACKPINK,REALLY - KR Ver.,11,0,59,0.0,0,0
+2166,AILEE,Breaking Down,6,0,107,0.0,2,0
+2167,RAN,Melawan Dunia,17,0,90,0.0,0,0
+2168,Dua Lipa,We're Good,6,0,135,0.0,2,1
+2169,OneRepublic,Start Again,9,0,45,0.0,0,0
+2170,Sia,The Greatest,12,0,16,0.0,0,0
+2171,BTS,Not Today,23,0,50,0.0,0,0
+2172,Afgan,Tunjukkan,5,0,86,0.0,2,0
+2173,Shawn Mendes,Youth feat. Khalid,8,0,19,0.0,0,0
+2174,RAN,Saling Merindu,5,0,106,0.0,2,1
+2175,Alok,Hear Me Now,15,0,37,0.0,0,0
+2176,Isyana Sarasvati,untuk hati yang terluka.,5,0,89,0.0,2,0
+2177,Kygo,Happy Now,9,0,86,0.0,0,0
+2178,NCT U,Universe (Let's Play Ball),4,0,73,0.0,2,1
+2179,Mark Ronson,Find U Again,8,0,125,0.0,2,1
+2180,Sia,Unstoppable,7,0,158,0.0,2,1
+2181,Kahitna,Andai Dia Tahu,27,0,146,0.0,2,0
+2182,Khalid,OTW,11,0,54,0.0,0,0
+2183,Rossa,Sakura,1,0,173,0.0,2,1
+2184,TAEYEON,Weekend,4,0,69,0.0,2,0
+2185,Coi Leray,Players,2,0,150,0.0,2,1
+2186,Dawin,Jumpshot,28,0,74,0.0,0,0
+2187,7!!,ãªã¬ã³ã¸,5,0,159,0.0,2,1
+2188,Drake,Way 2 Sexy,4,0,101,0.0,2,1
+2189,Kygo,Stay,32,0,19,0.0,0,0
+2190,cinnamons,summertime,6,0,157,0.0,2,1
+2191,NCT 127,gimme gimme,5,0,64,0.0,0,0
+2192,Cheat Codes,Sex,28,0,31,0.0,0,0
+2193,BTS,Anpanman,10,0,15,0.0,0,0
+2194,G-Eazy,"Me, Myself & I",29,0,15,0.0,0,0
+2195,Sarah Cothran,As the World Caves In,5,0,107,0.0,2,1
+2196,Yellow Claw,Love & War,31,0,109,0.0,0,0
+2197,Gracie Abrams,"I Love You, I'm Sorry",1,0,181,0.0,2,1
+2198,BTS,Lights,5,0,52,0.0,0,0
+2199,DJ BUDOTS,Garam & Madu,1,0,129,0.0,2,1
+2200,BROCKHAMPTON,SUGAR,5,0,123,0.0,2,1
+2201,KAJAWI,Menteri Durmagati,1,0,187,0.0,2,1
+2202,Jung Kook,Hate You,1,0,102,0.0,2,1
+2203,Justin Bieber,Honest,4,0,126,0.0,2,1
+2204,Raim Laode,Cemburu,1,0,183,0.0,2,1
+2205,TAEYEON,INVU,3,0,97,0.0,2,1
+2206,SIENNA SPIRO,The Visitor,1,0,176,0.0,2,1
+2207,THE ANXIETY,Meet Me At Our Spot,5,0,131,0.0,2,1
+2208,D'Bagindas,Ay,1,0,176,0.0,2,1
+2209,Lauv,Never Not,7,0,88,0.0,2,0
+2210,Ashnikko,Daisy,5,0,137,0.0,2,1
+2211,The Weeknd,Sacrifice,4,0,117,0.0,2,1
+2212,Coldplay,Up&Up,39,0,67,0.0,0,0
+2213,MOMOLAND,BAAM,11,0,88,0.0,0,0
+2214,Adele,Make You Feel My Love,37,0,122,0.0,0,0
+2215,BTS,Friends,3,0,44,0.0,0,0
+2216,Lorde,Green Light,10,0,30,0.0,0,0
+2217,Cheat Codes,Feels Great,14,0,81,0.0,0,0
+2218,Raisa,Awal Kisah Selamanya,1,0,187,0.0,2,1
+2219,Misregard,Kaka Pu Manis Bikin Sa Suka,1,0,186,0.0,2,1
+2220,Kunto Aji,Topik Semalam,7,0,68,0.0,0,0
+2221,ciaffa,Black Hole,1,0,184,0.0,2,1
+2222,SEVENTEEN,Left & Right,5,0,81,0.0,2,0
+2223,Jason Derulo,Tip Toe,15,0,80,0.0,0,0
+2224,Juan Reza,CURI CURI PANDANG - Remix,1,0,191,0.0,2,1
+2225,NPD,Sempurnanya Aku,1,0,173,0.0,2,1
+2226,BTS,Louder than bombs,3,0,45,0.0,0,0
+2227,Maman Fvndy,Dj Karna Su Sayang Yang Kalian Cari!!,1,0,90,0.0,2,1
+2228,Crush,Beautiful,21,0,58,0.0,0,0
+2229,Acha Septriasa,Berdua Lebih Baik,1,0,181,0.0,2,1
+2230,Dj Vel Bass Rmx,Nan Ko Paham - Remix,1,0,190,0.0,2,1
+2231,Dhika Fawaz,Hilmira,4,0,55,0.0,0,0
+2232,Coldplay,Adventure Of A Lifetime,42,0,38,0.0,0,0
+2233,Brave Girls,Rollin',5,0,84,0.0,2,0
+2234,Rossa,Jangan Hilangkan Dia,6,0,166,0.0,2,1
+2235,Calvin Harris,Rollin,13,0,50,0.0,0,0
+2236,D.O.,Rose,4,0,100,0.0,2,1
+2237,Martin Garrix,Summer Days,8,0,146,0.0,2,1
+2238,5 Seconds of Summer,Lie To Me,8,0,82,0.0,0,0
+2239,Zedd,Get Low,10,0,26,0.0,0,0
+2240,Billie Eilish,NDA,3,0,65,0.0,2,0
+2241,Fourtwnty,Kursi Goyang,1,0,194,0.0,2,1
+2242,Passenger,Let Her Go,50,0,135,0.0,0,0
+2243,Luis Fonsi,Ãchame La Culpa,12,0,60,0.0,0,0
+2244,GAC (GamaliÃ©l Audrey Cantika),"Galih & Ratna (From ""Galih & Ratna"")",22,0,78,0.0,0,0
+2245,Melly Goeslaw,I'm Falling In Love,4,0,83,0.0,2,1
+2246,i-dle,Senorita,7,0,75,0.0,0,0
+2247,BLACKPINK,SEE U LATER - KR Ver.,11,0,89,0.0,0,0
+2248,i-dle,HANN (Alone),9,0,61,0.0,0,0
+2249,Halsey,You should be sad,5,0,109,0.0,2,1
+2250,Martin Garrix,High On Life,10,0,106,0.0,2,0
+2251,iKON,GOODBYE ROAD - KR Ver.,7,0,44,0.0,0,0
+2252,MINO,Okay Dokey,5,0,113,0.0,2,1
+2253,Fajar Noor,Tuhan Tahu Kita Saling Cinta,1,0,197,0.0,2,1
+2254,Jin,Iâll Be There,1,0,196,0.0,2,1
+2255,Shawn Mendes,Stitches,38,0,34,0.0,0,0
+2256,ASTN,Happier Than Ever,3,0,140,0.0,2,1
+2257,Taylor Swift,Maroon,2,0,89,0.0,2,1
+2258,Lyodra,Gemintang Hatiku,4,0,85,0.0,2,1
+2259,Dynoro,In My Mind,9,0,87,0.0,0,0
+2260,Dimitri Vegas & Like Mike,Complicated,17,0,102,0.0,0,0
+2261,TWICE,SCIENTIST,4,0,142,0.0,2,1
+2262,TOMORROW X TOGETHER,Blue Hour,4,0,94,0.0,2,1
+2263,Kent Jones,Don't Mind,24,0,36,0.0,0,0
+2264,Danilla,Ada Di Sana,6,0,158,0.0,2,1
+2265,NCT 127,Punch,4,0,47,0.0,0,0
+2266,Taylor Swift,"You're On Your Own, Kid",2,0,93,0.0,2,1
+2267,BTS,Magic Shop,8,0,12,0.0,0,0
+2268,Whisnu Santika,Aku Harus Pergi,1,0,193,0.0,2,1
+2269,Rony Parulian,Wals Akhir Zaman,1,0,178,0.0,2,1
+2270,Y2K,Lalala,5,0,133,0.0,2,1
+2271,BTS,Inner Child,3,0,48,0.0,0,0
+2272,Yeni Inka,Angel,5,0,185,0.0,2,1
+2273,Red Velvet,ë¹¨ê° ë§ Red Flavor,15,0,53,0.0,0,0
+2274,Bebe Rexha,I Got You,21,0,75,0.0,0,0
+2275,Conan Gray,Wish You Were Sober,3,0,112,0.0,2,1
+2276,Kanye West,Hurricane,3,0,84,0.0,2,1
+2277,Raisa,Kembali,4,0,52,0.0,0,0
+2278,Marion Jola,Aduh,4,0,76,0.0,2,1
+2279,V,Winter Ahead,1,0,187,0.0,2,1
+2280,Rihanna,Needed Me,28,0,53,0.0,0,0
+2281,Keisya Levronka,Mengejar Matahari,2,0,179,0.0,2,1
+2282,BTS,Intro : Persona,4,0,24,0.0,0,0
+2283,AGNEZ MO,Overdose,5,0,26,0.0,0,0
+2284,Stray Kids,God's Menu,4,0,89,0.0,2,1
+2285,Imagine Dragons,Natural,10,0,89,0.0,0,0
+2286,NIKI,The Apartment We Won't Share,1,0,176,0.0,2,1
+2287,IZ*ONE,Secret Story of the Swan,4,0,61,0.0,0,0
+2288,Sheryl Sheinafia,Kedua Kalinya,29,0,48,0.0,0,0
+2289,i-dle,LATATA,12,0,99,0.0,0,0
+2290,Unknown Artist,Sambel Terasi,6,0,183,0.0,2,1
+2291,mgk,Home,10,0,57,0.0,0,0
+2292,yung kai,blue - sped up,1,0,199,0.0,2,1
+2293,Justin Bieber,As I Am,4,0,85,0.0,2,1
+2294,Ardhito Pramono,Bila,7,0,94,0.0,2,0
+2295,YOASOBI,å¤ã«é§ãã,2,0,135,0.0,2,1
+2296,Wanna One,Beautiful,12,0,51,0.0,0,0
+2297,Loud Luxury,Body,9,0,95,0.0,2,0
+2298,Adele,Oh My God,3,0,94,0.0,2,1
+2299,Raisa,My Kind of Crazy,6,0,31,0.0,0,0
+2300,Prince Poetiray,"Selalu Ada di Nadimu - Original Soundtrack From ""JUMBO""",1,0,192,0.0,2,1
+2301,Fresly Nikijuluw,Tamang Pung Kisah,1,0,192,0.0,2,1
+2302,Ariana Grande,Dangerous Woman,28,0,11,0.0,0,0
+2303,ZAYN,Vibez,4,0,75,0.0,2,1
+2304,BTS,Best Of Me,8,0,30,0.0,0,0
+2305,DAY6,Zombie,3,0,28,0.0,0,0
+2306,Tenxi,attached,1,0,189,0.0,2,1
+2307,NIKI,Vintage,10,0,57,0.0,0,0
+2308,John Legend,Written In The Stars,6,0,72,0.0,0,0
+2309,Payung Teduh,Untuk Perempuan Yang Sedang Dalam Pelukan (Live),17,0,78,0.0,0,0
+2310,XXXTENTACION,Arms Around You,8,0,123,0.0,2,1
+2311,Anne-Marie,Alarm,23,0,50,0.0,0,0
+2312,Nick Jonas,Close,24,0,30,0.0,0,0
+2313,NaFF,Terendap Laraku,1,0,186,0.0,2,1
+2314,Drake,Nice For What,10,0,58,0.0,0,0
+2315,Taylor Swift,Down Bad,1,0,143,0.0,2,1
+2316,NCT DREAM,Donât Need Your Love,4,0,43,0.0,0,0
+2317,Maroon 5,Nobody's Love,4,0,107,0.0,2,1
+2318,JISOO,All Eyes On Me,1,0,97,0.0,2,1
+2319,mgk,At My Best,12,0,53,0.0,0,0
+2320,The Chainsmokers,Inside Out,40,0,49,0.0,0,0
+2321,Ocan Siagian,Fakboi,5,0,140,0.0,2,1
+2322,Padi,Kasih Tak Sampai,8,0,171,0.0,2,1
+2323,Billie Eilish,LUNCH,1,0,169,0.0,2,1
+2324,Coldplay,Let Somebody Go,3,0,92,0.0,2,1
+2325,Nabila Taqiyyah,Hanya Lolongan,1,0,172,0.0,2,1
+2326,The Vamps,Middle Of The Night,20,0,85,0.0,0,0
+2327,Gustixa,Terpesona,4,0,65,0.0,2,0
+2328,Cardi B,Bodak Yellow,13,0,86,0.0,0,0
+2329,BTS,Intro: Singularity,5,0,24,0.0,0,0
+2330,Camilo,Tutu,4,0,107,0.0,2,1
+2331,Bunga Citra Lestari,Harta Berharga,7,0,104,0.0,2,0
+2332,Taylor Swift,Back To December (Taylor's Version),1,0,125,0.0,2,1
+2333,GAC (GamaliÃ©l Audrey Cantika),Lagu Hari Ini,9,0,128,0.0,2,1
+2334,BTS,Butter (Instrumental),3,0,51,0.0,0,0
+2335,BTS,Born Singer,2,0,65,0.0,2,0
+2336,Bernadya,Apa Mungkin - Demo Version,1,0,197,0.0,2,1
+2337,Abdul & The Coffee Theory,Untukmu,42,0,57,0.0,0,0
+2338,Daniel Caesar,Get You,13,0,79,0.0,0,0
+2339,AKMU,"How can I love the heartbreak, you`re the one I love",5,0,151,0.0,2,1
+2340,G-Eazy,No Limit,12,0,107,0.0,2,0
+2341,King Princess,1950,11,0,77,0.0,0,0
+2342,The Chainsmokers,Hope,6,0,67,0.0,0,0
+2343,David Bayu,Deritaku,2,0,135,0.0,2,1
+2344,Adrianne Lenker,anything,1,0,192,0.0,2,1
+2345,Childish Gambino,Redbone,13,0,65,0.0,0,0
+2346,THE SCOTTS,THE SCOTTS,5,0,138,0.0,2,1
+2347,Sal Priadi,Dari planet lain,1,0,198,0.0,2,1
+2348,Cheat Codes,Only You,9,0,89,0.0,0,0
+2349,Lauv,Easy Love,8,0,45,0.0,0,0
+2350,Sheryl Sheinafia,Fix You Up,10,0,53,0.0,0,0
+2351,BTS,NORMAL,1,0,182,0.0,2,1
+2352,Bruno Mars,Skate,4,0,140,0.0,2,1
+2353,Lauv,Superhero,7,0,84,0.0,2,0
+2354,IZ*ONE,FIESTA,4,0,119,0.0,2,1
+2355,Miyuze,Unforgettable,1,0,186,0.0,2,1
+2356,Jung Kook,Yes or No,1,0,153,0.0,2,1
+2357,OneRepublic,Connection,7,0,60,0.0,0,0
+2358,Michelle Williams,Tightrope,9,0,55,0.0,0,0
+2359,Tangga,Hebat,27,0,133,0.0,0,0
+2360,TREASURE,BONA BONA,1,0,125,0.0,2,1
+2361,Taylor Swift,The Tortured Poets Department,1,0,167,0.0,2,1
+2362,V,Rainy Days,1,0,117,0.0,2,1
+2363,Sevdaliza,Alibi,1,0,184,0.0,2,1
+2364,Mabel,Don't Call Me Up,7,0,150,0.0,2,1
+2365,Lay Bankz,Tell Ur Girlfriend,1,0,176,0.0,2,1
+2366,Louis Tomlinson,Just Like You,10,0,62,0.0,0,0
+2367,R3HAB,Lullaby,12,0,103,0.0,2,0
+2368,Jung Kook,Never Let Go,1,0,195,0.0,2,1
+2369,KYLE,iSpy,17,0,63,0.0,0,0
+2370,Lost Kings,First Love,14,0,147,0.0,2,1
+2371,Alika,Aku Pergi,4,0,108,0.0,2,1
+2372,Katy Perry,Daisies,4,0,94,0.0,2,1
+2373,TREASURE,U,3,0,115,0.0,2,1
+2374,D'Cinnamons,Selamanya Cinta,30,0,155,0.0,2,0
+2375,Julia Michaels,Heaven,9,0,67,0.0,0,0
+2376,Taylor Swift,"So Long, London",1,0,172,0.0,2,1
+2377,Brian McKnight Jr.,Marry Your Daughter,4,0,154,0.0,2,1
+2378,BTS,FYA,1,0,193,0.0,2,1
+2379,BLACKPINK,THE GIRLS - BLACKPINK THE GAME OST,1,0,138,0.0,2,1
+2380,Jonas Brothers,What A Man Gotta Do,4,0,125,0.0,2,1
+2381,NCT 2020,RESONANCE,4,0,99,0.0,2,1
+2382,Rizky Febian,Aminlah Bersamaku,3,0,190,0.0,2,1
+2383,Aftershine,Kalah,1,0,194,0.0,2,1
+2384,Sheryl Sheinafia,Positif (Original Title Posessif),3,0,58,0.0,2,0
+2385,Cakra Khan,Kekasih Bayangan,14,0,167,0.0,2,1
+2386,Rich Brian,Love In My Pocket,4,0,121,0.0,2,1
+2387,Dennis Lloyd,Nevermind,12,0,89,0.0,0,0
+2388,NewJeans,ASAP,1,0,136,0.0,2,1
+2389,Meghan Trainor,NO,25,0,13,0.0,0,0
+2390,DAY6 (Even of Day),Right Through Me,3,0,88,0.0,2,1
+2391,Young Lex,Slow,18,0,53,0.0,0,0
+2392,Marshmello,One Thing Right,5,0,117,0.0,2,1
+2393,Sabrina Carpenter,Why,11,0,78,0.0,0,0
+2394,Kina Grannis,Canât Help Falling in Love,6,0,54,0.0,0,0
+2395,Kanye West,I Love It (& Lil Pump),6,0,57,0.0,0,0
+2396,Payung Teduh,Menuju Senja,13,0,85,0.0,0,0
+2397,Maman Fvndy,KARENA SU SAYANG (Maman Fvndy Remix),1,0,179,0.0,2,1
+2398,BlocBoy JB,Look Alive,10,0,95,0.0,0,0
+2399,BTS,UGH!,2,0,49,0.0,2,0
+2400,V,FRI(END)S,1,0,166,0.0,2,1
+2401,Ryan Gosling,City Of Stars,11,0,31,0.0,0,0
+2402,ITZY,ë¬ë¼ë¬ë¼ DALLA DALLA,2,1,4,0.5,1,2
+2403,BTS,Skit,2,0,33,0.0,0,0
+2404,Big Shaq,Man's Not Hot,11,0,95,0.0,0,0
+2405,Raisa,Love You Longer,37,0,58,0.0,0,0
+2406,SWV,Weak,4,0,130,0.0,2,1
+2407,Bruno Mars,Too Good to Say Goodbye,21,0,98,0.0,0,0
+2408,Agust D,"People, Pt. 2",1,0,112,0.0,2,1
+2409,Cherrybelle,Pura Pura Cinta,4,0,115,0.0,2,1
+2410,Sam Smith,Pray,8,0,47,0.0,0,0
+2411,Yura Yunita,Duhai Sayang,4,0,131,0.0,2,1
+2412,Nevada,The Mack,14,0,47,0.0,0,0
+2413,Taylor Swift,I Can Do It With a Broken Heart,1,0,188,0.0,2,1
+2414,Hugh Jackman,Come Alive,8,0,56,0.0,0,0
+2415,Queen,Another One Bites The Dust - Remastered 2011,5,0,58,0.0,0,0
+2416,Chloe George,ghost town (voice memo),4,0,121,0.0,2,1
+2417,Sheryl Sheinafia,Sweet Talk Feat. Chandra Liow,3,0,19,0.0,0,0
+2418,TOMORROW X TOGETHER,Can't You See Me?,3,0,40,0.0,0,0
+2419,Didi Kempot,Banyu Langit,4,0,111,0.0,2,1
+2420,Nova,Not Around,4,0,159,0.0,2,1
+2421,Sal Priadi,Serta Mulia,4,0,129,0.0,2,1
+2422,Astrid,Tentang Rasa,1,0,195,0.0,2,1
+2423,Didi Kempot,Cidro,4,0,108,0.0,2,1
+2424,Post Malone,Candy Paint,9,0,59,0.0,0,0
+2425,Donell Lewis,Missing My Love,4,0,139,0.0,2,1
+2426,Zara Larsson,TG4M,10,0,52,0.0,0,0
+2427,iKON,KILLING ME - KR Ver.,6,0,107,0.0,2,0
+2428,Nick Jonas,Find You,12,0,104,0.0,2,0
+2429,L.Y.O.N,EGO,4,0,140,0.0,2,1
+2430,j-hope,Arson,2,0,85,0.0,2,1
+2431,Sheila On 7,Melompat Lebih Tinggi,38,0,144,0.0,0,0
+2432,Anji,Bidadari Tak Bersayap,9,0,130,0.0,2,1
+2433,Ben Sihombing,<3,8,0,98,0.0,2,0
+2434,IZ*ONE,Violeta,4,0,51,0.0,0,0
+2435,Ai Higuchi,Akuma no Ko,3,0,138,0.0,2,1
+2436,DVBBS,Not Going Home,14,0,56,0.0,0,0
+2437,Zedd,365,5,0,72,0.0,2,0
+2438,Fourtwnty,Argumentasi Dimensi,14,0,155,0.0,2,1
+2439,Eminem,Lucky You,5,0,54,0.0,0,0
+2440,StaySolidRocky,Party Girl,4,0,166,0.0,2,1
+2441,NCT DREAM,Diggity,3,0,71,0.0,2,0
+2442,KAI,Mmmh,4,0,143,0.0,2,1
+2443,Jason Mraz,I'm Yours,15,0,160,0.0,2,1
+2444,BTS,MIC Drop,8,0,47,0.0,0,0
+2445,Ariana Grande,"yes, and?",1,0,195,0.0,2,1
+2446,BTS,Moon,2,0,56,0.0,2,0
+2447,Eminem,Venom - Music From The Motion Picture,5,0,125,0.0,2,1
+2448,Hugh Jackman,From Now On,8,0,64,0.0,0,0
+2449,Selena Gomez,Hands To Myself,29,0,28,0.0,0,0
+2450,Rich Brian,Cold,9,0,76,0.0,0,0
+2451,OneRepublic,No Vacancy,13,0,69,0.0,0,0
+2452,Dato' Sri Siti Nurhaliza,Seluruh Cinta,1,0,198,0.0,2,1
+2453,Bunga Citra Lestari,Memilih Dia,5,0,123,0.0,2,1
+2454,OneRepublic,Wherever I Go,25,0,54,0.0,0,0
+2455,K/DA,MORE,3,0,103,0.0,2,1
+2456,Bazzi,Paradise,5,0,121,0.0,2,1
+2457,Kygo,"Carry On (from the Original Motion Picture ""POKÃMON Detective Pikachu"")",5,0,112,0.0,2,1
+2458,State of Sound,Wake Up Where You Are,13,0,53,0.0,0,0
+2459,Ada Band,Haruskah Ku Mati,25,0,136,0.0,2,0
+2460,Why Don't We,What Am I,4,0,164,0.0,2,1
+2461,Taylor Swift,Enchanted (Taylor's Version),1,0,183,0.0,2,1
+2462,Sia,Audio,9,0,103,0.0,2,0
+2463,Stray Kids,MIROH,5,0,102,0.0,2,1
+2464,Drake,Controlla,27,0,66,0.0,0,0
+2465,Cody Fry,I Hear a Symphony,4,0,150,0.0,2,1
+2466,Bunga Citra Lestari,Karena Kucinta Kau,3,0,123,0.0,2,1
+2467,Queen,Under Pressure - Remastered,5,0,68,0.0,0,0
+2468,Lauv,Drugs & The Internet,4,0,81,0.0,2,1
+2469,Will Smith,Prince Ali,4,0,68,0.0,2,0
+2470,SUNMI,Siren,7,0,139,0.0,2,1
+2471,Khalid,My Bad,5,0,125,0.0,2,1
+2472,Sophia James,Somebody New,3,0,102,0.0,2,1
+2473,Justin Bieber,Forever,3,0,108,0.0,2,1
+2474,EVERGLOW,LA DI DA,3,0,117,0.0,2,1
+2475,Alessia Cara,Wild Things,22,0,36,0.0,0,0
+2476,EXO,ì ì¼ åå¤ The Eve,12,0,57,0.0,0,0
+2477,Arvian Dwi,MELEPAS LAJANG,3,0,180,0.0,2,1
+2478,Kendrick Lamar,DNA.,13,0,70,0.0,0,0
+2479,NCT DREAM,To My First,2,0,127,0.0,2,1
+2480,Hugh Jackman,The Other Side,7,0,66,0.0,0,0
+2481,D.O.,That's okay,3,0,67,0.0,2,0
+2482,Twenty One Pilots,Cancer,21,0,58,0.0,0,0
+2483,Salma Salsabil,Menghargai Kata Rindu,1,0,180,0.0,2,1
+2484,Benson Boone,GHOST TOWN,3,0,169,0.0,2,1
+2485,Post Malone,One Right Now,3,0,176,0.0,2,1
+2486,Shanna Shannon,Haunting,1,0,198,0.0,2,1
+2487,PENTAGON,Shine,10,0,159,0.0,2,1
+2488,sped up 8282,Cupid â Twin Ver. (FIFTY FIFTY) â Sped Up Version,1,0,173,0.0,2,1
+2489,Coldplay,Clocks,1,0,189,0.0,2,1
+2490,BTS,dimple,6,0,41,0.0,0,0
+2491,Cashmere Cat,Miss You,9,0,100,0.0,2,0
+2492,AGNEZ MO,PROMISES,3,0,81,0.0,2,1
+2493,NCT DREAM,We Go Up,6,0,77,0.0,2,0
+2494,DRAM,Broccoli,22,0,86,0.0,0,0
+2495,Maher Zain,Ya Nabi Salam Alaika,1,0,132,0.0,2,1
+2496,BAEKHYUN,Bambi,3,0,78,0.0,2,1
+2497,Zay Hilfigerrr,Juju On That Beat (TZ Anthem),14,0,57,0.0,0,0
+2498,Bring Me The Horizon,LosT,1,0,198,0.0,2,1
+2499,OKAAY,Lupa Nama Ingat Rasa,2,0,139,0.0,2,1
+2500,CL,Hello Bitches,3,0,131,0.0,2,1
+2501,NCT DREAM,ISTJ,1,0,193,0.0,2,1
+2502,Nino,Jam Rawan,3,0,138,0.0,2,1
+2503,Queen,Killer Queen - Remastered 2011,5,0,91,0.0,2,0
+2504,The Jansen,Langit Tak Seharusnya Biru,1,0,200,0.0,2,1
+2505,Jimin,Promise,1,0,149,0.0,2,1
+2506,Hivi!,Bumi Dan Bulan,3,0,104,0.0,2,1
+2507,Taylor Swift,All Too Well (Taylor's Version),2,0,69,0.0,2,0
+2508,Vice,Steady 1234,13,0,53,0.0,0,0
+2509,J Balvin,Mi Gente,7,0,44,0.0,0,0
+2510,Taylor Swift,All Of The Girls You Loved Before,1,0,140,0.0,2,1
+2511,Yellow Claw,Crash This Party,9,0,107,0.0,2,0
+2512,Weeekly,Holiday Party,3,0,129,0.0,2,1
+2513,Demi Lovato,Body Say,19,0,61,0.0,0,0
+2514,CHUNG HA,Snapping,4,0,122,0.0,2,1
+2515,The Chainsmokers,Everybody Hates Me,6,0,53,0.0,0,0
+2516,Future,Selfish,13,0,71,0.0,0,0
+2517,K/DA,POP/STARS,4,0,55,0.0,0,0
+2518,TOMORROW X TOGETHER,Sugar Rush Ride,1,0,129,0.0,2,1
+2519,The Vamps,Somebody To You,3,0,193,0.0,2,1
+2520,Lorde,Solar Power,3,0,117,0.0,2,1
+2521,TOMORROW X TOGETHER,9 and Three Quarters (Run Away),3,0,106,0.0,2,1
+2522,Sam Feldt,Fade Away,12,0,93,0.0,0,0
+2523,Alan Walker,Heading Home,3,0,134,0.0,2,1
+2524,Sage The Gemini,Now and Later,13,0,66,0.0,0,0
+2525,Lil Tecca,Ransom,4,0,159,0.0,2,1
+2526,Pusakata,Ruang Tunggu,3,0,106,0.0,2,1
+2527,Nicki Minaj,Super Freaky Girl,2,0,192,0.0,2,1
+2528,Lil Peep,Falling Down - Bonus Track,5,0,83,0.0,2,0
+2529,Tyok Satrio,Ada Untukmu - 2019 Version,2,0,132,0.0,2,1
+2530,Wham!,Last Christmas,2,0,146,0.0,2,1
+2531,Yura Yunita,Berawal Dari Tatap,2,0,120,0.0,2,1
+2532,Sophia Grace,Girl In The Mirror,3,0,118,0.0,2,1
+2533,Elegi,Penghujan,1,0,122,0.0,2,1
+2534,Rae Sremmurd,Black Beatles,13,0,52,0.0,0,0
+2535,DAY6,You Were Beautiful,3,0,131,0.0,2,1
+2536,LANY,good guys,3,0,105,0.0,2,1
+2537,Drake,Signs,7,0,42,0.0,0,0
+2538,Ariana Grande,Santa Tell Me,4,0,117,0.0,2,1
+2539,BTS,All Night (BTS World Original Soundtrack) [Pt. 3],3,0,56,0.0,2,0
+2540,Adele,Someone Like You,10,0,119,0.0,2,1
+2541,Kehlani,Nights Like This,5,0,116,0.0,2,1
+2542,World the Kid,Cupid Twin Version,1,0,152,0.0,2,1
+2543,BTS,Trivia è½ : Seesaw,4,0,29,0.0,0,0
+2544,Ed Sheeran,Antisocial,3,0,80,0.0,2,1
+2545,Doja Cat,Streets,3,0,140,0.0,2,1
+2546,BTS,I'm Fine,4,0,33,0.0,0,0
+2547,Rich Brian,Chaos,7,0,52,0.0,0,0
+2548,LOONA,PTT (Paint The Town),3,0,119,0.0,2,1
+2549,SEVENTEEN,Don't Wanna Cry,12,0,63,0.0,0,0
+2550,Noah Cyrus,Make Me (Cry),14,0,84,0.0,0,0
+2551,Olivia Rodrigo,"1 step forward, 3 steps back",3,0,149,0.0,2,1
+2552,Hanin Dhiya,Waktunya Sendiri,4,0,133,0.0,2,1
+2553,BTS,Intro: Serendipity,5,0,43,0.0,0,0
+2554,Maty Noyes,in my miNd,18,0,87,0.0,0,0
+2555,Princess Nokia,I Like Him,3,0,127,0.0,2,1
+2556,GAC (GamaliÃ©l Audrey Cantika),Love Will Stay,5,0,57,0.0,0,0
+2557,Jonas Brothers,Only Human,4,0,131,0.0,2,1
+2558,6ix9ine,FEFE,6,0,107,0.0,2,0
+2559,Alexa,Dewi,2,0,171,0.0,2,1
+2560,Idina Menzel,Show Yourself,3,0,138,0.0,2,1
+2561,IU,Palette (Feat. G-DRAGON),12,0,67,0.0,0,0
+2562,BTS,Outro : Ego,2,0,78,0.0,2,0
+2563,Anna Kendrick,True Colors,19,0,151,0.0,2,1
+2564,imase,NIGHT DANCER,1,0,190,0.0,2,1
+2565,Flo Rida,Cake - Challenge Version,13,0,88,0.0,0,0
+2566,Shawn Mendes,Youth,3,0,23,0.0,0,0
+2567,Wanna One,Spring Breeze,5,0,99,0.0,2,1
+2568,Omar LinX,Keep It Mello,20,0,90,0.0,0,0
+2569,i-dle,Oh my god,2,0,72,0.0,2,0
+2570,The Chainsmokers,Side Effects,6,0,98,0.0,2,0
+2571,Trinidad Cardona,Dinero,3,0,135,0.0,2,1
+2572,SEB,seaside_demo,3,0,125,0.0,2,1
+2573,aespa,Forever (ì½ì),2,0,62,0.0,2,0
+2574,Bunga Citra Lestari,Aku Wanita,16,0,151,0.0,2,1
+2575,Hearts & Colors,Lighthouse - Andrelli Remix,13,0,75,0.0,0,0
+2576,Endah N Rhesa,Untuk Dikenang,10,0,144,0.0,2,1
+2577,HONNE,Me & You â,6,0,95,0.0,2,0
+2578,BTS,Epiphany,4,0,37,0.0,0,0
+2579,SOYOU,I Miss You,13,0,72,0.0,0,0
+2580,NCT DOJAEJUNG,Perfume,1,0,195,0.0,2,1
+2581,Nadin Amizah,seperti takdir kita yang tulis,3,0,164,0.0,2,1
+2582,Lorde,"Homemade Dynamite (Feat. Khalid, Post Malone & SZA) - REMIX",8,0,96,0.0,2,0
+2583,Afgan,say i'm sorry,3,0,133,0.0,2,1
+2584,Bad Bunny,MIA,5,0,116,0.0,2,1
+2585,BTS,Interlude : Shadow,2,0,83,0.0,2,1
+2586,Queen,We Will Rock You - Remastered,4,0,84,0.0,2,1
+2587,Billie Eilish,i love you,3,0,112,0.0,2,1
+2588,Dere,Tanya,3,0,177,0.0,2,1
+2589,Ellie Goulding,Still Falling For You,14,0,53,0.0,0,0
+2590,Miley Cyrus,River,1,0,198,0.0,2,1
+2591,Dua Lipa,"Swan Song (From the Motion Picture ""Alita: Battle Angel"")",4,0,125,0.0,2,1
+2592,BTS,Love Maze,4,0,14,0.0,0,0
+2593,BLACKPINK,DDU-DU DDU-DU - Remix,3,0,45,0.0,0,0
+2594,TREASURE,MMM,2,0,91,0.0,2,1
+2595,Flume,Say It,25,0,86,0.0,0,0
+2596,Migos,Bad and Boujee,12,0,72,0.0,0,0
+2597,Olly Alexander (Years & Years),If You're Over Me,7,0,116,0.0,2,0
+2598,G-Eazy,Sober,6,0,83,0.0,2,0
+2599,TREASURE,ITâS OKAY,2,0,129,0.0,2,1
+2600,Lizzo,Good As Hell,3,0,167,0.0,2,1
+2601,Raisa,Teristimewa,2,0,75,0.0,2,0
+2602,Rossa,Wanita Yang Kau Pilih,3,0,172,0.0,2,1
+2603,IU,Blueming,3,0,155,0.0,2,1
+2604,Raisa,Someday,2,0,125,0.0,2,1
+2605,Rich Brian,See Me,6,0,74,0.0,0,0
+2606,Migos,Stir Fry,8,0,112,0.0,2,0
+2607,Rich Brian,Rapapapa,3,0,90,0.0,2,1
+2608,KAI,Rover,1,0,194,0.0,2,1
+2609,Rex Orange County,Television / So Far So Good,3,0,152,0.0,2,1
+2610,STAYC,RUN2U,2,0,167,0.0,2,1
+2611,Taylor Swift,Question...?,1,0,115,0.0,2,1
+2612,Taylor Swift,End Game,7,0,91,0.0,2,0
+2613,Ungu,Bismillah Cinta,3,0,149,0.0,2,1
+2614,San Holo,Light,11,0,69,0.0,0,0
+2615,Maher Zain,For The Rest Of My Life,1,0,198,0.0,2,1
+2616,Tiara Andini,Hadapi Berdua,3,0,169,0.0,2,1
+2617,Raisa,Love & Let Go,2,0,102,0.0,2,1
+2618,EXO,Power,7,0,56,0.0,0,0
+2619,Don Toliver,No Idea,3,0,165,0.0,2,1
+2620,Issam Alnajjar,Hadal Ahbek,3,0,182,0.0,2,1
+2621,Post Malone,Saint-Tropez,3,0,139,0.0,2,1
+2622,NCT,BOSS,8,0,103,0.0,2,0
+2623,Skrillex,Purple Lamborghini,16,0,56,0.0,0,0
+2624,Yovie & Nuno,Janji Suci,1,0,160,0.0,2,1
+2625,Sixpence None The Richer,Kiss Me,25,0,114,0.0,0,0
+2626,SIXC (6 crazy),MOVE,3,0,123,0.0,2,1
+2627,David Guetta,Dirty Sexy Money,7,0,72,0.0,0,0
+2628,Austyn Johnson,A Million Dreams (Reprise),5,0,77,0.0,2,0
+2629,David Guetta,Bang My Head,19,0,34,0.0,0,0
+2630,Payung Teduh,Selalu Muda,6,0,57,0.0,0,0
+2631,Happy Asmara,Rungkad,1,0,199,0.0,2,1
+2632,GFRIEND,Fever,3,0,104,0.0,2,1
+2633,Dewa 19,Kamulah Satu Satunya,28,0,129,0.0,0,0
+2634,Sam Smith,Stay With Me,9,0,144,0.0,2,1
+2635,Leyla Blue,What A Shame,2,0,133,0.0,2,1
+2636,Maroon 5,Help Me Out,5,0,56,0.0,0,0
+2637,Aldo Longa,Damaikan Dunia,2,0,95,0.0,2,1
+2638,Maroon 5,Sugar,33,0,106,0.0,0,0
+2639,Martin Jensen,Wait,8,0,106,0.0,2,0
+2640,i-dle,Uh-Oh,3,0,103,0.0,2,1
+2641,Camila Cabello,Real Friends,7,0,84,0.0,2,0
+2642,SLANDER,Love Is Gone - Acoustic,3,0,181,0.0,2,1
+2643,Agust D,People Pt.2,1,0,195,0.0,2,1
+2644,Jason Derulo,Goodbye,5,0,127,0.0,2,1
+2645,Avicii,Heaven,3,0,96,0.0,2,1
+2646,GOT U,U GOT IT,3,0,129,0.0,2,1
+2647,The Chainsmokers,You Owe Me,5,0,86,0.0,2,0
+2648,Nadin Amizah,Mendarah,2,0,88,0.0,2,1
+2649,Trio Lestari,Takdir Itu Kamu,7,0,133,0.0,2,1
+2650,Halsey,Bad At Love,9,0,126,0.0,2,1
+2651,Pee Wee Gaskins,Dan,6,0,103,0.0,2,0
+2652,NCT DREAM,Graduation,1,0,162,0.0,2,1
+2653,Logic,Everyday,6,0,77,0.0,2,0
+2654,Payung Teduh,Angin Pujaan Hujan,4,0,170,0.0,2,1
+2655,Unknown Artist,Percayalah,31,0,54,0.0,0,0
+2656,Isyana Sarasvati,Terpesona,8,0,61,0.0,0,0
+2657,Payung Teduh,Mari Bercerita,6,0,62,0.0,0,0
+2658,BTS,So What,4,0,21,0.0,0,0
+2659,Martin Garrix,No Sleep,4,0,161,0.0,2,1
+2660,FUR,If You Know That I'm Lonely,1,0,173,0.0,2,1
+2661,Bruno Mars,Chunky,16,0,130,0.0,2,0
+2662,SZA,Shirt,1,0,165,0.0,2,1
+2663,Ardhito Pramono,Trash Talkin',2,0,104,0.0,2,1
+2664,ENHYPEN,Tamed-Dashed,2,0,134,0.0,2,1
+2665,Glenn Fredly,You Are My Everything,2,0,100,0.0,2,1
+2666,Skrillex,Would You Ever,8,0,95,0.0,2,0
+2667,Leroy Styles,Golden Youth,13,0,146,0.0,2,1
+2668,Shawn Mendes,Nervous,4,0,32,0.0,0,0
+2669,HONNE,COMING HOME,2,0,129,0.0,2,1
+2670,EXO,Ooh La La La,3,0,36,0.0,0,0
+2671,Justin Timberlake,Say Something,7,0,114,0.0,2,0
+2672,Shakira,Chantaje,11,0,71,0.0,0,0
+2673,EXO,Paradise,2,0,110,0.0,2,1
+2674,Travis Scott,BUTTERFLY EFFECT,9,0,112,0.0,2,0
+2675,iKON,Dive - KR Ver.,2,0,98,0.0,2,1
+2676,BTS,Outro: Tear,4,0,29,0.0,0,0
+2677,Billie Eilish,come out and play,3,0,66,0.0,2,0
+2678,Kiiara,Whippin,8,0,70,0.0,0,0
+2679,WINNER,REALLY REALLY,12,0,92,0.0,0,0
+2680,Crayon,Pretty girl,3,0,140,0.0,2,1
+2681,Rihanna,Lift Me Up,1,0,185,0.0,2,1
+2682,Taylor Swift,Lover (Remix),2,0,102,0.0,2,1
+2683,NCT U,Misfit,2,0,147,0.0,2,1
+2684,Agatha Chelsea,Lebih Baik Darinya,2,0,117,0.0,2,1
+2685,KREAM,Taped up Heart,15,0,118,0.0,2,0
+2686,XXXTENTACION,Moonlight,6,0,98,0.0,2,0
+2687,Syakir Daulay,Aisyah Istri Rasulullah,2,0,110,0.0,2,1
+2688,BTS,Pied Piper,4,0,50,0.0,0,0
+2689,Taylor Swift,Vigilante Shit,1,0,134,0.0,2,1
+2690,Glenn Fredly,Selesai,2,0,97,0.0,2,1
+2691,Isyana Sarasvati,Keep Being You,32,0,85,0.0,0,0
+2692,Terror Jr,Come First,16,0,92,0.0,0,0
+2693,PENTAGON,Daisy,2,0,139,0.0,2,1
+2694,Taylor Swift,Karma,1,0,137,0.0,2,1
+2695,Katy Perry,Swish Swish,7,0,60,0.0,0,0
+2696,iKON,Why Why Why,2,0,101,0.0,2,1
+2697,Taylor Swift,Bejeweled,1,0,138,0.0,2,1
+2698,Troye Sivan,My My My!,4,0,47,0.0,0,0
+2699,MÃ¥neskin,I WANNA BE YOUR SLAVE,2,0,126,0.0,2,1
+2700,Jaz,Berdua Bersama,2,0,177,0.0,2,1
+2701,Apink,Dumhdurum,2,0,99,0.0,2,1
+2702,BTS,Answer : Love Myself,3,0,38,0.0,0,0
+2703,EXID,I Love You,4,0,127,0.0,2,1
+2704,Daya,Hide Away,22,0,34,0.0,0,0
+2705,BTS,Paradise,3,0,18,0.0,0,0
+2706,Mahen,Datang Untuk Pergi,2,0,116,0.0,2,1
+2707,WINNER,MILLIONS,4,0,121,0.0,2,1
+2708,Rich Brian,Who That Be,16,0,111,0.0,0,0
+2709,DAY6 (Even of Day),Where the sea sleeps,2,0,117,0.0,2,1
+2710,Bazzi,Beautiful,7,0,116,0.0,2,0
+2711,James Arthur,Empty Space,4,0,144,0.0,2,1
+2712,Adhitia Sofyan,8 Tahun,9,0,107,0.0,2,0
+2713,David Guetta,Hey Mama,2,0,150,0.0,2,1
+2714,Elegi,Sedikit Keluh Malam Ini,1,0,193,0.0,2,1
+2715,Hailee Steinfeld,Rock Bottom,27,0,53,0.0,0,0
+2716,Ed Sheeran,Best Part of Me,2,0,75,0.0,2,0
+2717,Metha Zulia,Hal Hebat,2,0,137,0.0,2,1
+2718,Sheila On 7,Sebuah Kisah Klasik,6,0,157,0.0,2,1
+2719,Amaarae,SAD GIRLZ LUV MONEY Remix,2,0,189,0.0,2,1
+2720,Loren Allred,Never Enough (Reprise),5,0,86,0.0,2,0
+2721,TWICE,CRY FOR ME,2,0,124,0.0,2,1
+2722,Kris Kross Amsterdam,Whenever,4,0,95,0.0,2,1
+2723,Wanna One,Energetic,8,0,91,0.0,2,0
+2724,Justin Bieber,What Do You Mean?,23,0,40,0.0,0,0
+2725,Seventeen,Menemukanmu,3,0,39,0.0,0,0
+2726,Jack Ã,Where Are Ã Now,30,0,43,0.0,0,0
+2727,MAX,Lights Down Low,11,0,120,0.0,2,1
+2728,BTS,Serendipity (Full Length Edition),3,0,44,0.0,0,0
+2729,Fatin,Jingga,4,0,122,0.0,2,1
+2730,The Chainsmokers,Beach House,4,0,149,0.0,2,1
+2731,Younha,WINTER FLOWER(Feat.RM),2,0,135,0.0,2,1
+2732,JEON SOMI,Anymore,2,0,182,0.0,2,1
+2733,D.O.,My Love,2,0,138,0.0,2,1
+2734,Justin Bieber,Company,30,0,75,0.0,0,0
+2735,BTS,134340,3,0,19,0.0,0,0
+2736,Taylor Swift,Labyrinth,1,0,154,0.0,2,1
+2737,Lauv,Fake,2,0,147,0.0,2,1
+2738,Nadin Amizah,sebuah tarian yang tak kunjung selesai,2,0,111,0.0,2,1
+2739,Raisa,Jatuh Hati,19,0,140,0.0,2,1
+2740,Marshmello,Ritual,10,0,72,0.0,0,0
+2741,Payung Teduh,Kucari Kamu,7,0,104,0.0,2,0
+2742,YUJU,Iâ²m in the Mood for Dancing,2,0,129,0.0,2,1
+2743,Clean Bandit,Rather Be,32,0,111,0.0,0,0
+2744,EXO-SC,Telephone,2,0,113,0.0,2,1
+2745,R3HAB,Hold On Tight,5,0,79,0.0,2,0
+2746,Trinidad Cardona,Hayya Hayya (Better Together) - Music from the FIFA World Cup Qatar 2022 Official Soundtrack,1,0,189,0.0,2,1
+2747,The Legendary Fruitman,Big,5,0,78,0.0,2,0
+2748,Isyana Sarasvati,Mimpi,22,0,58,0.0,0,0
+2749,D.O.,I'm Fine,2,0,142,0.0,2,1
+2750,A R I Z O N A,Oceans Away,10,0,108,0.0,2,0
+2751,Robin Schulz,Sugar,21,0,32,0.0,0,0
+2752,Miley Cyrus,Prisoner,2,0,175,0.0,2,1
+2753,Stars and Rabbit,Man Upon the Hill,6,0,190,0.0,2,1
+2754,Coldplay,Everglow,24,0,103,0.0,0,0
+2755,Keisya Levronka,Hidup Tanpamu,1,0,196,0.0,2,1
+2756,Aaron Carter,Sooner Or Later,9,0,92,0.0,2,0
+2757,GAC (GamaliÃ©l Audrey Cantika),Dahulu,14,0,123,0.0,2,1
+2758,Tamia,Officially Missing You,20,0,111,0.0,0,0
+2759,Sam Smith,To Die For,2,0,163,0.0,2,1
+2760,Jax Jones,You Don't Know Me,8,0,87,0.0,2,0
+2761,SEVENTEEN,Ready to love,2,0,118,0.0,2,1
+2762,Ariana Grande,Bad To You,2,0,123,0.0,2,1
+2763,VÃRITÃ,Somebody Else,15,0,112,0.0,2,0
+2764,EXO,Just as usual,2,0,133,0.0,2,1
+2765,Maroon 5,She Will Be Loved,18,0,163,0.0,2,1
+2766,Meghan Trainor,Me Too,21,0,70,0.0,0,0
+2767,Sandrina,Goyang Dua Jari,6,0,150,0.0,2,1
+2768,HONNE,la la la thatâs how it goes,2,0,127,0.0,2,1
+2769,CHEN,Everytime,29,0,74,0.0,0,0
+2770,Stacey Ryan,Fall In Love Alone,1,0,200,0.0,2,1
+2771,Lauv,Modern Loneliness,2,0,171,0.0,2,1
+2772,Halsey,SUGA's Interlude,1,0,58,0.0,2,0
+2773,Calvin Harris,Heatstroke,7,0,64,0.0,0,0
+2774,Trisouls,Senyummu Hanya Untukku,10,0,122,0.0,2,1
+2775,Ed Sheeran,What Do I Know?,7,0,55,0.0,0,0
+2776,NCT DREAM,Be There For You,2,0,108,0.0,2,1
+2777,Taylor Swift,Sweet Nothing,1,0,171,0.0,2,1
+2778,MÃ,Nights With You,9,0,113,0.0,2,0
+2779,ONE OK ROCK,Renegades,2,0,127,0.0,2,1
+2780,"Tyler, The Creator",EARFQUAKE,3,0,127,0.0,2,1
+2781,GFRIEND,Apple,2,0,148,0.0,2,1
+2782,Felix,Aku Milikmu Malam Ini,2,0,149,0.0,2,1
+2783,Taylor Swift,The Man,2,0,95,0.0,2,1
+2784,Childish Gambino,Summertime Magic,3,0,57,0.0,2,0
+2785,Payung Teduh,Cerita Tentang Gunung Dan Laut (Live),7,0,115,0.0,2,0
+2786,Katy Perry,Bon AppÃ©tit,7,0,52,0.0,0,0
+2787,Rich Brian,Amen,4,0,51,0.0,0,0
+2788,Diplo,Get It Right,5,0,83,0.0,2,0
+2789,MAMAMOO,Egotistic,5,0,125,0.0,2,1
+2790,Demi Lovato,Met Him Last Night,2,0,123,0.0,2,1
+2791,TEN,Paint Me Naked,2,0,181,0.0,2,1
+2792,James Hersey,Miss You,13,0,108,0.0,2,0
+2793,Ariana Grande,Everyday,8,0,90,0.0,2,0
+2794,10CM,Where Is Dream,2,0,172,0.0,2,1
+2795,Shawn Mendes,Like To Be You feat. Julia Michaels,4,0,91,0.0,2,1
+2796,JOY,Je T'aime,2,0,158,0.0,2,1
+2797,K/DA,THE BADDEST,2,0,170,0.0,2,1
+2798,Flo Rida,My House,17,0,39,0.0,0,0
+2799,Rich Brian,The Sailor,2,0,81,0.0,2,1
+2800,BLACKPINK,Really,2,0,21,0.0,0,0
+2801,The Black Skirts,EVERYTHING,2,0,147,0.0,2,1
+2802,Camila Cabello,OMG,7,0,113,0.0,2,0
+2803,Adera,Serpihan Hati,6,0,117,0.0,2,0
+2804,Radiohead,No Surprises,1,0,184,0.0,2,1
+2805,BIGBANG,FXXK IT,10,0,63,0.0,0,0
+2806,Pamungkas,Pupus,2,0,132,0.0,2,1
+2807,BTS,Outro: Her,4,0,60,0.0,0,0
+2808,Harry Styles,Sweet Creature,7,0,63,0.0,0,0
+2809,AILEE,I will go to you like the first snow,9,0,88,0.0,0,0
+2810,Kesha,Praying,8,0,110,0.0,2,0
+2811,BTS,Respect,1,0,80,0.0,2,0
+2812,Taylor Swift,Mastermind,1,0,189,0.0,2,1
+2813,Ed Sheeran,Supermarket Flowers,7,0,59,0.0,0,0
+2814,Panic! At The Disco,Into the Unknown - Panic! At The Disco Version,2,0,172,0.0,2,1
+2815,Avicii,Wake Me Up,4,0,43,0.0,0,0
+2816,i-dle,DUMDi DUMDi,2,0,166,0.0,2,1
+2817,The Chainsmokers,Break Up Every Night,8,0,77,0.0,0,0
+2818,Kanye West,Follow God,2,0,161,0.0,2,1
+2819,Mytha Lestari,Aku Cuma Punya Hati,26,0,60,0.0,0,0
+2820,FINNEAS,Break My Heart Again,2,0,175,0.0,2,1
+2821,Stanaj,Romantic - NOTD Remix,9,0,90,0.0,0,0
+2822,Bebe Rexha,Last Hurrah,3,0,153,0.0,2,1
+2823,EXO,Universe,4,0,64,0.0,2,0
+2824,Far East Movement,Freal Luv (Far East Movement X Marshmello) - (Far East Movement X Marshmello),9,0,52,0.0,0,0
+2825,Meghan Trainor,Like I'm Gonna Lose You,28,0,95,0.0,0,0
+2826,Clean Bandit,Tears,18,0,83,0.0,0,0
+2827,NCT DREAM,Rocket,2,0,115,0.0,2,1
+2828,Nause,Dynamite,12,0,112,0.0,2,0
+2829,Sam Smith,Iâm Ready,2,0,160,0.0,2,1
+2830,keshi,beside you,2,0,135,0.0,2,1
+2831,Miki Matsubara,Mayonaka no Door / Stay With Me,2,0,162,0.0,2,1
+2832,Ardhito Pramono,fake optics,2,0,190,0.0,2,1
+2833,88rising,These Nights,2,0,164,0.0,2,1
+2834,Tory Lanez,LUV,10,0,64,0.0,0,0
+2835,SEVENTEEN,Home,3,0,147,0.0,2,1
+2836,Taylor Swift,Red (Taylor's Version),1,0,91,0.0,2,1
+2837,Vice,Obsession,8,0,92,0.0,2,0
+2838,Guyon Waton,Kok Iso Yo?,1,0,200,0.0,2,1
+2839,Nella Kharisma,Konco Mesra,7,0,183,0.0,2,1
+2840,NCT DREAM,ANL,2,0,134,0.0,2,1
+2841,Rossa,Jangan Hilangkan Dia - ILY from 38.000 FT (Original Soundtrack),19,0,90,0.0,0,0
+2842,Pamungkas,To the Bone,2,0,187,0.0,2,1
+2843,The Weeknd,Party Monster,6,0,42,0.0,0,0
+2844,Raisa,Teduhnya Wanita,5,0,76,0.0,2,0
+2845,Ilir7,Salah Apa Aku - DJ Version,2,0,179,0.0,2,1
+2846,Troye Sivan,Dance To This,4,0,90,0.0,2,1
+2847,RAN,Ku Lari Ke Pantai,5,0,160,0.0,2,1
+2848,SEULGI,28 Reasons,1,0,188,0.0,2,1
+2849,R3HAB,Ain't That Why,5,0,109,0.0,2,1
+2850,Lana Del Rey,Love,7,0,58,0.0,0,0
+2851,Rendy Pandugo,Sebuah Kisah Klasik,20,0,70,0.0,0,0
+2852,John Park,Iâ²m Always by Your Side,2,0,135,0.0,2,1
+2853,NCT DREAM,"Countdown (3, 2, 1)",2,0,136,0.0,2,1
+2854,Dua Lipa,Be The One,9,0,118,0.0,2,0
+2855,Drake,Hotline Bling,22,0,45,0.0,0,0
+2856,Bring Me The Horizon,medicine,3,0,151,0.0,2,1
+2857,NCT DREAM,Irreplaceable,2,0,154,0.0,2,1
+2858,Khalid,Suncity,3,0,121,0.0,2,1
+2859,DNCE,Kissing Strangers,8,0,122,0.0,2,1
+2860,Daya,Words,9,0,100,0.0,2,0
+2861,POTRET,Bagaikan Langit,2,0,187,0.0,2,1
+2862,Maroon 5,Wait,5,0,144,0.0,2,1
+2863,Kungs,This Girl (Kungs Vs. Cookin' On 3 Burners) - Kungs Vs. Cookin' On 3 Burners,9,0,88,0.0,0,0
+2864,Charlie Puth,Patient,3,0,58,0.0,2,0
+2865,Jess Glynne,I'll Be There,5,0,146,0.0,2,1
+2866,Yellow Claw,Down on Love,4,0,108,0.0,2,1
+2867,BOL4,Leo,2,0,183,0.0,2,1
+2868,MiC LOWRY,Oh Lord,12,0,141,0.0,2,1
+2869,Gucci Mane,Wake Up in the Sky,3,0,120,0.0,2,1
+2870,Imagine Dragons,Whatever It Takes,8,0,95,0.0,2,0
+2871,WINNER,AH YEAH - KR Ver.,2,0,103,0.0,2,1
+2872,ZAYN,LIKE I WOULD,16,0,30,0.0,0,0
+2873,Eminem,Walk On Water,3,0,50,0.0,0,0
+2874,BTS,Permission to Dance (Instrumental),1,0,87,0.0,2,0
+2875,Shawn Mendes,I Know What You Did Last Summer,20,0,31,0.0,0,0
+2876,DJ Snake,Talk,18,0,79,0.0,0,0
+2877,Camila Cabello,Havana - Remix,4,0,86,0.0,2,1
+2878,Duke & Jones,Jiggle Jiggle,1,0,151,0.0,2,1
+2879,NOTD,I Wanna Know,5,0,133,0.0,2,1
+2880,Loote,High Without Your Love,7,0,118,0.0,2,0
+2881,Taylor Swift,the 1,1,0,75,0.0,2,0
+2882,BLACKPINK,See U Later,2,0,28,0.0,0,0
+2883,WINNER,EVERYDAY,4,0,69,0.0,2,0
+2884,G-Eazy,Some Kind Of Drug,10,0,134,0.0,2,1
+2885,Jack Ã,Mind,24,0,62,0.0,0,0
+2886,Enrique Iglesias,DUELE EL CORAZON,19,0,87,0.0,0,0
+2887,Queen,Crazy Little Thing Called Love - Remastered 2011,3,0,149,0.0,2,1
+2888,DOLF,Dreams,4,0,110,0.0,2,1
+2889,Akon,Be With You,1,0,178,0.0,2,1
+2890,Shamix Diva,Ajarkan Aku,1,0,141,0.0,2,1
+2891,TheOvertunes,Senyuman & Harapan (OMPS Cek Toko Sebelah),9,0,118,0.0,2,0
+2892,Gryffin,Whole Heart,9,0,70,0.0,0,0
+2893,Westlife,My Love,2,0,171,0.0,2,1
+2894,Ariana Grande,needy,2,0,77,0.0,2,0
+2895,Payung Teduh,Rahasia,6,0,130,0.0,2,1
+2896,Jason Derulo,If It Ain't Love,16,0,58,0.0,0,0
+2897,Kygo,Raging,17,0,46,0.0,0,0
+2898,Linkin Park,In the End,3,0,31,0.0,0,0
+2899,One Direction,History,22,0,56,0.0,0,0
+2900,Bebe Rexha,Bad Bitch,7,0,123,0.0,2,0
+2901,Bebe Rexha,(Not) The One,5,0,89,0.0,2,0
+2902,NIKI,Keeping Tabs,1,0,166,0.0,2,1
+2903,NCT 127,Cherry Bomb,6,0,90,0.0,2,0
+2904,Sam Feldt,Post Malone,2,0,166,0.0,2,1
+2905,Young Lex,BAD,8,0,64,0.0,0,0
+2906,Avicii,Waiting For Love,4,0,45,0.0,0,0
+2907,Celeste,Strange,1,0,106,0.0,2,1
+2908,Snakehips,All My Friends,18,0,47,0.0,0,0
+2909,Noah,Menghapus Jejakmu,1,0,131,0.0,2,1
+2910,Sean Paul,Mad Love,5,0,139,0.0,2,1
+2911,Halsey,Nightmare,2,0,132,0.0,2,1
+2912,TREASURE,ORANGE,1,0,100,0.0,2,1
+2913,Porter Robinson,Shelter,10,0,113,0.0,2,0
+2914,BTS,Trivia èµ· : Just Dance,2,0,52,0.0,2,0
+2915,BTS,Dynamite - Instrumental,1,0,99,0.0,2,1
+2916,Ed Sheeran,Cross Me,2,0,111,0.0,2,1
+2917,BeyoncÃ©,BREAK MY SOUL,1,0,182,0.0,2,1
+2918,Lil Nas X,Old Town Road,1,0,63,0.0,2,0
+2919,Taylor Swift,my tears ricochet,1,0,95,0.0,2,1
+2920,Khalid,Outta My Head,2,0,128,0.0,2,1
+2921,Alesso,REMEDY,3,0,165,0.0,2,1
+2922,Sam Kim,Who are you,8,0,115,0.0,2,0
+2923,Avril Lavigne,Head Above Water,3,0,176,0.0,2,1
+2924,Lauv,Bracelet,3,0,97,0.0,2,1
+2925,Drake,Money In The Grave (Drake ft. Rick Ross),2,0,168,0.0,2,1
+2926,Rendy Pandugo,7 Days,6,0,157,0.0,2,1
+2927,SEVENTEEN,_WORLD,1,0,186,0.0,2,1
+2928,Drake,Nonstop,3,0,107,0.0,2,1
+2929,The Script,Hall of Fame,4,0,103,0.0,2,1
+2930,MALIQ & D'Essentials,Senja Teduh Pelita,2,0,149,0.0,2,1
+2931,Kygo,Kids in Love,3,0,63,0.0,2,0
+2932,TAEYEON,Four Seasons,2,0,159,0.0,2,1
+2933,Post Malone,I Like You (A Happier Song),1,0,188,0.0,2,1
+2934,BLACKPINK,STAY,7,0,60,0.0,0,0
+2935,La La Land Cast,Another Day Of Sun,5,0,59,0.0,0,0
+2936,Raisa,Biarkanlah,7,0,159,0.0,2,1
+2937,Nadin Amizah,Seperti Tulang,1,0,85,0.0,2,0
+2938,Far East Movement,Freal Luv (Far East Movement X Marshmello),3,0,43,0.0,0,0
+2939,Linkin Park,Numb,3,0,38,0.0,0,0
+2940,IU,strawberry moon,1,0,139,0.0,2,1
+2941,JONGHYUN,Lonely,3,0,77,0.0,2,1
+2942,CHEN,Beautiful goodbye,2,0,160,0.0,2,1
+2943,NCT,Baby Donât Stop,4,0,114,0.0,2,1
+2944,Payung Teduh,Diam,4,0,166,0.0,2,1
+2945,Logic,Homicide,2,0,175,0.0,2,1
+2946,Iqbaal Dhiafakhri,Sampaikan Sayangku Untuk Dia,9,0,88,0.0,0,0
+2947,Migos,Walk It Talk It,4,0,132,0.0,2,1
+2948,Yellow Claw,In My Room,19,0,82,0.0,0,0
+2949,Taylor Swift,22 (Taylor's Version),1,0,148,0.0,2,1
+2950,Kanye West,Jail,1,0,127,0.0,2,1
+2951,GFRIEND,Sunrise,2,0,131,0.0,2,1
+2952,Westlife,Better Man,2,0,162,0.0,2,1
+2953,Melly Goeslaw,Bimbang,18,0,76,0.0,0,0
+2954,Rich Brian,Attention,3,0,81,0.0,2,1
+2955,Alfie Castley,Teenage Mona Lisa,1,0,167,0.0,2,1
+2956,VIDI,Hingga Nanti,12,0,154,0.0,2,1
+2957,Yura Yunita,Harus Bahagia,4,0,124,0.0,2,1
+2958,Sabyan Gambus,Ya Asyiqol Musthofa,2,0,177,0.0,2,1
+2959,Little Mix,No More Sad Songs,6,0,115,0.0,2,0
+2960,Jessie J,Flashlight,20,0,83,0.0,0,0
+2961,Linkin Park,One More Light,4,0,58,0.0,0,0
+2962,Sabyan Gambus,Ya Maulana,2,0,154,0.0,2,1
+2963,Jay Rock,King's Dead,4,0,152,0.0,2,1
+2964,Mido and Falasol,Superstar,1,0,128,0.0,2,1
+2965,The Legendary Fruitman,Grandma's Day,4,0,121,0.0,2,1
+2966,OneRepublic,Rescue Me,2,0,195,0.0,2,1
+2967,BTS,FAKE LOVE (Rocking Vibe Mix),3,0,91,0.0,2,1
+2968,Taylor Swift,the last great american dynasty,1,0,115,0.0,2,1
+2969,"Melly Goeslaw,Marthino Lio",Ratusan Purnama,11,0,41,0.0,0,0
+2970,KIMMUSEUM,We're Already,1,0,130,0.0,2,1
+2971,Queen,Radio Ga Ga - Live Aid,2,0,127,0.0,2,1
+2972,Cha Eun-Woo,Love so Fine,1,0,101,0.0,2,1
+2973,J. Cole,MIDDLE CHILD,2,0,143,0.0,2,1
+2974,ENHYPEN,Future Perfect (Pass the MIC),1,0,199,0.0,2,1
+2975,Ed Sheeran,New Man,4,0,61,0.0,0,0
+2976,BTS,Butter (Hotter Remix),1,0,113,0.0,2,1
+2977,TOMORROW X TOGETHER,Our Summer,2,0,160,0.0,2,1
+2978,R3HAB,We Do,4,0,148,0.0,2,1
+2979,Emma Stone,Someone In The Crowd,5,0,65,0.0,0,0
+2980,The Panasdalam Bank,Voor Dilan #V - Di Mana Kamu,3,0,102,0.0,2,1
+2981,MAMAMOO,gogobebe,2,0,177,0.0,2,1
+2982,VIDI,Definisi Bahagia - Piano Version,6,0,105,0.0,2,0
+2983,Girls' Generation,Holiday,4,0,66,0.0,2,0
+2984,Clinton Kane,I GUESS I'M IN LOVE,1,0,152,0.0,2,1
+2985,YENA,SMILEY(Feat. BIBI),1,0,191,0.0,2,1
+2986,Isyana Sarasvati,Masih Berharap,4,0,162,0.0,2,1
+2987,ENHYPEN,Blessed-Cursed,1,0,177,0.0,2,1
+2988,GOT7,Lullaby,2,0,92,0.0,2,1
+2989,NCT 127,Road Trip,1,0,155,0.0,2,1
+2990,j-hope,Chicken Noodle Soup,1,0,107,0.0,2,1
+2991,Taylor Swift,I Knew You Were Trouble (Taylor's Version),1,0,176,0.0,2,1
+2992,Irwansyah,Perempuanku,1,0,192,0.0,2,1
+2993,YOASOBI,ãã®å¤¢ããªãã£ã¦,1,0,191,0.0,2,1
+2994,SHINee,Don't Call Me,1,0,114,0.0,2,1
+2995,Avicii,The Nights,2,0,44,0.0,2,0
+2996,NIKI,Split,1,0,174,0.0,2,1
+2997,Gesaffelstein,Lost in the Fire,2,0,145,0.0,2,1
+2998,Taylor Swift,mirrorball,1,0,127,0.0,2,1
+2999,GOT7,NOT BY THE MOON,1,0,110,0.0,2,1
+3000,Peterpan,Mungkin Nanti,2,0,186,0.0,2,1
+3001,TOMORROW X TOGETHER,Blue Orangeade,2,0,175,0.0,2,1
+3002,Calvin Harris,How Deep Is Your Love,21,0,48,0.0,0,0
+3003,Lyodra,Dibanding Dia,1,0,193,0.0,2,1
+3004,Eclat Story,Rindu Sendiri (Dilan 1990),2,0,175,0.0,2,1
+3005,Joji,Run,1,0,137,0.0,2,1
+3006,The Weeknd,Heartless,1,0,137,0.0,2,1
+3007,Farizki,Heat Waves Slowed Reverb,1,0,167,0.0,2,1
+3008,Glenn Fredly,Malaikat Juga Tahu,1,0,141,0.0,2,1
+3009,Alessia Cara,Growing Pains,3,0,114,0.0,2,1
+3010,Kygo,Firestone,20,0,82,0.0,0,0
+3011,Rendy Pandugo,Silver Rain,5,0,115,0.0,2,1
+3012,SEVENTEEN,To you,1,0,177,0.0,2,1
+3013,Adele,Rolling in the Deep,1,0,178,0.0,2,1
+3014,Nadin Amizah,Cermin,1,0,130,0.0,2,1
+3015,Mike Perry,Hands,6,0,154,0.0,2,1
+3016,D.O.,It's Love,1,0,155,0.0,2,1
+3017,NCT 127,Breakfast,1,0,169,0.0,2,1
+3018,Taylor Swift,We Are Never Ever Getting Back Together (Taylor's Version),1,0,196,0.0,2,1
+3019,The Carters,APESHIT,3,0,145,0.0,2,1
+3020,AKMU,NAKKA,1,0,156,0.0,2,1
+3021,RIO,Heavy Heart,1,0,158,0.0,2,1
+3022,Kygo,This Town,4,0,168,0.0,2,1
+3023,Afgan,Panah Asmara,1,0,179,0.0,2,1
+3024,EXO,Sign,1,0,52,0.0,2,0
+3025,Hailee Steinfeld,Love Myself,21,0,76,0.0,0,0
+3026,LEEHI,BREATHE,3,0,112,0.0,2,1
+3027,GAC (GamaliÃ©l Audrey Cantika),Sailor,3,0,140,0.0,2,1
+3028,NCT DREAM,Puzzle Piece,1,0,117,0.0,2,1
+3029,Taylor Swift,Run,1,0,197,0.0,2,1
+3030,SEVENTEEN,Crush,1,0,186,0.0,2,1
+3031,Taylor Swift,this is me trying,1,0,146,0.0,2,1
+3032,Marshmello,You Can Cry,3,0,121,0.0,2,1
+3033,RealestK,WFM,1,0,188,0.0,2,1
+3034,YOON MIRAE,ALWAYS,21,0,77,0.0,0,0
+3035,Cassandra,Cinta Terbaik,1,0,133,0.0,2,1
+3036,JEREMY,Satu Nama,1,0,164,0.0,2,1
+3037,BAEKHYUN,UN Village,1,0,91,0.0,2,1
+3038,Sam Smith,Say It First,2,0,54,0.0,2,0
+3039,VIDI,Tak Bisa Bersama,1,0,157,0.0,2,1
+3040,NCT 127,The Rainy Night,1,0,173,0.0,2,1
+3041,Coldplay,Hypnotised,3,0,56,0.0,2,0
+3042,TAEYEON,Happy,1,0,136,0.0,2,1
+3043,Raisa,Tentang Dirimu,1,0,148,0.0,2,1
+3044,BIGBANG,LAST DANCE,6,0,79,0.0,2,0
+3045,Kanye West,All Mine,3,0,123,0.0,2,1
+3046,Red Velvet,ë¬ìì ë£°ë  Russian Roulette,8,0,64,0.0,0,0
+3047,Nadin Amizah,Kereta Ini Melaju Terlalu Cepat,1,0,140,0.0,2,1
+3048,Charlie Puth,Marvin Gaye,18,0,79,0.0,0,0
+3049,PRODUCE 48,PICK ME,3,0,152,0.0,2,1
+3050,EXO,Runaway,1,0,151,0.0,2,1
+3051,Travis Scott,STARGAZING,2,0,96,0.0,2,1
+3052,Taylor Swift,seven,1,0,154,0.0,2,1
+3053,Brisia Jodie,Ku Ingin Memilikimu,1,0,169,0.0,2,1
+3054,SuperM,100,1,0,154,0.0,2,1
+3055,D.O.,Si Fueras MÃ­a,1,0,167,0.0,2,1
+3056,Hindia,Jam Makan Siang,1,0,152,0.0,2,1
+3057,L.Y.O.N,Persimpangan Lara,1,0,142,0.0,2,1
+3058,Weird Genius,Future Ghost,1,0,182,0.0,2,1
+3059,SECRET NUMBER,Got That Boom,1,0,179,0.0,2,1
+3060,Yellow Claw,Villain,3,0,94,0.0,2,1
+3061,Nadin Amizah,Kanyaah,1,0,148,0.0,2,1
+3062,Soundwave,Inikah Cinta,1,0,176,0.0,2,1
+3063,SEVENTEEN,I can't run away,1,0,197,0.0,2,1
+3064,NEIKED,Sexual,6,0,112,0.0,2,0
+3065,NCT 127,Magic Carpet Ride,1,0,187,0.0,2,1
+3066,BTS,Let Go,3,0,116,0.0,2,1
+3067,Ziva Magnolya,Sampai Kapan,1,0,184,0.0,2,1
+3068,.Feast,Luar Jaringan,1,0,180,0.0,2,1
+3069,Dengarkan Dia,Bersenyawa,5,0,101,0.0,2,1
+3070,Lukas Graham,Mama Said,9,0,97,0.0,2,0
+3071,Calvin Harris,Giant,2,0,187,0.0,2,1
+3072,j-hope,Daydream (ë°±ì¼ëª½),2,0,61,0.0,2,0
+3073,EXO,No matter,1,0,162,0.0,2,1
+3074,D.O.,Dad,1,0,171,0.0,2,1
+3075,Girls Planet 999,O.O.O (Over&Over&Over),1,0,185,0.0,2,1
+3076,Padi,Menanti Sebuah Jawaban,15,0,156,0.0,2,1
+3077,Taylor Swift,champagne problems,1,0,170,0.0,2,1
+3078,Saxx in the City,In the Night,5,0,116,0.0,2,1
+3079,Sam Smith,My Oasis,1,0,160,0.0,2,1
+3080,SUPER JUNIOR,Black Suit,3,0,111,0.0,2,1
+3081,SEVENTEEN,CLAP,3,0,109,0.0,2,1
+3082,Paramore,Hard Times,5,0,99,0.0,2,1
+3083,Kim Feel,One Day,1,0,175,0.0,2,1
+3084,Payung Teduh,Puan Bermain Hujan,3,0,102,0.0,2,1
+3085,RM,seoul (prod. HONNE),2,0,147,0.0,2,1
+3086,YOASOBI,ã©ãã¬ã¿ã¼,1,0,187,0.0,2,1
+3087,ONE OK ROCK,Stand Out Fit In,2,0,185,0.0,2,1
+3088,Stray Kids,Mixtape : On Track,1,0,161,0.0,2,1
+3089,Ruth B.,Lost Boy,18,0,121,0.0,2,0
+3090,Hindia,Setengah Tahun Ini,1,0,171,0.0,2,1
+3091,Taylor Swift,The Archer,1,0,115,0.0,2,1
+3092,The Weeknd,Wasted Times,3,0,121,0.0,2,1
+3093,Taylor Swift,invisible string,1,0,173,0.0,2,1
+3094,Hanin Dhiya,Benar Cinta,1,0,167,0.0,2,1
+3095,Ariana Grande,34+35 Remix,1,0,152,0.0,2,1
+3096,Payung Teduh,Sebuah Lagu,2,0,185,0.0,2,1
+3097,OMI,Cheerleader - Felix Jaehn Remix Radio Edit,19,0,94,0.0,0,0
+3098,Taylor Swift,illicit affairs,1,0,177,0.0,2,1
+3099,Justin Bieber,Get Me,1,0,175,0.0,2,1
+3100,Queen,We Are The Champions - Remastered 2011,2,0,183,0.0,2,1
+3101,Joji,Gimme Love,1,0,140,0.0,2,1
+3102,Bring Me The Horizon,DiE4u,1,0,195,0.0,2,1
+3103,Sons of People,NEVER,5,0,131,0.0,2,1
+3104,Ariana Grande,motive,1,0,190,0.0,2,1
+3105,Logic,One Day,2,0,106,0.0,2,1
+3106,NCT 127,Dreamer,1,0,200,0.0,2,1
+3107,Ariana Grande,everytime,2,0,110,0.0,2,1
+3108,Hindia,Belum Tidur,1,0,170,0.0,2,1
+3109,LANY,I Don't Wanna Love You Anymore,2,0,146,0.0,2,1
+3110,Heize,Round and round,5,0,93,0.0,2,0
+3111,Grey,I Miss You,5,0,109,0.0,2,1
+3112,SEVENTEEN,HOME;RUN,1,0,195,0.0,2,1
+3113,TOMORROW X TOGETHER,Love Sight,1,0,164,0.0,2,1
+3114,PARTYNEXTDOOR,BELIEVE IT,1,0,167,0.0,2,1
+3115,Marshmello,OK Not To Be OK,1,0,198,0.0,2,1
+3116,Pamungkas,Intentions,1,0,166,0.0,2,1
+3117,Alex Porat,All I Want,1,0,196,0.0,2,1
+3118,Lady Gaga,Stupid Love,1,0,198,0.0,2,1
+3119,Pamungkas,Be Okay Again Today,1,0,169,0.0,2,1
+3120,TREASURE,COME TO ME,1,0,175,0.0,2,1
+3121,Bunga Citra Lestari,Aku Dan Dirimu,1,0,200,0.0,2,1
+3122,Jay Sean,Down,1,0,187,0.0,2,1
+3123,Ryan Gosling,A Lovely Night,4,0,76,0.0,2,1
+3124,Raisa,Kali Kedua - Handmade,3,1,9,0.3333333333333333,1,2
+3125,Night Off,Nevertheless,1,0,194,0.0,2,1
+3126,Rich Brian,Crisis,2,0,56,0.0,2,0
+3127,Nadin Amizah,Paman Tua,1,0,172,0.0,2,1
+3128,WONWOO,Bittersweet,1,0,169,0.0,2,1
+3129,EXO-SC,What a life,1,0,131,0.0,2,1
+3130,Arnon,Te Molla - 2019 Version,1,0,190,0.0,2,1
+3131,Stephanie Poetri,Straight To You,1,0,156,0.0,2,1
+3132,Glenn Fredly,Pada Satu Cinta,1,0,174,0.0,2,1
+3133,Justin Timberlake,Filthy,2,0,71,0.0,2,0
+3134,Agnes Monica,Tanpa Kekasihku,1,0,182,0.0,2,1
+3135,ENHYPEN,Given-Taken,1,0,178,0.0,2,1
+3136,Glenn Fredly,Terpesona,1,0,178,0.0,2,1
+3137,Kygo,Like It Is,1,0,188,0.0,2,1
+3138,Ed Sheeran,Hearts Don't Break Around Here,3,0,63,0.0,2,0
+3139,Aurelie Hermansyah,Kepastian,1,0,189,0.0,2,1
+3140,Loco,Say Yes,8,0,146,0.0,2,1
+3141,Coldplay,Orphans,1,0,174,0.0,2,1
+3142,EXO-SC,1 Billion Views,1,0,192,0.0,2,1
+3143,Ustad Jefri Al Buchori,Takbiran - Version 1,1,0,149,0.0,2,1
+3144,TAEYEON,11:11,5,0,70,0.0,2,0
+3145,Thyro,Kiss (Never Let Me Go),1,0,183,0.0,2,1
+3146,StaySolidRocky,Party Girl (Remix),1,0,185,0.0,2,1
+3147,Justin Hurwitz,Mia & Sebastianâs Theme,4,0,74,0.0,2,1
+3148,Dato' Sri Siti Nurhaliza,Bukan Cinta Biasa,1,0,188,0.0,2,1
+3149,EXO,Gravity,1,0,66,0.0,2,0
+3150,Alexander 23,IDK You Yet,1,0,187,0.0,2,1
+3151,Cuco,Bossa No SÃ©,1,0,195,0.0,2,1
+3152,DJ Khaled,POPSTAR,1,0,198,0.0,2,1
+3153,Ari Lasso dan Bunga Citra Lestari,Aku Dan Dirimu,1,0,199,0.0,2,1
+3154,Shawn Mendes,Where Were You In The Morning?,2,0,104,0.0,2,1
+3155,Rich Brian,Introvert,2,0,87,0.0,2,1
+3156,Energy 18,Bright As The Sun - Official Song Asian Games 2018,2,0,141,0.0,2,1
+3157,Yellow Claw,Till It Hurts,3,0,194,0.0,2,1
+3158,Cardi B,Bartier Cardi,3,0,173,0.0,2,1
+3159,SAYGRACE,You Don't Own Me,7,0,71,0.0,0,0
+3160,EXO,Lotto,7,0,54,0.0,0,0
+3161,Sabrina Carpenter,Skin,1,0,185,0.0,2,1
+3162,Thomas Gold,Magic,5,0,139,0.0,2,1
+3163,Tompi,Tak Pernah Setengah Hati,3,0,189,0.0,2,1
+3164,NCT DREAM,Quiet Down,1,0,165,0.0,2,1
+3165,Marion Jola,Favorite Sin,1,0,199,0.0,2,1
+3166,Katy Perry,Small Talk,1,0,140,0.0,2,1
+3167,TWICE,LIKEY,3,0,179,0.0,2,1
+3168,BeyoncÃ©,Can You Feel the Love Tonight,1,0,130,0.0,2,1
+3169,Galantis,Love on Me,7,0,99,0.0,2,0
+3170,Alesso,Is That For Me,3,0,130,0.0,2,1
+3171,GANGGA,Forever,1,0,196,0.0,2,1
+3172,HA SUNG WOON,Fall in You,1,0,195,0.0,2,1
+3173,88rising,Shouldn't Couldn't Wouldn't,1,0,180,0.0,2,1
+3174,MEDUZA,Lose Control,1,0,188,0.0,2,1
+3175,Dua Lipa,Lost In Your Light,3,0,71,0.0,2,0
+3176,SAMSONS,Bukan Diriku,1,0,193,0.0,2,1
+3177,Dua Lipa,Blow Your Mind (Mwah),5,0,127,0.0,2,1
+3178,Khalid,Up All Night,1,0,198,0.0,2,1
+3179,Big Sean,Bounce Back,5,0,149,0.0,2,1
+3180,Nadin Amizah,Sorak Sorai,1,0,193,0.0,2,1
+3181,EXO,24/7,1,0,75,0.0,2,0
+3182,Ed Sheeran,Barcelona,3,0,71,0.0,2,0
+3183,Noah,Wanitaku,1,0,162,0.0,2,1
+3184,TheOvertunes,Time Will Tell,2,0,118,0.0,2,1
+3185,Stray Kids,Double Knot,1,0,187,0.0,2,1
+3186,Agust D,What do you think?,1,0,163,0.0,2,1
+3187,Macklemore & Ryan Lewis,Thrift Shop,1,0,196,0.0,2,1
+3188,YNW Melly,Mama Cry,1,0,198,0.0,2,1
+3189,AGNEZ MO,Damn I Love You,3,0,175,0.0,2,1
+3190,Galantis,Runaway (U & I),19,0,130,0.0,2,0
+3191,Epik High,Can You Hear My Heart,7,0,137,0.0,2,1
+3192,PRODUCE X 101,To My World,1,0,155,0.0,2,1
+3193,Fatin,Salahkah Aku Terlalu Mencintaimu,7,0,156,0.0,2,1
+3194,Rahmania Astrini,Tak Bisa,1,0,189,0.0,2,1
+3195,NCT DREAM,7 Days,1,0,182,0.0,2,1
+3196,DNCE,Body Moves,6,0,102,0.0,2,0
+3197,EXO,Monster,9,0,40,0.0,0,0
+3198,Yellow Claw,Good Day,4,0,74,0.0,2,1
+3199,Nathan Sykes,Over And Over Again,18,0,86,0.0,0,0
+3200,BTS,Skit: Billboard Music Awards Speech,2,0,80,0.0,2,1
+3201,Stray Kids,Side Effects,1,0,123,0.0,2,1
+3202,Apink,I'm so sick,2,0,112,0.0,2,1
+3203,Marshmello,Summer,7,0,145,0.0,2,1
+3204,BEN,Because I am a woman,1,0,190,0.0,2,1
+3205,CHEN,For You,8,0,148,0.0,2,1
+3206,KARD,Don't Recall,4,0,105,0.0,2,1
+3207,Didi Kempot,Suket Teki,1,0,200,0.0,2,1
+3208,VIDI,I Don't Mind,2,0,159,0.0,2,1
+3209,Isyana Sarasvati,Tetap Dalam Jiwa,18,0,93,0.0,0,0
+3210,Teddy Adhitya,Why Would I Be,1,0,194,0.0,2,1
+3211,Charlie Puth,The Way I Am,2,0,107,0.0,2,1
+3212,GAC (GamaliÃ©l Audrey Cantika),Cinta,13,0,56,0.0,0,0
+3213,Lana Del Rey,Lust for Life,3,0,67,0.0,2,0
+3214,Kerispatih,Tak Lekang Oleh Waktu,5,0,185,0.0,2,1
+3215,Agust D,People,1,0,182,0.0,2,1
+3216,BTS,Crystal Snow,2,0,117,0.0,2,1
+3217,Alan Walker,Live Fast - PUBGM,1,0,173,0.0,2,1
+3218,Adera,Catatan Kecil,11,0,104,0.0,2,0
+3219,Kanye West,Famous,8,0,46,0.0,0,0
+3220,Kodaline,High Hopes,5,0,109,0.0,2,1
+3221,BTS,Trivia æ¿ : Love,1,0,69,0.0,2,0
+3222,Eddy Kim,You are so beautiful,5,0,133,0.0,2,1
+3223,Sam Smith,Burning,2,0,97,0.0,2,1
+3224,Britney Spears,Make Me...,8,0,92,0.0,2,0
+3225,Wanna One,Burn It Up,3,0,104,0.0,2,1
+3226,EXO,Smile On My Face,1,0,93,0.0,2,1
+3227,Post Malone,Spoil My Night,2,0,97,0.0,2,1
+3228,Sigala,Came Here for Love,4,0,116,0.0,2,1
+3229,Lady Gaga,Perfect Illusion,3,0,52,0.0,0,0
+3230,GAC (GamaliÃ©l Audrey Cantika),Bahagia,17,0,102,0.0,0,0
+3231,Jessie J,Bang Bang,18,0,130,0.0,2,0
+3232,CÃ©line Dion,"Ashes - from ""Deadpool 2"" Motion Picture Soundtrack",2,0,120,0.0,2,1
+3233,Jonas Blue,I See Love,2,0,135,0.0,2,1
+3234,Agust D,Strange,1,0,185,0.0,2,1
+3235,Baek Z Young,The Days We Loved,1,0,198,0.0,2,1
+3236,OH MY GIRL,Dun Dun Dance,1,0,189,0.0,2,1
+3237,AGNEZ MO,Million $ Lover,2,0,77,0.0,2,0
+3238,Little Mix,Hair,15,0,78,0.0,0,0
+3239,EXO,With You,1,0,98,0.0,2,1
+3240,Taylor Swift,I Forgot That You Existed,1,0,177,0.0,2,1
+3241,5 Seconds of Summer,Teeth,1,0,193,0.0,2,1
+3242,Linkin Park,Battle Symphony,3,0,76,0.0,2,1
+3243,Pee Wee Gaskins,Salah,2,0,161,0.0,2,1
+3244,CÃ©line Dion,How Does A Moment Last Forever,3,0,81,0.0,2,1
+3245,Jorja Smith,Blue Lights,2,0,117,0.0,2,1
+3246,Ariana Grande,NASA,1,0,111,0.0,2,1
+3247,GFRIEND,Sunny Summer,2,0,174,0.0,2,1
+3248,Taylor Swift,Call It What You Want,2,0,88,0.0,2,1
+3249,Afgan,Kunci Hati,8,0,57,0.0,0,0
+3250,Billie Eilish,all the good girls go to hell,1,0,132,0.0,2,1
+3251,Khalid,The Ways,2,0,117,0.0,2,1
+3252,EXO,Ko Ko Bop - Chinese Version,1,0,43,0.0,2,0
+3253,Kanye West,Ghost Town,2,0,112,0.0,2,1
+3254,KANGDANIEL,What are you up to,1,0,190,0.0,2,1
+3255,KARD,Hola Hola,3,0,114,0.0,2,1
+3256,Kehlani,Gangsta,6,0,76,0.0,0,0
+3257,PRODUCE X 101,Dream For You,1,0,194,0.0,2,1
+3258,Ava Max,So Am I,1,0,165,0.0,2,1
+3259,Melanie Martinez,Pity Party,16,0,120,0.0,2,0
+3260,Armand Maulana,Hanya Engkau Yang Bisa,10,0,57,0.0,0,0
+3261,Ariana Grande,MONOPOLY,1,0,139,0.0,2,1
+3262,XXXTENTACION,Fuck Love,2,0,124,0.0,2,1
+3263,Pharrell Williams,Sangria Wine,2,0,109,0.0,2,1
+3264,Ed Sheeran,Save Myself,3,0,76,0.0,2,1
+3265,R3HAB,The Wave,2,0,131,0.0,2,1
+3266,EXO,What U do?,2,0,78,0.0,2,0
+3267,BIGBANG,FLOWER ROAD,2,0,94,0.0,2,1
+3268,EXO,Oasis,1,0,114,0.0,2,1
+3269,AminÃ©,Caroline,5,0,159,0.0,2,1
+3270,GUMMY,You Are My Everything,14,0,107,0.0,0,0
+3271,BTS,I Need U,4,0,162,0.0,2,1
+3272,Linkin Park,What I've Done,2,0,62,0.0,2,0
+3273,Mike Perry,Body to Body,4,0,154,0.0,2,1
+3274,NCT 127,Simon Says,1,0,118,0.0,2,1
+3275,Rihanna,Love On The Brain,4,0,159,0.0,2,1
+3276,BTS,ì©ì´ DOPE,4,0,163,0.0,2,1
+3277,Lorde,Perfect Places,3,0,87,0.0,2,1
+3278,RAN,Pandangan Pertama,6,0,158,0.0,2,1
+3279,EXO,Wait,1,0,114,0.0,2,1
+3280,The Panasdalam Bank,Voor Dilan #I - Kamulah Mauku,2,0,137,0.0,2,1
+3281,Payung Teduh,Muram,2,0,107,0.0,2,1
+3282,Fourtwnty,Segelas Berdua,2,0,178,0.0,2,1
+3283,Kygo,Higher Love,1,0,170,0.0,2,1
+3284,Ariana Grande,bad idea,1,0,136,0.0,2,1
+3285,Ariana Grande,Be Alright,12,0,59,0.0,0,0
+3286,Ecoutez,Simpan Saja,4,0,165,0.0,2,1
+3287,John Legend,All of Me,16,0,166,0.0,2,1
+3288,The Script,Superheroes,17,0,145,0.0,2,1
+3289,Chris Brown,Don't Check On Me,1,0,177,0.0,2,1
+3290,SISTAR,LONELY,3,0,80,0.0,2,1
+3291,The Chainsmokers,Bloodstream,3,0,85,0.0,2,1
+3292,Barasuara,Sendu Melagu,11,0,72,0.0,0,0
+3293,Ariana Grande,bloodline,1,0,142,0.0,2,1
+3294,.Feast,Dalam Hitungan,1,0,180,0.0,2,1
+3295,Shawn Mendes,Three Empty Words,7,0,90,0.0,2,0
+3296,The Panasdalam Bank,Voor Dilan #IV - Kaulah Ahlinya Bagiku,2,0,144,0.0,2,1
+3297,EXO,Forever,2,0,85,0.0,2,1
+3298,Troye Sivan,Bloom,2,0,139,0.0,2,1
+3299,Starley,Call On Me - Ryan Riback Remix,3,0,55,0.0,2,0
+3300,Alesso,Falling,4,0,154,0.0,2,1
+3301,EXO,Bad Dream,1,0,124,0.0,2,1
+3302,Kendrick Lamar,LOYALTY. FEAT. RIHANNA.,3,0,83,0.0,2,1
+3303,Ryan Gosling,City Of Stars,3,0,86,0.0,2,1
+3304,One Direction,Drag Me Down,16,0,105,0.0,0,0
+3305,Sam Hunt,Body Like A Back Road,4,0,168,0.0,2,1
+3306,EXO,Damage,1,0,125,0.0,2,1
+3307,Nadin Amizah,âstar.,1,0,163,0.0,2,1
+3308,Nella Kharisma,Bojo Galak,3,0,183,0.0,2,1
+3309,SZA,Power is Power,1,0,163,0.0,2,1
+3310,Maudy Ayunda,Aku Sedang Mencintaimu,2,0,138,0.0,2,1
+3311,BTS,Don't Leave Me,2,0,137,0.0,2,1
+3312,Post Malone,Stay,2,0,129,0.0,2,1
+3313,Will Smith,Arabian Nights (2019),1,0,139,0.0,2,1
+3314,Payung Teduh,Sisa Kebahagiaan,2,0,117,0.0,2,1
+3315,Charlie Puth,Marvin Gaye,8,0,128,0.0,2,1
+3316,Mario G klau,Sepanjang Hidupku,4,0,152,0.0,2,1
+3317,Gryffin,Feel Good,4,0,162,0.0,2,1
+3318,Billie Eilish,you should see me in a crown,1,0,171,0.0,2,1
+3319,Cannabis Club ATL,Get It,2,0,127,0.0,2,1
+3320,NIKI,move!,1,0,171,0.0,2,1
+3321,Charlie Puth,If You Leave Me Now,2,0,144,0.0,2,1
+3322,Billie Eilish,xanny,1,0,175,0.0,2,1
+3323,Post Malone,Paranoid,2,0,128,0.0,2,1
+3324,Daniel Caesar,Blessed,2,0,121,0.0,2,1
+3325,NCT,TOUCH,2,0,113,0.0,2,1
+3326,The Groove,Forever U'll Be Mine,8,0,66,0.0,0,0
+3327,Alan Menken,A Whole New World,1,0,172,0.0,2,1
+3328,Anjulie,Where The Love Goes,3,0,136,0.0,2,1
+3329,Ed Sheeran,Eraser,2,0,66,0.0,2,0
+3330,Hanin Dhiya,Bukan Untukku,2,0,123,0.0,2,1
+3331,The Weeknd,Can't Feel My Face,11,0,46,0.0,0,0
+3332,Coldplay,All I Can Think About Is You,2,0,61,0.0,2,0
+3333,Bebe Rexha,No Broken Hearts,11,0,106,0.0,2,0
+3334,GAC (GamaliÃ©l Audrey Cantika),Cinta (Acoustic),10,0,84,0.0,0,0
+3335,Marshmello,Fly,2,0,125,0.0,2,1
+3336,John Mayer,Love on the Weekend,4,0,98,0.0,2,1
+3337,Will Smith,Friend Like Me,1,0,160,0.0,2,1
+3338,Marcello Tahitoe,Pergi Untuk Kembali,7,0,173,0.0,2,1
+3339,NCT 127,Superhuman,1,0,190,0.0,2,1
+3340,Wanna One,I PROMISE YOU (I.P.U.),2,0,116,0.0,2,1
+3341,James Arthur,Falling like the Stars,1,0,197,0.0,2,1
+3342,NCT 127,Regular - English Version,1,0,119,0.0,2,1
+3343,XXXTENTACION,Everybody Dies In Their Nightmares,2,0,155,0.0,2,1
+3344,Ghea Indrawari,Rinduku,1,0,143,0.0,2,1
+3345,ZHU,Working For It - Bonus Track,13,0,92,0.0,0,0
+3346,John Mayer,I Guess I Just Feel Like,1,0,163,0.0,2,1
+3347,K-391,Ignite,1,0,194,0.0,2,1
+3348,CHANYEOL,We Young,1,0,122,0.0,2,1
+3349,21 Savage,a lot,1,0,169,0.0,2,1
+3350,Avicii,Levels,1,0,63,0.0,2,0
+3351,Raisa,Sang Rembulan,11,0,98,0.0,0,0
+3352,Alan Walker,Different World,1,0,197,0.0,2,1
+3353,Maroon 5,Whiskey,2,0,135,0.0,2,1
+3354,Selena Gomez,Same Old Love,14,0,115,0.0,2,0
+3355,Lorde,Homemade Dynamite,3,0,130,0.0,2,1
+3356,RINNI,Lemme Get That,7,0,65,0.0,0,0
+3357,Emma Stone,Audition (The Fools Who Dream),3,0,110,0.0,2,1
+3358,G-DRAGON,"Untitled, 2014 - KR Ver.",3,0,110,0.0,2,1
+3359,Fiersa Besari,Nadir,1,0,184,0.0,2,1
+3360,GFRIEND,Time for the moon night,2,0,188,0.0,2,1
+3361,Yuna,Crush,12,0,108,0.0,2,0
+3362,HENRY LAU,It's You,2,0,177,0.0,2,1
+3363,TheOvertunes,Cinta Adalah (Previously Unreleased),10,0,51,0.0,0,0
+3364,TOMORROW X TOGETHER,Cat & Dog,1,0,184,0.0,2,1
+3365,Tompi,Menghujam Jantungku,10,0,134,0.0,2,1
+3366,Red Velvet,Rookie,3,0,113,0.0,2,1
+3367,Girls' Generation,All Night,2,0,94,0.0,2,1
+3368,YoWis Ben,Lagu Galau,1,0,195,0.0,2,1
+3369,Justin Hurwitz,Epilogue,3,0,111,0.0,2,1
+3370,Drake,Blem,3,0,145,0.0,2,1
+3371,Kygo,Think About You,1,0,179,0.0,2,1
+3372,EXO,ë¤ì´ìëª¬ë Diamond,2,0,110,0.0,2,1
+3373,Bring Me The Horizon,mother tongue,1,0,170,0.0,2,1
+3374,Dash Uciha,Merindukanmu,2,0,185,0.0,2,1
+3375,PRISTIN V,Get It,2,0,195,0.0,2,1
+3376,Chris Brown,Undecided,1,0,174,0.0,2,1
+3377,Michael BublÃ©,It's Beginning to Look a Lot like Christmas,2,0,198,0.0,2,1
+3378,The Chainsmokers,Closer - R3hab Remix,5,0,163,0.0,2,1
+3379,Troye Sivan,WILD,8,0,64,0.0,0,0
+3380,HWASA,TWIT,1,0,193,0.0,2,1
+3381,Sheila On 7,Berhenti Berharap,12,0,141,0.0,2,1
+3382,Yura Yunita,Pekat,2,0,186,0.0,2,1
+3383,Matoma,Running Out,13,0,102,0.0,0,0
+3384,Ed Sheeran,Nancy Mulligan,2,0,84,0.0,2,1
+3385,Lil Uzi Vert,The Way Life Goes,2,0,179,0.0,2,1
+3386,Rich Brian,Little Prince,1,0,91,0.0,2,1
+3387,Mac Ayres,Easy,1,0,196,0.0,2,1
+3388,The Weeknd,Rockinâ,2,0,55,0.0,2,0
+3389,Ariana Grande,fake smile,1,0,192,0.0,2,1
+3390,Ariana Grande,ghostin,1,0,194,0.0,2,1
+3391,The Chainsmokers,Honest,2,0,69,0.0,2,0
+3392,Tulus,Tergila-Gila,6,0,89,0.0,2,0
+3393,Liam Payne,Familiar,2,0,197,0.0,2,1
+3394,Kygo,Stole the Show,13,0,98,0.0,0,0
+3395,Nick Jonas,Remember I Told You,2,0,82,0.0,2,1
+3396,Panic! At The Disco,Bohemian Rhapsody,5,0,89,0.0,2,0
+3397,GFRIEND,LOVE WHISPER,2,0,103,0.0,2,1
+3398,Lady Gaga,Million Reasons,4,0,99,0.0,2,1
+3399,Drake,8 Out Of 10,1,0,94,0.0,2,1
+3400,Ellie Goulding,Love Me Like You Do,13,0,175,0.0,2,1
+3401,6ix9ine,TIC TOC,1,0,182,0.0,2,1
+3402,Queen,Love Of My Life - Live At Rock In Rio,1,0,180,0.0,2,1
+3403,iKON,DON'T LET ME KNOW - KR Ver.,1,0,153,0.0,2,1
+3404,Matoma,Staying Up,2,0,146,0.0,2,1
+3405,Drake,Jumpman,8,0,60,0.0,0,0
+3406,LANY,Thick And Thin,1,0,158,0.0,2,1
+3407,Ed Sheeran,Bibia Be Ye Ye,2,0,82,0.0,2,1
+3408,Dipha Barus,Mine (Night),1,0,194,0.0,2,1
+3409,Yura Yunita,Kasih Jangan Kau Pergi,11,0,69,0.0,0,0
+3410,Michael BublÃ©,Love You Anymore,1,0,171,0.0,2,1
+3411,Urban Zakapa,Wish,3,0,142,0.0,2,1
+3412,Apink,%%(Eung Eung),1,0,196,0.0,2,1
+3413,benny blanco,I Found You,1,0,192,0.0,2,1
+3414,NIKI,Newsflash!,1,0,99,0.0,2,1
+3415,EXO,ëì ìì§ Touch It,2,0,133,0.0,2,1
+3416,EXO,Trauma,1,0,188,0.0,2,1
+3417,Matoma,False Alarm,6,0,167,0.0,2,1
+3418,Mark Ronson,Nothing Breaks Like a Heart,1,0,191,0.0,2,1
+3419,Jason Derulo,If I'm Lucky,2,0,171,0.0,2,1
+3420,BTS,Come Back Home,2,0,118,0.0,2,1
+3421,5 Seconds of Summer,Lie To Me,1,0,198,0.0,2,1
+3422,BTS,ë¶íì¤ë¥´ë¤ FIRE,5,0,151,0.0,2,1
+3423,SUPER JUNIOR,Lo Siento,1,0,86,0.0,2,0
+3424,BTS,MIC Drop (Steve Aoki Remix) [Full Length Edition],1,0,153,0.0,2,1
+3425,Shawn Mendes,Lost In Japan - Remix,1,0,170,0.0,2,1
+3426,EXO,Tempo - Chinese Version,1,0,198,0.0,2,1
+3427,LANY,If You See Her,1,0,176,0.0,2,1
+3428,Avicii,Hey Brother,1,0,92,0.0,2,1
+3429,Lasse Lindh,"Hush (From Guardian [Original Television Soundtrack], Pt. 3)",3,0,165,0.0,2,1
+3430,Ddhear,Jangan Berhenti Engkau Bernyanyi,8,0,76,0.0,0,0
+3431,Bayu Risa,Ku Ada Untukmu,8,0,95,0.0,2,0
+3432,Isaiah Firebrace,Streets of Gold,2,0,125,0.0,2,1
+3433,EXO,ê¸°ìµì ê±·ë ë°¤ Walk On Memories,2,0,147,0.0,2,1
+3434,Lorde,Liability,2,0,97,0.0,2,1
+3435,Kodak Black,ZEZE,1,0,184,0.0,2,1
+3436,Justin Bieber,Mistletoe,1,0,180,0.0,2,1
+3437,Maria Simorangkir,Yakin Bahagia,1,0,189,0.0,2,1
+3438,The Chainsmokers,Young,2,0,101,0.0,2,1
+3439,EXO,ìë¦ Chill,2,0,163,0.0,2,1
+3440,SEULGI,Wow Thing,1,0,188,0.0,2,1
+3441,Ariana Grande,sweetener,1,0,136,0.0,2,1
+3442,SEVENTEEN,Oh My!,1,0,133,0.0,2,1
+3443,Macklemore,Marmalade,2,0,164,0.0,2,1
+3444,EXO,ë´ê° ë¯¸ì³ Going Crazy,2,0,162,0.0,2,1
+3445,Kygo,Carry Me,6,0,165,0.0,2,1
+3446,Eminem,The Ringer,1,0,176,0.0,2,1
+3447,The Chainsmokers,Wake Up Alone,2,0,102,0.0,2,1
+3448,The Chainsmokers,Don't Say,2,0,100,0.0,2,1
+3449,Ariana Grande,Let Me Love You,8,0,73,0.0,0,0
+3450,Auli'i Cravalho,How Far I'll Go,3,0,148,0.0,2,1
+3451,BTS,DNA (Pedal 2 LA Mix),1,0,173,0.0,2,1
+3452,Coldplay,Miracles (Someone Special),1,0,67,0.0,2,0
+3453,Linkin Park,Invisible,2,0,161,0.0,2,1
+3454,John Mayer,Moving On and Getting Over,2,0,89,0.0,2,1
+3455,Emma Thompson,Beauty and the Beast,2,0,109,0.0,2,1
+3456,BTS,A Supplementary Story : You Never Walk Alone,2,0,84,0.0,2,1
+3457,Stray Kids,My Pace,1,0,170,0.0,2,1
+3458,Steve Aoki,Back 2 U,8,0,147,0.0,2,1
+3459,Elvis Presley,Can't Help Falling in Love,6,0,81,0.0,2,0
+3460,Hivi!,Apa Adanya,2,0,114,0.0,2,1
+3461,Payung Teduh,Diam Keroncong,1,0,172,0.0,2,1
+3462,Halsey,Colors,9,0,83,0.0,0,0
+3463,Rich Brian,Occupied,1,0,124,0.0,2,1
+3464,G-DRAGON,"ë¬´ì (ç¡é¡) (Untitled, 2014)",1,0,67,0.0,2,0
+3465,Major Lazer,Believer,3,0,90,0.0,2,1
+3466,Imagine Dragons,Walking The Wire,2,0,127,0.0,2,1
+3467,DAVICHI,ì´ ì¬ë,9,0,102,0.0,2,0
+3468,Marcell,Jadi Milikku,2,0,187,0.0,2,1
+3469,Linkin Park,Good Goodbye,1,0,79,0.0,2,0
+3470,Yusuf / Cat Stevens,Father And Son,2,0,153,0.0,2,1
+3471,Julia Michaels,Uh Huh,2,0,161,0.0,2,1
+3472,Arctic Monkeys,Four Out Of Five,1,0,122,0.0,2,1
+3473,blink-182,Bored To Death,6,0,62,0.0,0,0
+3474,The Weeknd,Try Me,1,0,102,0.0,2,1
+3475,Kahitna,Rahasia Cintaku #Baper,9,0,106,0.0,2,0
+3476,Roy Ricardo,Panjat Sosial,3,0,166,0.0,2,1
+3477,New Empire,A Little Braver,4,0,153,0.0,2,1
+3478,Tohpati,Jejak Langkah Yang Kau Tinggal,4,0,186,0.0,2,1
+3479,Mondo Gascaro,A Deacon's Summer,6,0,94,0.0,2,0
+3480,TAEYEON,Why,5,0,73,0.0,2,0
+3481,Pee Wee Gaskins,Kangen,1,0,184,0.0,2,1
+3482,WINNER,FOOL,2,0,139,0.0,2,1
+3483,ZICO,SoulMate,1,0,196,0.0,2,1
+3484,Linkin Park,Talking to Myself,1,0,84,0.0,2,0
+3485,Louis Tomlinson,Miss You,1,0,137,0.0,2,1
+3486,Backstreet Boys,Don't Go Breaking My Heart,1,0,144,0.0,2,1
+3487,Justin Hurwitz,Planetarium,2,0,126,0.0,2,1
+3488,KARD,RUMOR,2,0,165,0.0,2,1
+3489,Rich Brian,Tresspass,1,0,152,0.0,2,1
+3490,Imagine Dragons,Next To Me,1,0,149,0.0,2,1
+3491,Anggun,What We Remember,1,0,123,0.0,2,1
+3492,Fall Out Boy,Champion - Remix,1,0,138,0.0,2,1
+3493,blackbear,do re mi,2,0,165,0.0,2,1
+3494,Maroon 5,Girls Like You,1,0,165,0.0,2,1
+3495,Senar Senja,Bersenjagurau,7,0,105,0.0,2,0
+3496,Linkin Park,Somewhere I Belong,1,0,93,0.0,2,1
+3497,Vadi Akbar,Tanya Jadi Rasa,2,0,179,0.0,2,1
+3498,Halsey,Strangers,2,0,176,0.0,2,1
+3499,Drake,Portland,2,0,147,0.0,2,1
+3500,Drake,Pop Style,5,0,78,0.0,2,0
+3501,Electric Light Orchestra,Mr. Blue Sky,2,0,184,0.0,2,1
+3502,The xx,On Hold,2,0,113,0.0,2,1
+3503,The Weeknd,Sidewalks,2,0,107,0.0,2,1
+3504,Adhitia Sofyan,Seniman,2,0,152,0.0,2,1
+3505,P!nk,Beautiful Trauma,1,0,115,0.0,2,1
+3506,The Panasdalam Bank,Voor Dilan #V - Kemudian Ini,1,0,163,0.0,2,1
+3507,Justin Hurwitz,Engagement Party,2,0,140,0.0,2,1
+3508,Yellow Claw,Light Years,2,0,165,0.0,2,1
+3509,Ramengvrl,CA$HMERE,1,0,183,0.0,2,1
+3510,5 Seconds of Summer,Girls Talk Boys,3,0,56,0.0,2,0
+3511,DJ Khaled,Don't Quit,2,0,133,0.0,2,1
+3512,Gisel,Sendirian,1,0,145,0.0,2,1
+3513,VIDI,Tak Sejalan,1,0,131,0.0,2,1
+3514,Snakehips,Cruel,5,0,167,0.0,2,1
+3515,ScHoolboy Q,X,1,0,154,0.0,2,1
+3516,John Legend,Start A Fire,2,0,143,0.0,2,1
+3517,j-hope,P.O.P (Piece Of Peace) pt.1,1,0,163,0.0,2,1
+3518,Sigala,We Don't Care,1,0,199,0.0,2,1
+3519,Linkin Park,Leave Out All The Rest,1,0,96,0.0,2,1
+3520,The Lumineers,Ophelia,8,0,136,0.0,2,1
+3521,Justin Hurwitz,Hermanâs Habit,2,0,142,0.0,2,1
+3522,Moon Taxi,Two High,2,0,194,0.0,2,1
+3523,Camila Cabello,She Loves Control,1,0,155,0.0,2,1
+3524,Drake,I'm Upset,1,0,187,0.0,2,1
+3525,Steve Aoki,All Night,1,0,150,0.0,2,1
+3526,EXO-CBX,è±ìì¼ Blooming Day,1,0,141,0.0,2,1
+3527,Michael BublÃ©,Everything,3,0,179,0.0,2,1
+3528,Sandhy Sondoro,Tak Pernah Padam,9,0,111,0.0,2,0
+3529,j-hope,Hope World,1,0,170,0.0,2,1
+3530,TheOvertunes,Yours Forever,4,0,77,0.0,2,1
+3531,Why Don't We,Trust Fund Baby,1,0,179,0.0,2,1
+3532,Rich Brian,Flight,1,0,184,0.0,2,1
+3533,Linkin Park,One Step Closer,1,0,99,0.0,2,1
+3534,Alesso,I Wanna Know,7,0,79,0.0,0,0
+3535,j-hope,í­ì (HANGSANG),1,0,177,0.0,2,1
+3536,Sigala,Lullaby,1,0,178,0.0,2,1
+3537,Trisouls,Terbawa Perasaan,1,0,144,0.0,2,1
+3538,The Cranberries,Linger,1,0,175,0.0,2,1
+3539,Rachel Platten,Stand By You,9,0,161,0.0,2,1
+3540,Linkin Park,Papercut,1,0,105,0.0,2,1
+3541,Wanna One,Light,1,0,180,0.0,2,1
+3542,Daniel Caesar,Japanese Denim,1,0,185,0.0,2,1
+3543,Efek Rumah Kaca,Sebelah Mata,1,0,186,0.0,2,1
+3544,j-hope,Base Line,1,0,187,0.0,2,1
+3545,Halsey,Alone (Feat. Big Sean & Stefflon Don),1,0,141,0.0,2,1
+3546,Cakra Khan,Mencari Cinta Sejati,4,0,84,0.0,2,1
+3547,Migos,MotorSport,1,0,165,0.0,2,1
+3548,NCT,GO,1,0,145,0.0,2,1
+3549,Rich Brian,Kitty,1,0,199,0.0,2,1
+3550,Daniel Caesar,We Find Love,1,0,192,0.0,2,1
+3551,John Mayer,XO,8,0,150,0.0,2,1
+3552,Rich Brian,watch out!,1,0,168,0.0,2,1
+3553,Justin Hurwitz,Summer Montage / Madeline,2,0,168,0.0,2,1
+3554,Adele,Remedy,5,0,72,0.0,2,0
+3555,Justin Timberlake,Supplies,1,0,181,0.0,2,1
+3556,Kendrick Lamar,Black Panther,1,0,200,0.0,2,1
+3557,Payung Teduh,Kerinduan,1,0,160,0.0,2,1
+3558,Arctic Monkeys,Star Treatment,1,0,171,0.0,2,1
+3559,Kahitna,Cerita Cinta,6,0,178,0.0,2,1
+3560,The Cranberries,Zombie,1,0,193,0.0,2,1
+3561,Avicii,The Days,1,0,168,0.0,2,1
+3562,Trisouls,Isyarat,1,0,186,0.0,2,1
+3563,MNEK,Colour,1,0,186,0.0,2,1
+3564,Shae,Seperti Magic,7,0,70,0.0,0,0
+3565,GAC (GamaliÃ©l Audrey Cantika),Suara,1,0,175,0.0,2,1
+3566,Karina Christy,Stuck in Silence,1,0,159,0.0,2,1
+3567,j-hope,Airplane,1,0,199,0.0,2,1
+3568,Afgan,Knock Me Out,7,0,67,0.0,0,0
+3569,Future,Low Life,6,0,82,0.0,2,0
+3570,Justin Hurwitz,City Of Stars (Humming),2,0,178,0.0,2,1
+3571,NIKI,Chilly,1,0,165,0.0,2,1
+3572,Sabrina Carpenter,Thumbs,2,0,198,0.0,2,1
+3573,Armand Maulana,Terluka,1,0,194,0.0,2,1
+3574,Payung Teduh,Kita Hanya Sebentar,1,0,167,0.0,2,1
+3575,Linkin Park,Crawling,1,0,113,0.0,2,1
+3576,Shawn Mendes,Don't Be A Fool,2,0,92,0.0,2,1
+3577,Tayler Buono,Technically Single,5,0,136,0.0,2,1
+3578,Charlie Puth,Change,1,0,165,0.0,2,1
+3579,Troye Sivan,The Good Side,1,0,198,0.0,2,1
+3580,EXO,For Life,2,0,160,0.0,2,1
+3581,K.Will,"íìì íì (Original Television Soundtrack), Pt. 6 - ë§í´! ë­í´?",7,0,109,0.0,2,0
+3582,Linkin Park,Faint,1,0,117,0.0,2,1
+3583,Niall Horan,Flicker,1,0,169,0.0,2,1
+3584,Gael Garcia Bernal,Remember Me (Lullaby),1,0,197,0.0,2,1
+3585,MALIQ & D'Essentials,Terdiam,3,0,185,0.0,2,1
+3586,Yellow Claw,Summertime,1,0,182,0.0,2,1
+3587,Linkin Park,Nobody Can Save Me,1,0,118,0.0,2,1
+3588,Dhyo Haw,Ada Aku Disini,4,0,65,0.0,2,0
+3589,Aanysa,Burn Break Crash,2,0,142,0.0,2,1
+3590,Kelly Clarkson,Love So Soft,1,0,141,0.0,2,1
+3591,Anitta,Downtown,1,0,194,0.0,2,1
+3592,Sam Smith,One Last Song,1,0,186,0.0,2,1
+3593,Chrisye,Cintaku,8,0,112,0.0,2,0
+3594,Offset,Ric Flair Drip,1,0,199,0.0,2,1
+3595,Drake,Pop Style,4,0,61,0.0,0,0
+3596,Fifth Harmony,Don't Say You Love Me,1,0,128,0.0,2,1
+3597,Bazzi,Honest,1,0,185,0.0,2,1
+3598,The Script,Breakeven,1,0,198,0.0,2,1
+3599,LANY,ILYSB,1,0,184,0.0,2,1
+3600,D'Essentials Of Groove,Coba Katakan Dengan Cinta (C.K.D.C.) - Official Theme Song,3,0,102,0.0,2,1
+3601,Niall Horan,Since We're Alone,1,0,182,0.0,2,1
+3602,DâMASIV,Pernah Memiliki,1,0,176,0.0,2,1
+3603,I.O.I,Very Very Very,2,0,109,0.0,2,1
+3604,Katy Perry,Rise,3,0,92,0.0,2,1
+3605,Ecko Show,Kids Jaman Now,1,0,191,0.0,2,1
+3606,Sam Smith,Midnight Train,1,0,193,0.0,2,1
+3607,VIDI,Aku Cinta Dia,5,0,82,0.0,2,0
+3608,N.E.R.D,Lemon - Drake Remix,1,0,195,0.0,2,1
+3609,SISTAR,I Like That,5,0,138,0.0,2,1
+3610,Adrian Khalif,Flawless / Merona,1,0,193,0.0,2,1
+3611,Aditya,Be Mine,3,0,188,0.0,2,1
+3612,Rayi Putra,Pretty Girl,1,0,124,0.0,2,1
+3613,Cheat Codes,Put Me Back Together,1,0,185,0.0,2,1
+3614,Iggy Azalea,Team,6,0,70,0.0,0,0
+3615,The Chainsmokers,My Type,1,0,113,0.0,2,1
+3616,JAÅ¸-Z,Numb / Encore,1,0,139,0.0,2,1
+3617,Ari Lasso,Aku Dan Dirimu,1,0,200,0.0,2,1
+3618,Harry Styles,Two Ghosts,1,0,116,0.0,2,1
+3619,Demi Lovato,Sexy Dirty Love,1,0,188,0.0,2,1
+3620,RINNI,Buktikan Padaku,3,0,137,0.0,2,1
+3621,The Weeknd,False Alarm,2,0,162,0.0,2,1
+3622,HAIM,Want You Back,1,0,126,0.0,2,1
+3623,Goodbye Felicia & Stephanie Poetri,Bimbang,5,0,84,0.0,2,0
+3624,CNCO,ReggaetÃ³n Lento (Remix),1,0,152,0.0,2,1
+3625,Linkin Park,Sorry for Now,1,0,166,0.0,2,1
+3626,The Chainsmokers,It Won't Kill Ya,1,0,125,0.0,2,1
+3627,Eminem,Without Me,3,0,137,0.0,2,1
+3628,Tulus,Lekas,3,0,107,0.0,2,1
+3629,The Second Breaktime,Gone,2,0,67,0.0,2,0
+3630,Jess Glynne,Hold My Hand,7,0,172,0.0,2,1
+3631,Gisel,Cara Lupakanmu,2,0,159,0.0,2,1
+3632,BTS,Outro : Wings,1,0,107,0.0,2,1
+3633,Shawn Mendes,Ruin,3,0,106,0.0,2,1
+3634,Hivi!,Sama-Sama Tahu,6,0,64,0.0,0,0
+3635,G-DRAGON,ê°ìë¦¬ (BULLSHIT),1,0,145,0.0,2,1
+3636,DJ Khaled,To the Max,1,0,146,0.0,2,1
+3637,Linkin Park,Bleed It Out,1,0,189,0.0,2,1
+3638,Linkin Park,Breaking The Habit,1,0,192,0.0,2,1
+3639,Shawn Hook,Sound Of Your Heart,7,0,140,0.0,2,1
+3640,Fifth Harmony,Angel,1,0,179,0.0,2,1
+3641,MALIQ & D'Essentials,Senang,1,0,148,0.0,2,1
+3642,Cheat Codes,Sober,1,0,184,0.0,2,1
+3643,Katy Perry,Witness,1,0,153,0.0,2,1
+3644,TAEYEON,Starlight,3,0,78,0.0,2,1
+3645,Lifehouse,You And Me,2,0,197,0.0,2,1
+3646,The Chainsmokers,Last Day Alive,1,0,142,0.0,2,1
+3647,Emma Watson,Belle,1,0,127,0.0,2,1
+3648,WINNER,LOVE ME LOVE ME,1,0,190,0.0,2,1
+3649,Marshmello,Moving On,1,0,155,0.0,2,1
+3650,Avicii,Friend Of Mine,1,0,194,0.0,2,1
+3651,AKMU,DINOSAUR,1,0,191,0.0,2,1
+3652,NCT 127,ç¡éçæ ë¬´íì ì; LIMITLESS,1,0,111,0.0,2,1
+3653,Aliando Syarief,Buktikanlah Hari Ini,1,0,142,0.0,2,1
+3654,Emma Watson,Belle,1,0,134,0.0,2,1
+3655,Rich Brian,Gospel,1,0,153,0.0,2,1
+3656,Harris J,Salam Alaikum,4,0,154,0.0,2,1
+3657,John Mayer,Still Feel Like Your Man,1,0,142,0.0,2,1
+3658,Afgan,Percayalah,3,0,138,0.0,2,1
+3659,Coldplay,A L I E N S,1,0,172,0.0,2,1
+3660,Sandhy Sondoro,Tentang Perasaanmu,3,0,89,0.0,2,1
+3661,Paramore,Told You So,1,0,166,0.0,2,1
+3662,Marshmello,Chasing Colors,1,0,145,0.0,2,1
+3663,CL,LIFTED,2,0,124,0.0,2,1
+3664,ZAYN,iT's YoU,5,0,52,0.0,0,0
+3665,Melly Goeslaw,Jangan Ajak Ajak Dia,3,0,94,0.0,2,1
+3666,Humood AlKhudher,Kun Anta,4,0,133,0.0,2,1
+3667,Haley Reinhart,Can't Help Falling in Love,4,0,158,0.0,2,1
+3668,Rendy Pandugo,I Don't Care,1,0,98,0.0,2,1
+3669,OneRepublic,Kids,2,0,108,0.0,2,1
+3670,Mad Clown,ë¤ì ëë¥¼,5,0,125,0.0,2,1
+3671,Classmate Journal,Tempat Yang Indah,4,0,142,0.0,2,1
+3672,LANY,13,1,0,177,0.0,2,1
+3673,Knock,Open Up,1,0,183,0.0,2,1
+3674,Dua Lipa,Homesick,1,0,192,0.0,2,1
+3675,Tiffany Young,I Just Wanna Dance,3,0,69,0.0,2,0
+3676,Hivi!,Kereta Kencan,1,0,153,0.0,2,1
+3677,Zara Larsson,So Good,1,0,136,0.0,2,1
+3678,Andien,Indahnya Dunia,1,0,176,0.0,2,1
+3679,iKON,BLING BLING,1,0,173,0.0,2,1
+3680,Adrian Khalif,Made in Jakarta,1,0,190,0.0,2,1
+3681,John Mayer,Emoji of a Wave,1,0,162,0.0,2,1
+3682,MUNA,Winterbreak - TiÃ«sto's Deep House Remix,3,0,110,0.0,2,1
+3683,Dody BJ,Nona Manis,2,0,94,0.0,2,1
+3684,Diplo,Be Right There,5,0,104,0.0,2,1
+3685,Judika,I Love You,1,0,176,0.0,2,1
+3686,Vanessa Carlton,A Thousand Miles,4,0,187,0.0,2,1
+3687,CÃ©line Dion,"Beauty and the Beast - from the Soundtrack ""Beauty and the Beast""",1,0,172,0.0,2,1
+3688,David Guetta,Light My Body Up,1,0,168,0.0,2,1
+3689,Charlie Puth,Attention - Acoustic,1,0,200,0.0,2,1
+3690,Wiz Khalifa,See You Again,6,0,165,0.0,2,1
+3691,Kendrick Lamar,ELEMENT.,1,0,162,0.0,2,1
+3692,NCT DREAM,Chewing Gum,2,0,173,0.0,2,1
+3693,Emma Watson,Something There,1,0,171,0.0,2,1
+3694,Raisa,Could It Be,6,0,163,0.0,2,1
+3695,John Mayer,Changing,1,0,152,0.0,2,1
+3696,Young Thug,Gang Up,1,0,169,0.0,2,1
+3697,Andien,Rindu Ini,4,0,118,0.0,2,1
+3698,Dan Stevens,Evermore,1,0,174,0.0,2,1
+3699,BAEKHYUN,ë°ëë¤ì¤ê² Take You Home,1,0,174,0.0,2,1
+3700,HONNE,Good Together,1,0,183,0.0,2,1
+3701,Carly Rae Jepsen,Cut To The Feeling,1,0,199,0.0,2,1
+3702,EXO,Lucky One,2,0,72,0.0,2,0
+3703,Coldplay,A Head Full of Dreams,1,0,188,0.0,2,1
+3704,Tulus,Mahakarya,2,0,111,0.0,2,1
+3705,Fifth Harmony,The Life,5,0,81,0.0,2,0
+3706,Drake,Free Smoke,1,0,182,0.0,2,1
+3707,Emma Watson,Something There,1,0,183,0.0,2,1
+3708,SAMSONS,Luluh,1,0,194,0.0,2,1
+3709,The Weeknd,Secrets,1,0,130,0.0,2,1
+3710,Chandra Liow,Gapapa Jelek Yang Penting Sombong,2,0,165,0.0,2,1
+3711,Alexa,Jangan Kau Lepas,2,0,192,0.0,2,1
+3712,Roy Kim,HEAVEN,1,0,169,0.0,2,1
+3713,LANY,Good Girls,1,0,196,0.0,2,1
+3714,JOONIL JUNG,The first snow,1,0,170,0.0,2,1
+3715,Adam Mitchell,Days In The Sun,1,0,189,0.0,2,1
+3716,Fifth Harmony,Write On Me,3,0,98,0.0,2,1
+3717,Bruno Mars,Straight Up & Down,1,0,200,0.0,2,1
+3718,IU,Through the Night,1,0,198,0.0,2,1
+3719,White Shoes & The Couples Company,Senandung Maaf,5,0,87,0.0,2,0
+3720,Marian Hill,Down,1,0,199,0.0,2,1
+3721,Martin Garrix,Together,1,0,117,0.0,2,1
+3722,Madden,Golden Light,3,0,159,0.0,2,1
+3723,Hivi!,Orang Ke 3,1,0,193,0.0,2,1
+3724,Secondhand Serenade,Lost - Acoustic Version,1,0,195,0.0,2,1
+3725,The Weeknd,The Hills,3,0,53,0.0,2,0
+3726,Axwell /\ Ingrosso,Thinking About You,3,0,146,0.0,2,1
+3727,DJ Snake,Let Me Love You - Marshmello Remix,1,0,160,0.0,2,1
+3728,BLACKPINK,WHISTLE (Acoustic Ver.),1,0,133,0.0,2,1
+3729,Kemal Palevi,Anjay,1,0,186,0.0,2,1
+3730,Salshabilla,Malaikat Baik,1,0,186,0.0,2,1
+3731,The Weeknd,A Lonely Night,1,0,155,0.0,2,1
+3732,Kim Kyung Hee,And I'm here,1,0,196,0.0,2,1
+3733,Drake,Sneakinâ,1,0,131,0.0,2,1
+3734,NCT DREAM,ë§ì§ë§ ì²«ì¬ë My First and Last,1,0,194,0.0,2,1
+3735,Red Hot Chili Peppers,Dark Necessities,3,0,90,0.0,2,1
+3736,The Weeknd,True Colors,1,0,157,0.0,2,1
+3737,Justin Hurwitz,The End,1,0,190,0.0,2,1
+3738,Action Bronson,Standing in the Rain,2,0,158,0.0,2,1
+3739,BIGBANG,GIRLFRIEND,1,0,174,0.0,2,1
+3740,Isyana Sarasvati,Cinta Pertama,1,0,136,0.0,2,1
+3741,Ellie Goulding,On My Mind,5,0,152,0.0,2,1
+3742,RAN,"Nyanyian Harapan (From ""I Am Hope"")",4,0,80,0.0,2,1
+3743,OMI,Hula Hoop,3,0,193,0.0,2,1
+3744,Kanye West,Father Stretch My Hands Pt. 1,3,0,95,0.0,2,1
+3745,Michael BublÃ©,Someday,1,0,138,0.0,2,1
+3746,TiÃ«sto,Summer Nights,2,0,89,0.0,2,1
+3747,Daya,Cool,1,0,131,0.0,2,1
+3748,Galantis,Pillow Fight,1,0,180,0.0,2,1
+3749,Coldplay,Everglow - Live From Spotify London,1,0,181,0.0,2,1
+3750,The Weeknd,Six Feet Under,1,0,174,0.0,2,1
+3751,Mike Mohede,Sahabat Jadi Cinta,2,0,138,0.0,2,1
+3752,NCT U,"ì¼ê³± ë²ì§¸ ê°ê° The 7th Sense (Sung by TAEYONG, MARK, JAEHYUN, DOYOUNG, TEN)",3,0,98,0.0,2,1
+3753,MÃ,Drum,1,0,141,0.0,2,1
+3754,OneRepublic,Counting Stars,3,0,188,0.0,2,1
+3755,Bastille,Good Grief,2,0,114,0.0,2,1
+3756,ODDS,Kupilih Kau Tanpa Alasan,4,0,96,0.0,2,1
+3757,Ben Sihombing,Set Me Free,3,0,118,0.0,2,1
+3758,Tori Kelly,Hollow,4,0,127,0.0,2,1
+3759,Maggie Rogers,Alaska,2,0,139,0.0,2,1
+3760,Shawn Mendes,Lights On,1,0,140,0.0,2,1
+3761,BTS,21st Century Girl,1,0,155,0.0,2,1
+3762,Maroon 5,Maps,3,0,190,0.0,2,1
+3763,will.i.am,Boys & Girls,3,0,121,0.0,2,1
+3764,Yo Preston,Love Yourself vs F*CK Yourself - Love Yourself Response,4,0,121,0.0,2,1
+3765,The 1975,The Sound,4,0,113,0.0,2,1
+3766,Kygo,Fragile,4,0,128,0.0,2,1
+3767,TAEYEON,11:11 - Instrumental,1,0,195,0.0,2,1
+3768,LEEHI,MY LOVE,1,0,167,0.0,2,1
+3769,Martin Garrix,Now That I've Found You,4,0,126,0.0,2,1
+3770,Kotak,Teka Teki,1,0,164,0.0,2,1
+3771,Kahitna,Cinta Sudah Lewat,4,0,146,0.0,2,1
+3772,Glenn Fredly,Tanda Mata,1,0,142,0.0,2,1
+3773,Endah N Rhesa,Liburan Indie,3,0,68,0.0,2,0
+3774,Yoo Jae Seok,Dancing King,1,0,170,0.0,2,1
+3775,Zedd,True Colors,2,0,89,0.0,2,1
+3776,Pitbull,Messin' Around,2,0,99,0.0,2,1
+3777,BTS,Lie,1,0,189,0.0,2,1
+3778,Melly Goeslaw,"Promise (From ""Promise"") - Original Soundtrack",1,0,175,0.0,2,1
+3779,Ariana Grande,Moonlight,2,0,132,0.0,2,1
+3780,Dawin,Throwback,2,0,136,0.0,2,1
+3781,Six Sounds Project (S.S.P.),Terbenam,1,0,191,0.0,2,1
+3782,Michael BublÃ©,Nobody But Me,1,0,133,0.0,2,1
+3783,Frank Ocean,Pink + White,1,0,174,0.0,2,1
+3784,RAN,Selamat Pagi,3,0,159,0.0,2,1
+3785,Chrisye,Untukku,1,0,181,0.0,2,1
+3786,OneRepublic,Future Looks Good,1,0,154,0.0,2,1
+3787,Fergie,M.I.L.F. $,2,0,142,0.0,2,1
+3788,MINO,BODY,1,0,158,0.0,2,1
+3789,Glenn Fredly,Filosofi & Logika,3,0,189,0.0,2,1
+3790,blink-182,She's Out Of Her Mind,2,0,127,0.0,2,1
+3791,Post Malone,Deja Vu,1,0,163,0.0,2,1
+3792,ZAYN,BeFoUr,3,0,61,0.0,2,0
+3793,Green Day,Still Breathing,1,0,193,0.0,2,1
+3794,Bunga Citra Lestari,Mungkin Suatu Hari,3,0,94,0.0,2,1
+3795,Rudimental,Lay It All on Me,2,0,44,0.0,2,0
+3796,Maruli Tampubolon,Butterfly,3,0,114,0.0,2,1
+3797,Mac Miller,My Favorite Part,1,0,189,0.0,2,1
+3798,Hardwell,Run Wild,3,0,121,0.0,2,1
+3799,Virzha,Kita Yang Beda,3,0,119,0.0,2,1
+3800,Maudy Ayunda,Jakarta Ramai,3,0,119,0.0,2,1
+3801,Imagine Dragons,Not Today,2,0,141,0.0,2,1
+3802,Judika,Jadi Aku Sebentar Saja,1,0,164,0.0,2,1
+3803,Nidji,Generasi 4G,3,0,88,0.0,2,1
+3804,P!nk,"Just Like Fire (From the Original Motion Picture ""Alice Through The Looking Glass"")",2,0,152,0.0,2,1
+3805,Incognito,Still A Friend Of Mine,2,0,170,0.0,2,1
+3806,Kanye West,Pt. 2,2,0,132,0.0,2,1
+3807,Soulvibe,Sandaran Keluh,3,0,134,0.0,2,1
+3808,Base Jam,Bukan Pujangga ( 1998 ),1,0,193,0.0,2,1
+3809,Melly Goeslaw,Suara Hati Seorang Kekasih,2,0,161,0.0,2,1
+3810,Girls' Generation,Sailing (0805),1,0,148,0.0,2,1
+3811,Mark Ronson,Uptown Funk,3,0,144,0.0,2,1
+3812,ZAYN,sHe,2,0,55,0.0,2,0
+3813,Raisa,Nyawa Dan Harapan,2,0,167,0.0,2,1
+3814,The Cranberries,Just My Imagination,1,0,193,0.0,2,1
+3815,Bonita,Tiga Dara,1,0,200,0.0,2,1
+3816,Justin Bieber,The Feeling,3,0,158,0.0,2,1
+3817,Adhitia Sofyan,Find Who You Are,2,0,159,0.0,2,1
+3818,Green Day,Bang Bang,1,0,180,0.0,2,1
+3819,Mocca,Good Morning Song,2,0,161,0.0,2,1
+3820,AFROJACK,Gone,1,0,171,0.0,2,1
+3821,Chilla Kiana,A Copy Of You,1,0,136,0.0,2,1
+3822,Lyn,With You,2,0,197,0.0,2,1
+3823,Britney Spears,Private Show,1,0,181,0.0,2,1
+3824,Kotak,Haters,1,0,145,0.0,2,1
+3825,Calvin Jeremy,Tak Berdua,1,0,104,0.0,2,1
+3826,Radiohead,Burn the Witch,1,0,94,0.0,2,1
+3827,Radiohead,Daydreaming,1,0,96,0.0,2,1
+3828,Selena Gomez,Good For You,1,0,166,0.0,2,1
+3829,Tiffany Young,Heartbreak Hotel,1,0,147,0.0,2,1
+3830,Ustad Jefri Al Buchori,Takbiran - Version 2,1,0,121,0.0,2,1
+3831,Adera,Can't Stop the Feeling,1,0,164,0.0,2,1
+3832,Nick Jonas,Champagne Problems,1,0,93,0.0,2,1
+3833,TheOvertunes,Mungkin,2,0,71,0.0,2,0
+3834,Drake,Hype,1,0,135,0.0,2,1
+3835,Vadi Akbar,Kenangan,1,0,103,0.0,2,1
+3836,Mytha Lestari,Denganmu Cinta,1,0,190,0.0,2,1
+3837,Drake,Grammys,1,0,144,0.0,2,1
+3838,Sia,Unforgettable,1,0,155,0.0,2,1
+3839,EXO,Artificial Love,1,0,163,0.0,2,1
+3840,Rihanna,Sledgehammer,1,0,136,0.0,2,1
+3841,Kygo,I'm in Love,1,0,103,0.0,2,1
+3842,Jennifer Lopez,Ain't Your Mama,1,0,102,0.0,2,1
+3843,blink-182,No Future,1,0,186,0.0,2,1
+3844,Quintino,Can't Fight It,1,0,193,0.0,2,1
+3845,Jessica,Fly,1,0,156,0.0,2,1
+3846,NCT 127,ìë°©ì°¨ Fire Truck,1,0,168,0.0,2,1
+3847,ZAYN,fOoL fOr YoU,2,0,82,0.0,2,1
+3848,Nadira Adnan,I'm in Love,1,0,190,0.0,2,1
+3849,Ariana Grande,Greedy,1,0,175,0.0,2,1
+3850,Troye Sivan,YOUTH - Gryffin Remix,2,0,105,0.0,2,1
+3851,Alicia Keys,In Common,1,0,150,0.0,2,1
+3852,BTS,Save ME,1,0,190,0.0,2,1
+3853,Tangga,Jurus Terjitu,1,0,197,0.0,2,1
+3854,Frances,Say It Again,1,0,196,0.0,2,1
+3855,Tame Impala,The Less I Know The Better,1,0,150,0.0,2,1
+3856,Meghan Trainor,Mom,1,0,155,0.0,2,1
+3857,The Temper Trap,Fall Together,1,0,194,0.0,2,1
+3858,SEVENTEEN,Pretty U,1,0,158,0.0,2,1
+3859,TLC,Waterfalls,2,0,138,0.0,2,1
+3860,Puti Chitara,Snow in Summer,2,0,147,0.0,2,1
+3861,Musikimia,Bertahan Untukmu,1,0,176,0.0,2,1
+3862,Banda Neira,Hujan di Mimpi,2,0,132,0.0,2,1
+3863,Ellie Goulding,Something In The Way You Move,2,0,160,0.0,2,1
+3864,Maruli Tampubolon,Kau Ucap Selamat Tinggal,1,0,166,0.0,2,1
+3865,Raisa,Letting You Go,1,0,173,0.0,2,1
+3866,Meghan Trainor,I Love Me,1,0,166,0.0,2,1
+3867,Justin Bieber,I'll Show You,2,0,195,0.0,2,1
+3868,XIA,How Can I Love You,1,0,176,0.0,2,1
+3869,Melly Goeslaw,Ada Apa Dengan Cinta,1,0,186,0.0,2,1
+3870,MYMP,Tell Me Where It Hurts,1,0,178,0.0,2,1
+3871,Dhyo Haw,Angsa & Serigala,1,0,180,0.0,2,1
+3872,Pitbull,Time of Our Lives,1,0,184,0.0,2,1
+3873,Bryson Tiller,Don't,1,0,78,0.0,2,0
+3874,ZAYN,wRoNg,1,0,97,0.0,2,1
+3875,Barasuara,Bahas Bahasa,1,0,104,0.0,2,1
+3876,ZAYN,dRuNk,1,0,110,0.0,2,1
+3877,MALIQ & D'Essentials,Aurora,1,0,112,0.0,2,1
+3878,ZAYN,MiNd Of MiNdd (Intro),1,0,113,0.0,2,1
+3879,Kunto Aji,Pengingat,1,0,129,0.0,2,1
+3880,Meghan Trainor,Watch Me Do,1,0,131,0.0,2,1
+3881,ZAYN,rEaR vIeW,1,0,142,0.0,2,1
+3882,Danilla,Terpaut Oleh Waktu,1,0,145,0.0,2,1
+3883,ZAYN,INTERMISSION: fLoWer,1,0,150,0.0,2,1
+3884,Petra Sihombing,Kotak Pesan,1,0,151,0.0,2,1
+3885,Fatin,Percaya,1,0,161,0.0,2,1
+3886,TheOvertunes,Dunia Bersamamu,1,0,170,0.0,2,1
+3887,ZAYN,SHE DON'T LOVE ME,1,0,174,0.0,2,1
+3888,ZAYN,TiO,1,0,173,0.0,2,1
+3889,Morgane Stapleton,You Are My Sunshine,1,0,176,0.0,2,1
+3890,Ayu Ting Ting,Sambalado,1,0,177,0.0,2,1
+3891,Banda Neira,Senja di Jakarta,1,0,181,0.0,2,1
+3892,ZAYN,BoRdErSz,1,0,185,0.0,2,1
+3893,Jason Derulo,Want to Want Me,1,0,186,0.0,2,1
+3894,Joep Beving,Sleeping Lotus,1,0,189,0.0,2,1
+3895,Charlie Puth,One Call Away - Acoustic,1,0,190,0.0,2,1
+3896,Iwan Fals & NOAH,Yang Terlupakan,1,0,192,0.0,2,1
+3897,Stereocase,Snup,1,0,196,0.0,2,1
+3898,Justin Bieber,Purpose,1,0,198,0.0,2,1
+3899,Iwa K,Bebas,1,0,199,0.0,2,1
+3900,Dialog Dini Hari,Tentang Rumahku,1,0,200,0.0,2,1

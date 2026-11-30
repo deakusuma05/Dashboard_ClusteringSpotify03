@@ -1,0 +1,182 @@
+[
+  {
+    "Algoritma":"K-Means",
+    "Metode_Tautan_atau_Init":"k-means++",
+    "Jumlah_Klaster_k":2,
+    "Inertia":6428.82,
+    "Silhouette_Score":0.4556,
+    "Davies_Bouldin_Index":0.8789,
+    "Distribusi_Anggota_Klaster":"C0: 1803 | C1: 2097"
+  },
+  {
+    "Algoritma":"K-Means",
+    "Metode_Tautan_atau_Init":"k-means++",
+    "Jumlah_Klaster_k":3,
+    "Inertia":3903.0,
+    "Silhouette_Score":0.4856,
+    "Davies_Bouldin_Index":0.709,
+    "Distribusi_Anggota_Klaster":"C0: 1840 | C1: 261 | C2: 1799"
+  },
+  {
+    "Algoritma":"K-Means",
+    "Metode_Tautan_atau_Init":"k-means++",
+    "Jumlah_Klaster_k":4,
+    "Inertia":2930.72,
+    "Silhouette_Score":0.4172,
+    "Davies_Bouldin_Index":0.815,
+    "Distribusi_Anggota_Klaster":"C0: 1024 | C1: 1287 | C2: 1359 | C3: 230"
+  },
+  {
+    "Algoritma":"K-Means",
+    "Metode_Tautan_atau_Init":"k-means++",
+    "Jumlah_Klaster_k":5,
+    "Inertia":2154.5,
+    "Silhouette_Score":0.4261,
+    "Davies_Bouldin_Index":0.7425,
+    "Distribusi_Anggota_Klaster":"C0: 1306 | C1: 26 | C2: 1044 | C3: 1244 | C4: 280"
+  },
+  {
+    "Algoritma":"K-Means",
+    "Metode_Tautan_atau_Init":"k-means++",
+    "Jumlah_Klaster_k":6,
+    "Inertia":1803.36,
+    "Silhouette_Score":0.3772,
+    "Davies_Bouldin_Index":0.8115,
+    "Distribusi_Anggota_Klaster":"C0: 1019 | C1: 642 | C2: 26 | C3: 1003 | C4: 267 | C5: 943"
+  },
+  {
+    "Algoritma":"Agglomerative",
+    "Metode_Tautan_atau_Init":"ward",
+    "Jumlah_Klaster_k":2,
+    "Inertia":null,
+    "Silhouette_Score":0.4221,
+    "Davies_Bouldin_Index":0.8082,
+    "Distribusi_Anggota_Klaster":"C0: 2409 | C1: 1491"
+  },
+  {
+    "Algoritma":"Agglomerative",
+    "Metode_Tautan_atau_Init":"ward",
+    "Jumlah_Klaster_k":3,
+    "Inertia":null,
+    "Silhouette_Score":0.467,
+    "Davies_Bouldin_Index":0.6984,
+    "Distribusi_Anggota_Klaster":"C0: 2178 | C1: 1491 | C2: 231"
+  },
+  {
+    "Algoritma":"Agglomerative",
+    "Metode_Tautan_atau_Init":"ward",
+    "Jumlah_Klaster_k":4,
+    "Inertia":null,
+    "Silhouette_Score":0.4017,
+    "Davies_Bouldin_Index":0.849,
+    "Distribusi_Anggota_Klaster":"C0: 231 | C1: 1491 | C2: 1318 | C3: 860"
+  },
+  {
+    "Algoritma":"Agglomerative",
+    "Metode_Tautan_atau_Init":"ward",
+    "Jumlah_Klaster_k":5,
+    "Inertia":null,
+    "Silhouette_Score":0.4068,
+    "Davies_Bouldin_Index":0.7715,
+    "Distribusi_Anggota_Klaster":"C0: 1491 | C1: 860 | C2: 1318 | C3: 27 | C4: 204"
+  },
+  {
+    "Algoritma":"Agglomerative",
+    "Metode_Tautan_atau_Init":"ward",
+    "Jumlah_Klaster_k":6,
+    "Inertia":null,
+    "Silhouette_Score":0.3349,
+    "Davies_Bouldin_Index":0.8354,
+    "Distribusi_Anggota_Klaster":"C0: 1318 | C1: 860 | C2: 729 | C3: 27 | C4: 204 | C5: 762"
+  },
+  {
+    "Algoritma":"Agglomerative",
+    "Metode_Tautan_atau_Init":"complete",
+    "Jumlah_Klaster_k":2,
+    "Inertia":null,
+    "Silhouette_Score":0.8132,
+    "Davies_Bouldin_Index":0.2654,
+    "Distribusi_Anggota_Klaster":"C0: 3889 | C1: 11"
+  },
+  {
+    "Algoritma":"Agglomerative",
+    "Metode_Tautan_atau_Init":"complete",
+    "Jumlah_Klaster_k":3,
+    "Inertia":null,
+    "Silhouette_Score":0.5608,
+    "Davies_Bouldin_Index":0.5121,
+    "Distribusi_Anggota_Klaster":"C0: 174 | C1: 11 | C2: 3715"
+  },
+  {
+    "Algoritma":"Agglomerative",
+    "Metode_Tautan_atau_Init":"complete",
+    "Jumlah_Klaster_k":4,
+    "Inertia":null,
+    "Silhouette_Score":0.5273,
+    "Davies_Bouldin_Index":0.5717,
+    "Distribusi_Anggota_Klaster":"C0: 3715 | C1: 11 | C2: 17 | C3: 157"
+  },
+  {
+    "Algoritma":"Agglomerative",
+    "Metode_Tautan_atau_Init":"complete",
+    "Jumlah_Klaster_k":5,
+    "Inertia":null,
+    "Silhouette_Score":0.4429,
+    "Davies_Bouldin_Index":0.6635,
+    "Distribusi_Anggota_Klaster":"C0: 17 | C1: 11 | C2: 1341 | C3: 157 | C4: 2374"
+  },
+  {
+    "Algoritma":"Agglomerative",
+    "Metode_Tautan_atau_Init":"complete",
+    "Jumlah_Klaster_k":6,
+    "Inertia":null,
+    "Silhouette_Score":0.4417,
+    "Davies_Bouldin_Index":0.7596,
+    "Distribusi_Anggota_Klaster":"C0: 11 | C1: 2374 | C2: 1341 | C3: 157 | C4: 11 | C5: 6"
+  },
+  {
+    "Algoritma":"Agglomerative",
+    "Metode_Tautan_atau_Init":"average",
+    "Jumlah_Klaster_k":2,
+    "Inertia":null,
+    "Silhouette_Score":0.7637,
+    "Davies_Bouldin_Index":0.4342,
+    "Distribusi_Anggota_Klaster":"C0: 27 | C1: 3873"
+  },
+  {
+    "Algoritma":"Agglomerative",
+    "Metode_Tautan_atau_Init":"average",
+    "Jumlah_Klaster_k":3,
+    "Inertia":null,
+    "Silhouette_Score":0.7016,
+    "Davies_Bouldin_Index":0.5115,
+    "Distribusi_Anggota_Klaster":"C0: 3873 | C1: 11 | C2: 16"
+  },
+  {
+    "Algoritma":"Agglomerative",
+    "Metode_Tautan_atau_Init":"average",
+    "Jumlah_Klaster_k":4,
+    "Inertia":null,
+    "Silhouette_Score":0.5153,
+    "Davies_Bouldin_Index":0.5995,
+    "Distribusi_Anggota_Klaster":"C0: 11 | C1: 3648 | C2: 16 | C3: 225"
+  },
+  {
+    "Algoritma":"Agglomerative",
+    "Metode_Tautan_atau_Init":"average",
+    "Jumlah_Klaster_k":5,
+    "Inertia":null,
+    "Silhouette_Score":0.5154,
+    "Davies_Bouldin_Index":0.5295,
+    "Distribusi_Anggota_Klaster":"C0: 3648 | C1: 225 | C2: 16 | C3: 4 | C4: 7"
+  },
+  {
+    "Algoritma":"Agglomerative",
+    "Metode_Tautan_atau_Init":"average",
+    "Jumlah_Klaster_k":6,
+    "Inertia":null,
+    "Silhouette_Score":0.4524,
+    "Davies_Bouldin_Index":0.5944,
+    "Distribusi_Anggota_Klaster":"C0: 16 | C1: 225 | C2: 1794 | C3: 4 | C4: 7 | C5: 1854"
+  }
+]
