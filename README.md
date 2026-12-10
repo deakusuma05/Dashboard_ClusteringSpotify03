@@ -12,12 +12,15 @@ Dashboard analitik interaktif berbasis web untuk segmentasi performa lagu pada t
 ---
 
 ## 📌 Ringkasan Eksekutif & Karakteristik Data
-* **Sumber Data:** Spotify Indonesia Weekly Charts
-* **Total Lagu yang Dianalisis:** 3,900 Lagu
-* **Total Musisi / Artis:** 1,226 Artis
+* **Sumber Data:** Spotify Indonesia Weekly Charts (scraping dari **Kworb.net**)
+* **Total Lagu yang Dianalisis:** 3.900 entri lagu (`3.860` pasangan unik Artis–Judul)
+* **Total Musisi / Artis:** 1.226 Artis
+* **Eksperimen Pemodelan:** 20 konfigurasi ($k=2..6$) membandingkan **K-Means (`k-means++`)** dan **Agglomerative Clustering** (`ward`, `complete`, `average`)
 * **Model Klastering Terpilih:** **K-Means ($k=3$)**
-  * *Silhouette Score:* **0.4856** (Pemisahan struktur klaster optimal)
-  * *Davies-Bouldin Index (DBI):* **0.7090** (Tingkat kekompakan terbaik)
+  * *Silhouette Score:* **0,4856** (unggul atas Agglomerative Ward `0,4670` dengan tingkat kesepakatan silang **91,33%**)
+  * *Davies-Bouldin Index (DBI):* **0,7090**
+* **Implementasi Visualisasi:** Dashboard Web Interaktif **HTML5 / CSS / JavaScript** (pengganti Streamlit atas persetujuan dosen pengampu), memuat 100% data aktual hasil ekspor Python.
+* **Dokumentasi Audit & Bahan Laporan (BAB I–V):** Lihat dokumen lengkap di [`docs/README.md`](docs/README.md).
 * **Fitur Utama yang Digunakan:**
   1. `Weeks on Chart`: Durasi daya tahan lagu bertahan di tangga lagu mingguan.
   2. `Peak Rank`: Posisi peringkat tertinggi yang pernah dicapai oleh lagu.
@@ -65,7 +68,9 @@ Dashboard_ClusteringSpotify03/
 ├── data/
 │   └── dashboard_data.json                           # Data hasil ekspor pemodelan Google Colab
 ├── dashboard_data.json                               # Berkas data root fallback
-├── evaluasi_model.csv                                # Hasil metrik evaluasi model
+├── docs/
+│   └── README.md                                     # Audit panduan resmi & bahan laporan BAB I–V
+├── evaluasi_model.csv                                # Hasil metrik evaluasi 20 model (k=2..6)
 ├── evaluasi_model.json                               # JSON hasil evaluasi k-means & hierarchical
 ├── hasil_label_klaster_spotify.csv                   # Dataset lengkap dengan label klaster & PCA
 ├── Profil_Klaster_dan_Strategi_Bisnis_Spotify.docx   # Laporan interpretasi strategi musik Bab IV
