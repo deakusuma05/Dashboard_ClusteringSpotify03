@@ -8,6 +8,8 @@
 
 Dokumen ini disusun sebagai hasil audit teknis terhadap seluruh berkas pada repositori `FPDATMIN_KELOMPOK3_CLUSTERING` dengan mengacu langsung pada **Ringkasan Panduan FP Data Mining (Desember 2026)**, sekaligus menjadi **acuan utama penyusunan Laporan Akhir (BAB I–V)** dan persiapan presentasi.
 
+> **Dokumentasi Terkait:** Lihat alur pengerjaan teknis lengkap, tabel seluruh 20 eksperimen model (`K-Means`, `Agglomerative Ward`, `Complete`, `Average`), alasan seleksi model, serta implementasinya pada fitur web di [`DOKUMENTASI_PENGERJAAN.md`](DOKUMENTASI_PENGERJAAN.md).
+
 > **Catatan Persetujuan Teknologi Visualisasi:**  
 > Peralihan implementasi dashboard interaktif dari **Streamlit** ke **HTML5 + Tailwind CSS + Vanilla JavaScript (Chart.js)** telah **dikonfirmasi dan disetujui oleh dosen pengampu**. Seluruh visualisasi tetap bersumber 100% dari hasil ekspor pemodelan Python (`dashboard_data.json` & `evaluasi_model.json`) tanpa angka dummy.
 

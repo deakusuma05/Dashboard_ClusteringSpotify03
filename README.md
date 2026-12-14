@@ -19,8 +19,9 @@ Dashboard analitik interaktif berbasis web untuk segmentasi performa lagu pada t
 * **Model Klastering Terpilih:** **K-Means ($k=3$)**
   * *Silhouette Score:* **0,4856** (unggul atas Agglomerative Ward `0,4670` dengan tingkat kesepakatan silang **91,33%**)
   * *Davies-Bouldin Index (DBI):* **0,7090**
-* **Implementasi Visualisasi:** Dashboard Web Interaktif **HTML5 / CSS / JavaScript** (pengganti Streamlit atas persetujuan dosen pengampu), memuat 100% data aktual hasil ekspor Python.
-* **Dokumentasi Audit & Bahan Laporan (BAB I–V):** Lihat dokumen lengkap di [`docs/README.md`](docs/README.md).
+* **Implementasi Visualisasi:** Dashboard Web Interaktif **HTML5 / CSS / JavaScript** (pengganti Streamlit atas persetujuan dosen pengampu), memuat 100% data aktual hasil ekspor Python, dilengkapi audio preview 30 detik & sebaran 1.226 artis.
+* **Dokumentasi Audit & Bahan Laporan (BAB I–V):** [`docs/README.md`](docs/README.md)
+* **Dokumentasi Pengerjaan Teknis (2 Model, 20 Eksperimen, & Implementasi):** [`docs/DOKUMENTASI_PENGERJAAN.md`](docs/DOKUMENTASI_PENGERJAAN.md)
 * **Fitur Utama yang Digunakan:**
   1. `Weeks on Chart`: Durasi daya tahan lagu bertahan di tangga lagu mingguan.
   2. `Peak Rank`: Posisi peringkat tertinggi yang pernah dicapai oleh lagu.
@@ -69,7 +70,8 @@ Dashboard_ClusteringSpotify03/
 │   └── dashboard_data.json                           # Data hasil ekspor pemodelan Google Colab
 ├── dashboard_data.json                               # Berkas data root fallback
 ├── docs/
-│   └── README.md                                     # Audit panduan resmi & bahan laporan BAB I–V
+│   ├── README.md                                     # Audit panduan resmi & bahan laporan BAB I–V
+│   └── DOKUMENTASI_PENGERJAAN.md                     # Alur pengerjaan, 20 uji model & implementasi web
 ├── evaluasi_model.csv                                # Hasil metrik evaluasi 20 model (k=2..6)
 ├── evaluasi_model.json                               # JSON hasil evaluasi k-means & hierarchical
 ├── hasil_label_klaster_spotify.csv                   # Dataset lengkap dengan label klaster & PCA
