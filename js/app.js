@@ -9,10 +9,20 @@
 const state = {
   data: null,
   filteredSongs: [],
+  allArtists: [],
+  filteredArtists: [],
+  artistPage: 1,
+  artistPageSize: 30,
+  artistSearchQuery: '',
+  artistClusterFilter: 'all',
+  artistSortBy: 'songs_desc',
+  selectedArtistName: null,
   currentPage: 1,
   pageSize: 50,
   activeFilterCluster: 'all',
   activeScatterCluster: 'all',
+  activeEdaSegment: 'all',
+  edaTop10Metric: 'top10',
   activeModelAlgo: 'all',
   searchQuery: '',
   sortBy: 'weeks_desc',
@@ -20,12 +30,18 @@ const state = {
   selectedCluster: null,
   charts: {},
   player: {
+    audio: null,
     isPlaying: false,
+    isLoading: false,
     shuffle: false,
     repeat: false,
+    volume: 0.8,
+    isMuted: false,
     progress: 0, // 0 to 100
-    durationSec: 180,
-    timerId: null
+    durationSec: 30,
+    loadedTrackKey: null,
+    requestSeq: 0,
+    previewCache: new Map()
   }
 };
 
@@ -118,9 +134,13 @@ document.addEventListener('DOMContentLoaded', () => {
 async function initDashboard() {
   try {
     await loadDashboardData();
+    buildArtistIndex();
     setupEventListeners();
     renderKPIs();
     renderEDAStats();
+    renderEDASegmentExplorer();
+    renderArtistDirectoryStats();
+    applyArtistFilterAndSort();
     renderEvaluationTable();
     renderCharts();
     applyFilterAndSort();
@@ -290,9 +310,284 @@ function renderCharts() {
 
   renderEDACompositionChart(textColor);
   renderEDAMetricChart(textColor, gridColor);
+  renderEDATopArtistsChart(textColor, gridColor);
   renderElbowChart(textColor, gridColor);
   renderSilhouetteChart(textColor, gridColor);
   renderPCAScatterChart(textColor, gridColor);
+}
+
+// ============================================================================
+// 6B. TAB 1: DETAIL PER SEGMENTASI (TOP 10 LAGU & TOP 10 ARTIS)
+// ============================================================================
+function getEdaSegmentSongs() {
+  const songs = state.data?.data_lagu || [];
+  if (state.activeEdaSegment === 'all') return songs;
+  const cId = Number(state.activeEdaSegment);
+  return songs.filter(s => s.Cluster === cId);
+}
+
+function getEdaTopArtistsData(songs) {
+  const artistMap = new Map();
+  for (const s of songs) {
+    const name = s.Artist || 'Tidak Diketahui';
+    if (!artistMap.has(name)) {
+      artistMap.set(name, {
+        artist: name,
+        count: 0,
+        bestPeak: 200,
+        maxWeeks: 0,
+        totalWeeks: 0,
+        top10Count: 0
+      });
+    }
+    const entry = artistMap.get(name);
+    entry.count += 1;
+    if (s.Peak_Rank < entry.bestPeak) entry.bestPeak = s.Peak_Rank;
+    if (s.Weeks_on_Chart > entry.maxWeeks) entry.maxWeeks = s.Weeks_on_Chart;
+    entry.totalWeeks += Number(s.Weeks_on_Chart) || 0;
+    if (Number(s.Top10_Share) > 0) entry.top10Count += 1;
+  }
+
+  return Array.from(artistMap.values())
+    .sort((a, b) => (b.count - a.count) || (a.bestPeak - b.bestPeak) || (b.totalWeeks - a.totalWeeks))
+    .slice(0, 10);
+}
+
+function openArtistInTracklist(artistName) {
+  const searchInput = document.getElementById('search-input');
+  const filterSelect = document.getElementById('filter-cluster-select');
+  state.searchQuery = artistName;
+  state.activeFilterCluster = state.activeEdaSegment;
+
+  if (searchInput) searchInput.value = artistName;
+  if (filterSelect) filterSelect.value = state.activeEdaSegment;
+
+  applyFilterAndSort();
+  if (typeof window.switchTab === 'function') window.switchTab('lagu');
+}
+
+function selectEdaSegment(segValue) {
+  state.activeEdaSegment = String(segValue);
+  document.querySelectorAll('.eda-seg-btn').forEach(b => {
+    b.classList.toggle('filter-pill-active', b.getAttribute('data-seg') === state.activeEdaSegment);
+  });
+
+  // Auto-pilih urutan paling relevan jika user pindah ke Klaster 2 (Top 10 Share = 0%)
+  const metricSel = document.getElementById('eda-top10-metric');
+  if (state.activeEdaSegment === '2' && state.edaTop10Metric === 'top10') {
+    state.edaTop10Metric = 'peak';
+    if (metricSel) metricSel.value = 'peak';
+  } else if (state.activeEdaSegment === '1') {
+    state.edaTop10Metric = 'top10';
+    if (metricSel) metricSel.value = 'top10';
+  }
+
+  renderEDASegmentExplorer();
+}
+
+function renderEDASegmentExplorer() {
+  if (!state.data?.data_lagu) return;
+  const allSongs = state.data.data_lagu;
+  const segSongs = getEdaSegmentSongs();
+  const totalAll = allSongs.length || 3900;
+
+  const segLabel = state.activeEdaSegment === 'all'
+    ? 'Semua Segmen'
+    : `Klaster ${state.activeEdaSegment}: ${CLUSTER_META[Number(state.activeEdaSegment)]?.name || ''}`;
+
+  // 1. Update 4 Summary Mini Cards
+  const uniqueArtists = new Set(segSongs.map(s => s.Artist)).size;
+  const weeksArr = segSongs.map(s => Number(s.Weeks_on_Chart) || 0);
+  const peakArr = segSongs.map(s => Number(s.Peak_Rank) || 200);
+  const top10Arr = segSongs.map(s => Number(s.Top10_Share) || 0);
+
+  const medW = calcMedian(weeksArr);
+  const meanW = weeksArr.length ? weeksArr.reduce((a, b) => a + b, 0) / weeksArr.length : 0;
+  const maxW = weeksArr.length ? Math.max(...weeksArr) : 0;
+  const medP = calcMedian(peakArr);
+  const meanT10 = top10Arr.length ? (top10Arr.reduce((a, b) => a + b, 0) / top10Arr.length) * 100 : 0;
+  const top10Count = segSongs.filter(s => Number(s.Top10_Share) > 0).length;
+
+  const setTxt = (id, v) => { const el = document.getElementById(id); if (el) el.textContent = v; };
+  setTxt('eda-seg-songs', segSongs.length.toLocaleString('id-ID'));
+  setTxt('eda-seg-pct', `${((segSongs.length / totalAll) * 100).toFixed(1)}% dari total data`);
+  setTxt('eda-seg-artists', uniqueArtists.toLocaleString('id-ID'));
+  setTxt('eda-seg-weeks', `${medW.toFixed(0)} / ${meanW.toFixed(1)} mg`);
+  setTxt('eda-seg-weeks-max', `Terlama: ${maxW} minggu`);
+  setTxt('eda-seg-peak-top10', `#${Math.round(medP)} • ${meanT10.toFixed(1)}%`);
+  setTxt('eda-seg-top10-count', `Pernah Top 10: ${top10Count.toLocaleString('id-ID')} lagu`);
+  setTxt('eda-top10-songs-title', `Top 10 Lagu — ${segLabel}`);
+  setTxt('eda-top10-artists-title', `Top 10 Artis — ${segLabel}`);
+
+  // 2. Render Top 10 Songs List
+  const sortedSongs = [...segSongs].sort((a, b) => {
+    if (state.edaTop10Metric === 'weeks') {
+      return (b.Weeks_on_Chart - a.Weeks_on_Chart) || (a.Peak_Rank - b.Peak_Rank);
+    }
+    if (state.edaTop10Metric === 'peak') {
+      return (a.Peak_Rank - b.Peak_Rank) || (b.Top10_Share - a.Top10_Share) || (b.Weeks_on_Chart - a.Weeks_on_Chart);
+    }
+    // Default: top10 share tertinggi -> peak terbaik -> weeks terlama
+    return (b.Top10_Share - a.Top10_Share) || (a.Peak_Rank - b.Peak_Rank) || (b.Weeks_on_Chart - a.Weeks_on_Chart);
+  }).slice(0, 10);
+
+  const songsListEl = document.getElementById('eda-top10-songs-list');
+  if (songsListEl) {
+    songsListEl.innerHTML = '';
+    sortedSongs.forEach((song, idx) => {
+      const rank = idx + 1;
+      const cInfo = CLUSTER_META[song.Cluster] || CLUSTER_META[0];
+      const safeTitle = escapeHtml(song.Title);
+      const safeArtist = escapeHtml(song.Artist);
+
+      const row = document.createElement('div');
+      row.className = 'flex items-center justify-between gap-2.5 px-3 py-2 rounded-xl bg-[var(--bg-card)] border border-[var(--border-color)] hover:border-emerald-500/50 hover:bg-[var(--bg-card-hover)] transition-all cursor-pointer';
+      row.innerHTML = `
+        <div class="flex items-center gap-2.5 min-w-0 flex-1">
+          <span class="w-5 text-center font-mono text-xs font-extrabold ${rank <= 3 ? 'text-emerald-500' : 'text-[var(--text-muted)]'} shrink-0">${rank}</span>
+          <button type="button" class="eda-song-play-btn w-7 h-7 rounded-lg bg-emerald-500/10 hover:bg-emerald-500 text-emerald-500 hover:text-black flex items-center justify-center shrink-0 transition-colors cursor-pointer" title="Putar Preview 30 Detik">
+            <i data-lucide="play" class="w-3.5 h-3.5 fill-current"></i>
+          </button>
+          <div class="min-w-0 flex-1">
+            <div class="text-xs sm:text-sm font-bold truncate" title="${safeTitle}">${safeTitle}</div>
+            <div class="text-[11px] text-[var(--text-secondary)] truncate flex items-center gap-1.5">
+              <span class="truncate">${safeArtist}</span>
+              ${state.activeEdaSegment === 'all' ? `<span class="${cInfo.badgeClass} text-[10px] px-1.5 py-0 rounded-full shrink-0">${cInfo.code}</span>` : ''}
+            </div>
+          </div>
+        </div>
+        <div class="text-right font-mono text-[11px] shrink-0 leading-tight">
+          <div class="font-bold ${cInfo.accentText}">#${song.Peak_Rank} • ${(song.Top10_Share * 100).toFixed(0)}%</div>
+          <div class="text-[var(--text-muted)]">${song.Weeks_on_Chart} mg</div>
+        </div>
+      `;
+
+      row.querySelector('.eda-song-play-btn')?.addEventListener('click', (e) => {
+        e.stopPropagation();
+        inspectSong(song);
+        playSongPreview(song);
+      });
+
+      row.addEventListener('click', () => {
+        inspectSong(song);
+        scrollToInspectorIfMobile();
+      });
+
+      songsListEl.appendChild(row);
+    });
+  }
+
+  // 3. Render Top 10 Artists Interactive Cards
+  const topArtists = getEdaTopArtistsData(segSongs);
+  const artistsListEl = document.getElementById('eda-top10-artists-list');
+  if (artistsListEl) {
+    artistsListEl.innerHTML = '';
+    topArtists.forEach((item, idx) => {
+      const rank = idx + 1;
+      const safeName = escapeHtml(item.artist);
+      const card = document.createElement('button');
+      card.type = 'button';
+      card.className = 'w-full flex items-center justify-between gap-2 px-3 py-2 rounded-xl bg-[var(--bg-card)] border border-[var(--border-color)] hover:border-purple-500/60 hover:bg-purple-500/5 transition-all text-left cursor-pointer';
+      card.title = `Klik untuk melihat profil & lagu ${item.artist} di Panel Detail`;
+      card.innerHTML = `
+        <div class="flex items-center gap-2 min-w-0">
+          <span class="w-5 h-5 rounded-full ${rank <= 3 ? 'bg-purple-500/20 text-purple-400' : 'bg-[var(--bg-canvas)] text-[var(--text-muted)]'} font-mono text-[11px] font-bold flex items-center justify-center shrink-0">${rank}</span>
+          <div class="min-w-0">
+            <div class="text-xs font-bold truncate" title="${safeName}">${safeName}</div>
+            <div class="text-[10px] text-[var(--text-muted)] truncate">Peak #${item.bestPeak} • Maks ${item.maxWeeks} mg</div>
+          </div>
+        </div>
+        <span class="text-xs font-extrabold font-mono text-emerald-500 shrink-0">${item.count} lagu</span>
+      `;
+      card.addEventListener('click', () => {
+        inspectArtist(item.artist);
+        scrollToInspectorIfMobile();
+      });
+      artistsListEl.appendChild(card);
+    });
+  }
+
+  // 4. Render Horizontal Bar Chart for Top 10 Artists
+  const isDark = document.documentElement.classList.contains('dark');
+  renderEDATopArtistsChart(isDark ? '#A1A1AA' : '#64748B', isDark ? 'rgba(255, 255, 255, 0.06)' : 'rgba(0, 0, 0, 0.06)');
+
+  if (typeof lucide !== 'undefined') lucide.createIcons();
+}
+
+function renderEDATopArtistsChart(textColor, gridColor) {
+  const ctx = document.getElementById('chart-eda-top-artists');
+  if (!ctx || !state.data?.data_lagu) return;
+
+  const segSongs = getEdaSegmentSongs();
+  const topArtists = getEdaTopArtistsData(segSongs);
+  const labels = topArtists.map(a => (a.artist.length > 18 ? a.artist.slice(0, 17) + '…' : a.artist));
+  const counts = topArtists.map(a => a.count);
+
+  const barColors = {
+    all: 'rgba(139, 92, 246, 0.85)',
+    0: 'rgba(59, 130, 246, 0.85)',
+    1: 'rgba(16, 185, 129, 0.85)',
+    2: 'rgba(245, 158, 11, 0.85)'
+  };
+  const activeColor = barColors[state.activeEdaSegment] || barColors.all;
+
+  if (state.charts.edaTopArtists) state.charts.edaTopArtists.destroy();
+
+  state.charts.edaTopArtists = new Chart(ctx, {
+    type: 'bar',
+    data: {
+      labels,
+      datasets: [{
+        label: 'Jumlah Lagu',
+        data: counts,
+        backgroundColor: activeColor,
+        borderRadius: 6,
+        maxBarThickness: 18
+      }]
+    },
+    options: {
+      indexAxis: 'y',
+      responsive: true,
+      maintainAspectRatio: false,
+      onClick: (evt, elements) => {
+        if (elements.length > 0) {
+          const picked = topArtists[elements[0].index];
+          if (picked?.artist) {
+            inspectArtist(picked.artist);
+            scrollToInspectorIfMobile();
+          }
+        }
+      },
+      onHover: (evt, elements) => {
+        if (evt.native?.target) {
+          evt.native.target.style.cursor = elements.length > 0 ? 'pointer' : 'default';
+        }
+      },
+      plugins: {
+        legend: { display: false },
+        tooltip: {
+          callbacks: {
+            title: (items) => topArtists[items[0].dataIndex]?.artist || '',
+            label: (c) => {
+              const a = topArtists[c.dataIndex];
+              return ` ${a.count} lagu (Peak terbaik #${a.bestPeak}, maks ${a.maxWeeks} mg)`;
+            }
+          }
+        }
+      },
+      scales: {
+        x: {
+          beginAtZero: true,
+          ticks: { color: textColor, font: { size: 10 }, precision: 0 },
+          grid: { color: gridColor }
+        },
+        y: {
+          ticks: { color: textColor, font: { size: 10, weight: '600' } },
+          grid: { display: false }
+        }
+      }
+    }
+  });
 }
 
 function resizeAllCharts() {
@@ -334,6 +629,7 @@ function renderEDACompositionChart(textColor) {
         if (elements.length > 0) {
           const clusterIndex = prof[elements[0].index]?.Cluster;
           if (clusterIndex !== undefined) {
+            selectEdaSegment(clusterIndex);
             inspectCluster(clusterIndex);
             scrollToInspectorIfMobile();
           }
@@ -398,6 +694,7 @@ function renderEDAMetricChart(textColor, gridColor) {
         if (elements.length > 0) {
           const clusterIndex = prof[elements[0].index]?.Cluster;
           if (clusterIndex !== undefined) {
+            selectEdaSegment(clusterIndex);
             inspectCluster(clusterIndex);
             scrollToInspectorIfMobile();
           }
@@ -811,9 +1108,9 @@ function renderTracklistTable() {
       <td class="text-center text-[var(--text-muted)] font-mono text-xs">${rowNum}</td>
       <td>
         <div class="flex items-center gap-2.5">
-          <div class="w-8 h-8 rounded-lg bg-emerald-500/10 text-emerald-500 flex items-center justify-center font-bold text-xs shrink-0">
-            <i data-lucide="music" class="w-4 h-4"></i>
-          </div>
+          <button type="button" class="btn-row-play w-8 h-8 rounded-lg bg-emerald-500/10 hover:bg-emerald-500 text-emerald-500 hover:text-black flex items-center justify-center font-bold text-xs shrink-0 transition-colors cursor-pointer" title="Putar Preview 30 Detik">
+            <i data-lucide="play" class="w-3.5 h-3.5 fill-current"></i>
+          </button>
           <div class="truncate max-w-[200px] sm:max-w-[280px]">
             <div class="font-bold text-xs sm:text-sm text-[var(--text-primary)] truncate" title="${safeTitle}">${safeTitle}</div>
             <div class="text-[11px] text-[var(--text-secondary)] truncate" title="${safeArtist}">${safeArtist}</div>
@@ -835,6 +1132,13 @@ function renderTracklistTable() {
       </td>
     `;
 
+    tr.querySelector('.btn-row-play')?.addEventListener('click', (e) => {
+      e.stopPropagation();
+      highlightSelectedRow(song.Row_Number);
+      inspectSong(song);
+      playSongPreview(song);
+    });
+
     tr.addEventListener('click', () => {
       highlightSelectedRow(song.Row_Number);
       inspectSong(song);
@@ -851,6 +1155,380 @@ function highlightSelectedRow(rowNumber) {
   document.querySelectorAll('#tbody-tracklist tr').forEach(r => {
     r.classList.toggle('selected-row', r.dataset.rowNumber === String(rowNumber));
   });
+}
+
+// ============================================================================
+// 7B. TAB 5: PERSEBARAN SEMUA ARTIS (1.226 ARTIS) & ARTIST INSPECTOR
+// ============================================================================
+function buildArtistIndex() {
+  const songs = state.data?.data_lagu || [];
+  const map = new Map();
+
+  for (const s of songs) {
+    const name = s.Artist || 'Tidak Diketahui';
+    if (!map.has(name)) {
+      map.set(name, {
+        artist: name,
+        songs: [],
+        totalSongs: 0,
+        c0: 0,
+        c1: 0,
+        c2: 0,
+        bestPeak: 200,
+        maxWeeks: 0,
+        totalWeeks: 0,
+        top10Sum: 0,
+        top10Songs: 0
+      });
+    }
+    const item = map.get(name);
+    item.songs.push(s);
+    item.totalSongs += 1;
+    if (s.Cluster === 0) item.c0 += 1;
+    else if (s.Cluster === 1) item.c1 += 1;
+    else if (s.Cluster === 2) item.c2 += 1;
+
+    if (s.Peak_Rank < item.bestPeak) item.bestPeak = s.Peak_Rank;
+    if (s.Weeks_on_Chart > item.maxWeeks) item.maxWeeks = s.Weeks_on_Chart;
+    item.totalWeeks += Number(s.Weeks_on_Chart) || 0;
+    item.top10Sum += Number(s.Top10_Share) || 0;
+    if (Number(s.Top10_Share) > 0) item.top10Songs += 1;
+  }
+
+  state.allArtists = Array.from(map.values()).map(a => {
+    a.songs.sort((x, y) => (x.Peak_Rank - y.Peak_Rank) || (y.Weeks_on_Chart - x.Weeks_on_Chart));
+    a.clusterCount = (a.c0 > 0 ? 1 : 0) + (a.c1 > 0 ? 1 : 0) + (a.c2 > 0 ? 1 : 0);
+    a.avgTop10 = a.totalSongs > 0 ? a.top10Sum / a.totalSongs : 0;
+    return a;
+  });
+}
+
+function renderArtistDirectoryStats() {
+  const all = state.allArtists;
+  const c0Count = all.filter(a => a.c0 > 0).length;
+  const c1Count = all.filter(a => a.c1 > 0).length;
+  const c2Count = all.filter(a => a.c2 > 0).length;
+  const multiCount = all.filter(a => a.clusterCount >= 2).length;
+
+  const setTxt = (id, v) => { const el = document.getElementById(id); if (el) el.textContent = v; };
+  setTxt('artist-total-badge', `${all.length.toLocaleString('id-ID')} Artis Unik`);
+  setTxt('artist-stat-c0', c0Count.toLocaleString('id-ID'));
+  setTxt('artist-stat-c1', c1Count.toLocaleString('id-ID'));
+  setTxt('artist-stat-c2', c2Count.toLocaleString('id-ID'));
+  setTxt('artist-stat-multi', multiCount.toLocaleString('id-ID'));
+}
+
+function updateArtistToolbarUI() {
+  const btnClear = document.getElementById('btn-clear-artist-search');
+  const btnReset = document.getElementById('btn-reset-artist-filters');
+
+  if (btnClear) btnClear.classList.toggle('hidden', state.artistSearchQuery.trim() === '');
+
+  const hasFilter =
+    state.artistSearchQuery.trim() !== '' ||
+    state.artistClusterFilter !== 'all' ||
+    state.artistSortBy !== 'songs_desc';
+
+  if (btnReset) btnReset.classList.toggle('hidden', !hasFilter);
+}
+
+function applyArtistFilterAndSort() {
+  let list = [...state.allArtists];
+
+  if (state.artistClusterFilter === '0') list = list.filter(a => a.c0 > 0);
+  else if (state.artistClusterFilter === '1') list = list.filter(a => a.c1 > 0);
+  else if (state.artistClusterFilter === '2') list = list.filter(a => a.c2 > 0);
+  else if (state.artistClusterFilter === 'multi') list = list.filter(a => a.clusterCount >= 2);
+
+  if (state.artistSearchQuery.trim() !== '') {
+    const q = state.artistSearchQuery.toLowerCase().trim();
+    list = list.filter(a => a.artist.toLowerCase().includes(q));
+  }
+
+  list.sort((a, b) => {
+    switch (state.artistSortBy) {
+      case 'peak_asc':
+        return (a.bestPeak - b.bestPeak) || (b.totalSongs - a.totalSongs);
+      case 'weeks_desc':
+        return (b.maxWeeks - a.maxWeeks) || (b.totalSongs - a.totalSongs);
+      case 'top10_desc':
+        return (b.c1 - a.c1) || (b.avgTop10 - a.avgTop10) || (b.totalSongs - a.totalSongs);
+      case 'name_asc':
+        return a.artist.localeCompare(b.artist);
+      case 'songs_desc':
+      default:
+        return (b.totalSongs - a.totalSongs) || (a.bestPeak - b.bestPeak);
+    }
+  });
+
+  state.filteredArtists = list;
+  state.artistPage = 1;
+  updateArtistToolbarUI();
+  renderArtistsTable();
+}
+
+function resetArtistFilters() {
+  state.artistSearchQuery = '';
+  state.artistClusterFilter = 'all';
+  state.artistSortBy = 'songs_desc';
+
+  const inp = document.getElementById('artist-search-input');
+  const selC = document.getElementById('artist-cluster-filter');
+  const selS = document.getElementById('artist-sort-select');
+  if (inp) inp.value = '';
+  if (selC) selC.value = 'all';
+  if (selS) selS.value = 'songs_desc';
+
+  applyArtistFilterAndSort();
+}
+
+function renderArtistsTable() {
+  const tbody = document.getElementById('tbody-artists');
+  const countEl = document.getElementById('artist-count-indicator');
+  const pageInfo = document.getElementById('artist-page-info');
+  const btnPrev = document.getElementById('btn-artist-prev');
+  const btnNext = document.getElementById('btn-artist-next');
+  if (!tbody) return;
+
+  const total = state.filteredArtists.length;
+  const totalPages = Math.ceil(total / state.artistPageSize) || 1;
+  if (state.artistPage > totalPages) state.artistPage = totalPages;
+
+  const startIdx = (state.artistPage - 1) * state.artistPageSize;
+  const endIdx = Math.min(startIdx + state.artistPageSize, total);
+  const pageData = state.filteredArtists.slice(startIdx, endIdx);
+
+  if (countEl) {
+    countEl.textContent = total === 0
+      ? 'Menampilkan 0 dari 0 artis'
+      : `Menampilkan ${startIdx + 1}–${endIdx} dari ${total.toLocaleString('id-ID')} artis`;
+  }
+  if (pageInfo) {
+    pageInfo.textContent = `Halaman ${total === 0 ? 0 : state.artistPage} dari ${total === 0 ? 0 : totalPages}`;
+  }
+  if (btnPrev) btnPrev.disabled = state.artistPage <= 1 || total === 0;
+  if (btnNext) btnNext.disabled = state.artistPage >= totalPages || total === 0;
+
+  tbody.innerHTML = '';
+
+  if (pageData.length === 0) {
+    tbody.innerHTML = `
+      <tr>
+        <td colspan="7" class="text-center py-10 space-y-2">
+          <div class="text-sm text-[var(--text-muted)]">Artis tidak ditemukan untuk filter atau kata kunci tersebut.</div>
+          <button type="button" id="btn-empty-artist-reset" class="px-3 py-1.5 rounded-lg bg-purple-500/15 text-purple-400 hover:bg-purple-500 hover:text-white text-xs font-semibold transition-colors cursor-pointer">
+            Reset Filter Artis
+          </button>
+        </td>
+      </tr>
+    `;
+    document.getElementById('btn-empty-artist-reset')?.addEventListener('click', resetArtistFilters);
+    return;
+  }
+
+  pageData.forEach((a, idx) => {
+    const rank = startIdx + idx + 1;
+    const safeName = escapeHtml(a.artist);
+    const initials = escapeHtml(a.artist.slice(0, 2).toUpperCase());
+    const p0 = (a.c0 / a.totalSongs) * 100;
+    const p1 = (a.c1 / a.totalSongs) * 100;
+    const p2 = (a.c2 / a.totalSongs) * 100;
+
+    const tr = document.createElement('tr');
+    tr.className = 'hover:bg-[var(--bg-card-hover)] transition-colors';
+    if (state.selectedArtistName === a.artist) tr.classList.add('selected-row');
+
+    tr.innerHTML = `
+      <td class="text-center text-[var(--text-muted)] font-mono text-xs">${rank}</td>
+      <td>
+        <div class="flex items-center gap-2.5">
+          <div class="w-8 h-8 rounded-full bg-purple-500/15 text-purple-400 border border-purple-500/25 flex items-center justify-center font-bold text-xs shrink-0">
+            ${initials}
+          </div>
+          <div class="truncate max-w-[180px] sm:max-w-[240px]">
+            <div class="font-bold text-xs sm:text-sm text-[var(--text-primary)] truncate" title="${safeName}">${safeName}</div>
+            <div class="text-[11px] text-[var(--text-secondary)]">${a.clusterCount} segmen klaster</div>
+          </div>
+        </div>
+      </td>
+      <td class="text-center font-mono text-xs font-extrabold text-emerald-500">${a.totalSongs}</td>
+      <td>
+        <div class="space-y-1 min-w-[145px]">
+          <div class="w-full h-2 rounded-full overflow-hidden flex bg-[var(--border-color)]">
+            ${p0 > 0 ? `<div class="bg-blue-500 h-full" style="width:${p0}%" title="Klaster 0: ${a.c0} lagu"></div>` : ''}
+            ${p1 > 0 ? `<div class="bg-emerald-500 h-full" style="width:${p1}%" title="Klaster 1: ${a.c1} lagu"></div>` : ''}
+            ${p2 > 0 ? `<div class="bg-amber-500 h-full" style="width:${p2}%" title="Klaster 2: ${a.c2} lagu"></div>` : ''}
+          </div>
+          <div class="flex items-center gap-1.5 text-[10px] font-mono">
+            ${a.c0 > 0 ? `<span class="text-blue-500 font-bold">C0:${a.c0}</span>` : ''}
+            ${a.c1 > 0 ? `<span class="text-emerald-500 font-bold">C1:${a.c1}</span>` : ''}
+            ${a.c2 > 0 ? `<span class="text-amber-500 font-bold">C2:${a.c2}</span>` : ''}
+          </div>
+        </div>
+      </td>
+      <td class="text-right font-mono text-xs ${a.bestPeak <= 10 ? 'text-emerald-500 font-bold' : ''}">#${a.bestPeak}</td>
+      <td class="text-right font-mono text-xs font-semibold">${a.maxWeeks} Mg</td>
+      <td class="text-center">
+        <button type="button" class="p-1.5 rounded-lg hover:bg-purple-500/15 text-purple-400 transition-colors cursor-pointer" title="Lihat Detail Artis">
+          <i data-lucide="chevron-right" class="w-4 h-4"></i>
+        </button>
+      </td>
+    `;
+
+    tr.addEventListener('click', () => {
+      document.querySelectorAll('#tbody-artists tr').forEach(r => r.classList.remove('selected-row'));
+      tr.classList.add('selected-row');
+      inspectArtist(a);
+      scrollToInspectorIfMobile();
+    });
+
+    tbody.appendChild(tr);
+  });
+
+  if (typeof lucide !== 'undefined') lucide.createIcons();
+}
+
+function inspectArtist(artistNameOrObj) {
+  const artistObj = typeof artistNameOrObj === 'string'
+    ? state.allArtists.find(a => a.artist === artistNameOrObj)
+    : artistNameOrObj;
+
+  if (!artistObj) return;
+
+  state.selectedArtistName = artistObj.artist;
+
+  const defaultView = document.getElementById('inspector-default-view');
+  const songView = document.getElementById('inspector-song-view');
+  if (!defaultView || !songView) return;
+
+  defaultView.classList.add('hidden');
+  songView.classList.remove('hidden');
+
+  const safeName = escapeHtml(artistObj.artist);
+  const initials = escapeHtml(artistObj.artist.slice(0, 2).toUpperCase());
+  const p0 = Math.round((artistObj.c0 / artistObj.totalSongs) * 100);
+  const p1 = Math.round((artistObj.c1 / artistObj.totalSongs) * 100);
+  const p2 = Math.round((artistObj.c2 / artistObj.totalSongs) * 100);
+
+  const topTracks = artistObj.songs.slice(0, 12);
+  const tracksHtml = topTracks.map((s, idx) => {
+    const cInfo = CLUSTER_META[s.Cluster] || CLUSTER_META[0];
+    return `
+      <div class="inspector-artist-song flex items-center justify-between gap-2 px-2.5 py-2 rounded-lg bg-[var(--bg-canvas)] border border-[var(--border-color)] hover:border-emerald-500/60 transition-all cursor-pointer" data-row-num="${s.Row_Number}">
+        <div class="flex items-center gap-2 min-w-0 flex-1">
+          <button type="button" class="inspector-artist-play w-6 h-6 rounded-md bg-emerald-500/15 hover:bg-emerald-500 text-emerald-500 hover:text-black flex items-center justify-center shrink-0 transition-colors cursor-pointer" data-row-num="${s.Row_Number}" title="Putar Preview 30s">
+            <i data-lucide="play" class="w-3 h-3 fill-current"></i>
+          </button>
+          <div class="min-w-0">
+            <div class="text-xs font-bold truncate" title="${escapeHtml(s.Title)}">${idx + 1}. ${escapeHtml(s.Title)}</div>
+            <div class="text-[10px] text-[var(--text-secondary)] flex items-center gap-1.5">
+              <span class="${cInfo.badgeClass} px-1.5 rounded-full">${cInfo.code}</span>
+              <span>${s.Weeks_on_Chart} mg</span>
+            </div>
+          </div>
+        </div>
+        <span class="text-[11px] font-mono font-bold ${cInfo.accentText} shrink-0">#${s.Peak_Rank}</span>
+      </div>
+    `;
+  }).join('');
+
+  songView.innerHTML = `
+    <div class="flex items-center justify-between gap-2">
+      <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-purple-500/15 text-purple-400 border border-purple-500/30">
+        Profil Artis
+      </span>
+      <button type="button" id="btn-close-inspector" class="text-xs text-[var(--text-muted)] hover:text-[var(--text-primary)] flex items-center gap-1 transition-colors cursor-pointer">
+        <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i> Reset
+      </button>
+    </div>
+
+    <div class="relative w-full py-5 rounded-2xl overflow-hidden bg-gradient-to-tr from-purple-950 via-slate-900 to-emerald-950 flex flex-col items-center justify-center border border-white/10 shadow-lg gap-2">
+      <div class="w-16 h-16 rounded-full bg-white/10 backdrop-blur-md border-2 border-purple-400/40 flex items-center justify-center text-white font-black text-xl shadow-md">
+        ${initials}
+      </div>
+      <div class="text-center px-4">
+        <h3 class="text-white font-extrabold text-base leading-tight">${safeName}</h3>
+        <div class="text-xs text-white/75 mt-0.5">${artistObj.totalSongs} Lagu di Chart • Peak #${artistObj.bestPeak} • Maks ${artistObj.maxWeeks} mg</div>
+      </div>
+    </div>
+
+    <!-- Komposisi Klaster Artis -->
+    <div class="space-y-2 text-xs pt-1 border-t border-[var(--border-color)]">
+      <div class="flex items-center justify-between font-semibold">
+        <span class="text-[var(--text-secondary)]">Sebaran Lagu per Klaster</span>
+        <span class="font-mono text-purple-400">${artistObj.clusterCount} Segmen</span>
+      </div>
+      <div class="w-full h-2.5 rounded-full overflow-hidden flex bg-[var(--border-color)]">
+        ${p0 > 0 ? `<div class="bg-blue-500 h-full" style="width:${p0}%"></div>` : ''}
+        ${p1 > 0 ? `<div class="bg-emerald-500 h-full" style="width:${p1}%"></div>` : ''}
+        ${p2 > 0 ? `<div class="bg-amber-500 h-full" style="width:${p2}%"></div>` : ''}
+      </div>
+      <div class="grid grid-cols-3 gap-1.5 text-center text-[11px]">
+        <div class="p-1.5 rounded-lg bg-blue-500/10 border border-blue-500/20">
+          <div class="text-blue-500 font-bold">C0: ${artistObj.c0}</div>
+          <div class="text-[10px] text-[var(--text-muted)]">${p0}%</div>
+        </div>
+        <div class="p-1.5 rounded-lg bg-emerald-500/10 border border-emerald-500/20">
+          <div class="text-emerald-500 font-bold">C1: ${artistObj.c1}</div>
+          <div class="text-[10px] text-[var(--text-muted)]">${p1}%</div>
+        </div>
+        <div class="p-1.5 rounded-lg bg-amber-500/10 border border-amber-500/20">
+          <div class="text-amber-500 font-bold">C2: ${artistObj.c2}</div>
+          <div class="text-[10px] text-[var(--text-muted)]">${p2}%</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Daftar Lagu Artis -->
+    <div class="space-y-1.5">
+      <div class="doc-caption font-bold uppercase tracking-wider text-[var(--text-secondary)]">
+        Lagu di Chart (${Math.min(12, artistObj.totalSongs)} dari ${artistObj.totalSongs} • Klik Lagu / Play):
+      </div>
+      <div class="space-y-1.5 max-h-[260px] overflow-y-auto pr-1">
+        ${tracksHtml}
+      </div>
+    </div>
+
+    <button type="button" id="btn-open-artist-in-songs" class="w-full py-2.5 px-3 rounded-xl bg-emerald-500 text-black font-bold text-xs hover:bg-emerald-400 transition-colors flex items-center justify-center gap-1.5 cursor-pointer">
+      <i data-lucide="list-music" class="w-4 h-4"></i>
+      Lihat Semua ${artistObj.totalSongs} Lagu di Daftar Lagu →
+    </button>
+  `;
+
+  document.getElementById('btn-close-inspector')?.addEventListener('click', resetInspectorToDefault);
+
+  document.getElementById('btn-open-artist-in-songs')?.addEventListener('click', () => {
+    const searchInput = document.getElementById('search-input');
+    const filterSelect = document.getElementById('filter-cluster-select');
+    state.searchQuery = artistObj.artist;
+    state.activeFilterCluster = 'all';
+    if (searchInput) searchInput.value = artistObj.artist;
+    if (filterSelect) filterSelect.value = 'all';
+    applyFilterAndSort();
+    if (typeof window.switchTab === 'function') window.switchTab('lagu');
+  });
+
+  songView.querySelectorAll('.inspector-artist-play').forEach(btn => {
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const rn = Number(btn.getAttribute('data-row-num'));
+      const found = state.data?.data_lagu?.find(s => s.Row_Number === rn);
+      if (found) {
+        inspectSong(found);
+        playSongPreview(found);
+      }
+    });
+  });
+
+  songView.querySelectorAll('.inspector-artist-song').forEach(el => {
+    el.addEventListener('click', () => {
+      const rn = Number(el.getAttribute('data-row-num'));
+      const found = state.data?.data_lagu?.find(s => s.Row_Number === rn);
+      if (found) inspectSong(found);
+    });
+  });
+
+  if (typeof lucide !== 'undefined') lucide.createIcons();
 }
 
 // ============================================================================
@@ -1019,6 +1697,10 @@ function inspectSong(song) {
   const top10Percent = Math.min(100, Math.round((song.Top10_Share / 0.3) * 100));
   const safeTitle = escapeHtml(song.Title);
   const safeArtist = escapeHtml(song.Artist);
+  const trackKey = getSongTrackKey(song);
+  const cachedMedia = state.player.previewCache.get(trackKey);
+  const isThisPlaying = state.player.isPlaying && state.player.loadedTrackKey === trackKey;
+  const spotifyUrl = getSpotifySearchUrl(song);
 
   songView.innerHTML = `
     <div class="flex items-center justify-between gap-2">
@@ -1030,14 +1712,37 @@ function inspectSong(song) {
       </button>
     </div>
 
-    <div class="relative w-full h-48 rounded-2xl overflow-hidden bg-gradient-to-tr ${cInfo.gradient} flex items-center justify-center border border-white/10 shadow-lg">
-      <div id="inspector-vinyl" class="w-32 h-32 rounded-full border-4 border-emerald-500/20 flex items-center justify-center animate-spin-slow ${state.player.isPlaying ? '' : 'paused'}">
-        <div class="w-20 h-20 rounded-full bg-emerald-500/10 border-2 border-emerald-500/30 flex items-center justify-center">
-          <i data-lucide="disc-3" class="w-10 h-10 text-emerald-400"></i>
-        </div>
+    <div id="inspector-cover-box" class="relative w-full h-56 rounded-2xl overflow-hidden bg-gradient-to-tr ${cInfo.gradient} flex items-center justify-center border border-white/15 shadow-xl">
+      <!-- Ambient Blurred Album Art Backdrop -->
+      <div id="inspector-vinyl-backdrop" class="vinyl-backdrop-blur" style="${cachedMedia?.artworkUrl ? `background-image: url('${escapeHtml(cachedMedia.artworkUrl)}');` : ''}"></div>
+      <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-black/30 pointer-events-none"></div>
+
+      <!-- Top-Left Live Playing Indicator -->
+      <div id="inspector-playing-badge" class="${isThisPlaying ? 'inline-flex' : 'hidden'} absolute top-3 left-3 z-10 items-center gap-1.5 px-2.5 py-1 rounded-full bg-black/60 backdrop-blur-md border border-emerald-500/30 text-[10px] font-bold text-emerald-400">
+        <span id="inspector-eq-bars" class="eq-bars ${isThisPlaying ? '' : 'paused'}"><span></span><span></span><span></span></span>
+        <span>Memutar</span>
       </div>
 
-      <div class="absolute bottom-3 left-3 right-3 flex items-center justify-between px-3 py-1.5 rounded-xl bg-black/70 backdrop-blur-md border border-white/10 text-xs">
+      <!-- Minimalist Turntable Tonearm -->
+      <div id="inspector-tonearm" class="vinyl-tonearm ${isThisPlaying ? 'playing' : ''}">
+        <div class="vinyl-tonearm-pivot"></div>
+        <div class="vinyl-tonearm-rod"></div>
+        <div class="vinyl-tonearm-head"></div>
+      </div>
+
+      <!-- Spinning Glossy Vinyl Record with Circular Album Art Label -->
+      <div id="inspector-vinyl" class="vinyl-record animate-spin-vinyl ${isThisPlaying ? '' : 'paused'} -mt-5">
+        <div id="inspector-vinyl-label" class="vinyl-label">
+          ${
+            cachedMedia?.artworkUrl
+              ? `<img src="${escapeHtml(cachedMedia.artworkUrl)}" alt="${safeTitle}" />`
+              : `<i data-lucide="disc-3" class="w-9 h-9 text-emerald-400"></i>`
+          }
+        </div>
+        <div class="vinyl-spindle"></div>
+      </div>
+
+      <div class="absolute bottom-3 left-3 right-3 z-10 flex items-center justify-between px-3 py-1.5 rounded-xl bg-black/65 backdrop-blur-md border border-white/10 text-xs">
         <span class="text-white font-bold truncate pr-2">${safeArtist}</span>
         <span class="text-emerald-400 font-bold shrink-0 font-mono">#${song.Peak_Rank} Peak</span>
       </div>
@@ -1050,6 +1755,18 @@ function inspectSong(song) {
       <p class="doc-body-sm mt-0.5 font-medium">
         ${safeArtist}
       </p>
+    </div>
+
+    <!-- Tombol Putar Audio Preview 30s & Buka di Spotify -->
+    <div class="grid grid-cols-2 gap-2">
+      <button type="button" id="btn-inspector-play" class="py-2 px-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-black font-bold text-xs transition-colors flex items-center justify-center gap-1.5 cursor-pointer shadow-sm">
+        <i data-lucide="${isThisPlaying ? 'pause' : 'play'}" class="w-3.5 h-3.5 fill-black"></i>
+        <span>${isThisPlaying ? 'Jeda Audio' : 'Putar 30s'}</span>
+      </button>
+      <a href="${spotifyUrl}" target="_blank" rel="noopener noreferrer" class="py-2 px-3 rounded-xl border border-[var(--border-color)] bg-[var(--bg-card)] hover:border-emerald-500/60 hover:text-emerald-500 text-xs font-bold transition-colors flex items-center justify-center gap-1.5">
+        <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+        <span>Spotify</span>
+      </a>
     </div>
 
     <div class="space-y-3 text-xs pt-2 border-t border-[var(--border-color)]">
@@ -1095,19 +1812,270 @@ function inspectSong(song) {
     </div>
   `;
 
-  updatePlayerBarInfo(song);
+  updatePlayerBarInfo(song, cachedMedia?.artworkUrl || null);
   highlightSelectedRow(song.Row_Number);
 
   document.getElementById('btn-close-inspector')?.addEventListener('click', resetInspectorToDefault);
   document.getElementById('btn-view-song-cluster')?.addEventListener('click', () => inspectCluster(song.Cluster));
+  document.getElementById('btn-inspector-play')?.addEventListener('click', () => {
+    if (state.player.loadedTrackKey === trackKey && state.player.audio && state.player.audio.src) {
+      togglePlayPause();
+    } else {
+      playSongPreview(song);
+    }
+  });
+
+  // Prefetch cover art & preview metadata silently in background so album art appears quickly
+  if (!cachedMedia) {
+    fetchItunesPreview(song.Artist, song.Title).then(media => {
+      if (media && state.selectedSong && getSongTrackKey(state.selectedSong) === trackKey) {
+        applyArtworkToUI(media.artworkUrl, song.Title);
+      }
+    });
+  }
 
   if (typeof lucide !== 'undefined') lucide.createIcons();
 }
 
 // ============================================================================
-// 9. INTERACTIVE MINI MUSIC PLAYER BAR
+// 9. REAL 30-SECOND AUDIO PREVIEW ENGINE (iTunes Search API + HTML5 Audio)
 // ============================================================================
+function getSongTrackKey(song) {
+  return `${String(song?.Artist || '').trim().toLowerCase()}|||${String(song?.Title || '').trim().toLowerCase()}`;
+}
+
+function getSpotifySearchUrl(song) {
+  const query = `${song?.Artist || ''} ${song?.Title || ''}`.trim();
+  return `https://open.spotify.com/search/${encodeURIComponent(query)}`;
+}
+
+function initAudioElement() {
+  if (state.player.audio) return state.player.audio;
+
+  const audio = new Audio();
+  audio.preload = 'auto';
+  audio.volume = state.player.volume;
+
+  audio.addEventListener('loadedmetadata', () => {
+    if (isFinite(audio.duration) && audio.duration > 0) {
+      state.player.durationSec = audio.duration;
+      updatePlayerProgressUI();
+    }
+  });
+
+  audio.addEventListener('timeupdate', () => {
+    if (isFinite(audio.duration) && audio.duration > 0) {
+      state.player.durationSec = audio.duration;
+      state.player.progress = (audio.currentTime / audio.duration) * 100;
+      updatePlayerProgressUI();
+    }
+  });
+
+  audio.addEventListener('play', () => {
+    state.player.isPlaying = true;
+    state.player.isLoading = false;
+    syncPlayerSpinAndButtonUI();
+  });
+
+  audio.addEventListener('pause', () => {
+    state.player.isPlaying = false;
+    syncPlayerSpinAndButtonUI();
+  });
+
+  audio.addEventListener('ended', () => {
+    if (state.player.repeat) {
+      audio.currentTime = 0;
+      audio.play().catch(() => {});
+    } else {
+      state.player.isPlaying = false;
+      state.player.progress = 0;
+      updatePlayerProgressUI();
+      stepPlayerTrack(1, true);
+    }
+  });
+
+  audio.addEventListener('error', () => {
+    state.player.isPlaying = false;
+    state.player.isLoading = false;
+    setPlayerAudioStatus('Audio gagal diputar — klik Buka di Spotify', true);
+    syncPlayerSpinAndButtonUI();
+  });
+
+  state.player.audio = audio;
+  return audio;
+}
+
+function cleanSearchTerm(str) {
+  return String(str || '')
+    .replace(/\(feat\.?[^)]*\)/gi, '')
+    .replace(/\[[^\]]*\]/g, '')
+    .replace(/\s*-\s*(remaster|edit|radio|live|acoustic|kr ver|jp ver|sped up).*$/i, '')
+    .replace(/[^\p{L}\p{N}\s]/gu, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function jsonpFetch(url, timeoutMs = 6000) {
+  return new Promise((resolve, reject) => {
+    const cbName = `__itunesCb_${Date.now()}_${Math.floor(Math.random() * 100000)}`;
+    const script = document.createElement('script');
+    let settled = false;
+
+    const cleanup = () => {
+      if (script.parentNode) script.parentNode.removeChild(script);
+      try { delete window[cbName]; } catch (_) { window[cbName] = undefined; }
+    };
+
+    const timer = setTimeout(() => {
+      if (!settled) {
+        settled = true;
+        cleanup();
+        reject(new Error('JSONP timeout'));
+      }
+    }, timeoutMs);
+
+    window[cbName] = (payload) => {
+      if (!settled) {
+        settled = true;
+        clearTimeout(timer);
+        cleanup();
+        resolve(payload);
+      }
+    };
+
+    script.onerror = () => {
+      if (!settled) {
+        settled = true;
+        clearTimeout(timer);
+        cleanup();
+        reject(new Error('JSONP script error'));
+      }
+    };
+
+    script.src = `${url}&callback=${cbName}`;
+    document.head.appendChild(script);
+  });
+}
+
+async function queryItunesEndpoint(term, country) {
+  const url = `https://itunes.apple.com/search?term=${encodeURIComponent(term)}&media=music&entity=song&limit=6&country=${country}`;
+  try {
+    const resp = await fetch(url);
+    if (resp.ok) return await resp.json();
+  } catch (_) {
+    // Fallback to JSONP if browser blocks CORS
+  }
+  return await jsonpFetch(url);
+}
+
+function pickBestItunesTrack(results, artist, title) {
+  if (!Array.isArray(results) || results.length === 0) return null;
+  const withPreview = results.filter(r => r && r.previewUrl);
+  if (withPreview.length === 0) return null;
+
+  const normArtist = cleanSearchTerm(artist).toLowerCase();
+  const normTitle = cleanSearchTerm(title).toLowerCase();
+
+  let best = withPreview[0];
+  let bestScore = -1;
+
+  for (const item of withPreview) {
+    const rArtist = String(item.artistName || '').toLowerCase();
+    const rTitle = String(item.trackName || '').toLowerCase();
+    let score = 0;
+    if (normTitle && rTitle.includes(normTitle)) score += 5;
+    if (normTitle && normTitle.includes(rTitle)) score += 3;
+    if (normArtist && rArtist.includes(normArtist)) score += 4;
+    if (normArtist && normArtist.includes(rArtist)) score += 2;
+    if (score > bestScore) {
+      bestScore = score;
+      best = item;
+    }
+  }
+
+  return {
+    previewUrl: String(best.previewUrl).replace(/^http:\/\//i, 'https://'),
+    artworkUrl: best.artworkUrl100
+      ? String(best.artworkUrl100).replace(/^http:\/\//i, 'https://').replace('100x100bb', '400x400bb')
+      : null,
+    trackName: best.trackName || title,
+    artistName: best.artistName || artist
+  };
+}
+
+async function fetchItunesPreview(artist, title) {
+  const key = getSongTrackKey({ Artist: artist, Title: title });
+  if (state.player.previewCache.has(key)) {
+    return state.player.previewCache.get(key);
+  }
+
+  const primaryTerm = `${cleanSearchTerm(artist)} ${cleanSearchTerm(title)}`.trim();
+  const fallbackTerm = cleanSearchTerm(title);
+
+  const attempts = [
+    { term: primaryTerm, country: 'ID' },
+    { term: primaryTerm, country: 'US' },
+    { term: fallbackTerm, country: 'ID' }
+  ];
+
+  for (const { term, country } of attempts) {
+    if (!term) continue;
+    try {
+      const payload = await queryItunesEndpoint(term, country);
+      const match = pickBestItunesTrack(payload?.results, artist, title);
+      if (match) {
+        state.player.previewCache.set(key, match);
+        return match;
+      }
+    } catch (_) {
+      // try next attempt
+    }
+  }
+
+  state.player.previewCache.set(key, null);
+  return null;
+}
+
+function setPlayerAudioStatus(message, isWarning = false) {
+  const statusEl = document.getElementById('player-audio-status');
+  if (!statusEl) return;
+  if (!message) {
+    statusEl.classList.add('hidden');
+    statusEl.textContent = '';
+    return;
+  }
+  statusEl.textContent = message;
+  statusEl.className = `text-[10px] font-semibold truncate ${isWarning ? 'text-amber-500' : 'text-emerald-500'}`;
+  statusEl.classList.remove('hidden');
+}
+
+function applyArtworkToUI(artworkUrl, songTitle) {
+  if (!artworkUrl) return;
+  const safeArt = escapeHtml(artworkUrl);
+  const safeTitle = escapeHtml(songTitle || 'Album Cover');
+
+  const playerCoverWrap = document.getElementById('player-cover-wrap');
+  if (playerCoverWrap) {
+    playerCoverWrap.innerHTML = `
+      <div id="player-disc-icon" class="mini-vinyl-disc animate-spin-vinyl ${state.player.isPlaying ? '' : 'paused'}">
+        <img src="${safeArt}" alt="${safeTitle}" />
+      </div>
+    `;
+  }
+
+  const backdrop = document.getElementById('inspector-vinyl-backdrop');
+  if (backdrop) {
+    backdrop.style.backgroundImage = `url('${artworkUrl.replace(/'/g, "\\'")}')`;
+  }
+
+  const vinylLabel = document.getElementById('inspector-vinyl-label');
+  if (vinylLabel) {
+    vinylLabel.innerHTML = `<img src="${safeArt}" alt="${safeTitle}" />`;
+  }
+}
+
 function syncInitialPlayerSong() {
+  initAudioElement();
   const songs = state.data?.data_lagu;
   if (!songs || songs.length === 0) return;
 
@@ -1121,13 +2089,30 @@ function syncInitialPlayerSong() {
   updatePlayerProgressUI();
 }
 
-function updatePlayerBarInfo(song) {
+function updatePlayerBarInfo(song, artworkUrl = null) {
   if (!song) return;
   const cInfo = CLUSTER_META[song.Cluster] || CLUSTER_META[0];
   const playerTitle = document.getElementById('player-title');
   const playerArtist = document.getElementById('player-artist');
+  const spotifyLink = document.getElementById('player-spotify-link');
+  const playerCoverWrap = document.getElementById('player-cover-wrap');
+
   if (playerTitle) playerTitle.textContent = song.Title;
   if (playerArtist) playerArtist.textContent = `${song.Artist} • ${cInfo.name}`;
+  if (spotifyLink) spotifyLink.href = getSpotifySearchUrl(song);
+
+  if (playerCoverWrap) {
+    if (artworkUrl) {
+      playerCoverWrap.innerHTML = `
+        <div id="player-disc-icon" class="mini-vinyl-disc animate-spin-vinyl ${state.player.isPlaying ? '' : 'paused'}">
+          <img src="${escapeHtml(artworkUrl)}" alt="${escapeHtml(song.Title)}" />
+        </div>
+      `;
+    } else {
+      playerCoverWrap.innerHTML = `<i id="player-disc-icon" data-lucide="disc" class="w-5 h-5 animate-spin-vinyl ${state.player.isPlaying ? '' : 'paused'}"></i>`;
+      if (typeof lucide !== 'undefined') lucide.createIcons();
+    }
+  }
 }
 
 function updatePlayerProgressUI() {
@@ -1135,7 +2120,7 @@ function updatePlayerProgressUI() {
   const curEl = document.getElementById('player-time-current');
   const totEl = document.getElementById('player-time-total');
 
-  if (fill) fill.style.width = `${state.player.progress}%`;
+  if (fill) fill.style.width = `${Math.min(100, Math.max(0, state.player.progress))}%`;
   if (curEl) curEl.textContent = formatTime((state.player.progress / 100) * state.player.durationSec);
   if (totEl) totEl.textContent = formatTime(state.player.durationSec);
 }
@@ -1144,50 +2129,120 @@ function syncPlayerSpinAndButtonUI() {
   const toggleBtn = document.getElementById('player-toggle-btn');
   const playerDisc = document.getElementById('player-disc-icon');
   const inspectorVinyl = document.getElementById('inspector-vinyl');
+  const inspectorTonearm = document.getElementById('inspector-tonearm');
+  const inspectorBadge = document.getElementById('inspector-playing-badge');
+  const inspectorEq = document.getElementById('inspector-eq-bars');
+  const inspectorPlayBtn = document.getElementById('btn-inspector-play');
+
+  const isSameTrack = state.selectedSong && state.player.loadedTrackKey === getSongTrackKey(state.selectedSong);
+  const isInspectorPlaying = Boolean(state.player.isPlaying && isSameTrack);
 
   if (toggleBtn) {
-    toggleBtn.innerHTML = state.player.isPlaying
-      ? '<i data-lucide="pause" class="w-3.5 h-3.5 fill-black"></i>'
-      : '<i data-lucide="play" class="w-3.5 h-3.5 fill-black"></i>';
-    if (typeof lucide !== 'undefined') lucide.createIcons();
-  }
-
-  if (playerDisc) playerDisc.classList.toggle('paused', !state.player.isPlaying);
-  if (inspectorVinyl) inspectorVinyl.classList.toggle('paused', !state.player.isPlaying);
-}
-
-function togglePlayPause() {
-  state.player.isPlaying = !state.player.isPlaying;
-
-  if (state.player.isPlaying) {
-    if (state.player.timerId) clearInterval(state.player.timerId);
-    state.player.timerId = setInterval(() => {
-      state.player.progress += 100 / state.player.durationSec;
-      if (state.player.progress >= 100) {
-        if (state.player.repeat) {
-          state.player.progress = 0;
-        } else {
-          state.player.progress = 0;
-          stepPlayerTrack(1);
-        }
-      }
-      updatePlayerProgressUI();
-    }, 1000);
-  } else {
-    if (state.player.timerId) {
-      clearInterval(state.player.timerId);
-      state.player.timerId = null;
+    if (state.player.isLoading) {
+      toggleBtn.innerHTML = '<i data-lucide="loader-2" class="w-4 h-4 animate-spin"></i>';
+    } else if (state.player.isPlaying) {
+      toggleBtn.innerHTML = '<i data-lucide="pause" class="w-3.5 h-3.5 fill-black"></i>';
+    } else {
+      toggleBtn.innerHTML = '<i data-lucide="play" class="w-3.5 h-3.5 fill-black"></i>';
     }
   }
 
-  syncPlayerSpinAndButtonUI();
+  if (inspectorPlayBtn && state.selectedSong) {
+    if (state.player.isLoading && isSameTrack) {
+      inspectorPlayBtn.innerHTML = '<i data-lucide="loader-2" class="w-3.5 h-3.5 animate-spin"></i><span>Memuat...</span>';
+    } else if (isInspectorPlaying) {
+      inspectorPlayBtn.innerHTML = '<i data-lucide="pause" class="w-3.5 h-3.5 fill-black"></i><span>Jeda Audio</span>';
+    } else {
+      inspectorPlayBtn.innerHTML = '<i data-lucide="play" class="w-3.5 h-3.5 fill-black"></i><span>Putar 30s</span>';
+    }
+  }
+
+  if (playerDisc) playerDisc.classList.toggle('paused', !state.player.isPlaying);
+  if (inspectorVinyl) inspectorVinyl.classList.toggle('paused', !isInspectorPlaying);
+  if (inspectorTonearm) inspectorTonearm.classList.toggle('playing', isInspectorPlaying);
+  if (inspectorEq) inspectorEq.classList.toggle('paused', !isInspectorPlaying);
+  if (inspectorBadge) {
+    inspectorBadge.classList.toggle('hidden', !isInspectorPlaying);
+    inspectorBadge.classList.toggle('inline-flex', isInspectorPlaying);
+  }
+  if (typeof lucide !== 'undefined') lucide.createIcons();
 }
 
-function stepPlayerTrack(direction) {
+async function playSongPreview(song) {
+  if (!song) return;
+  const audio = initAudioElement();
+  const trackKey = getSongTrackKey(song);
+  const reqId = ++state.player.requestSeq;
+
+  state.selectedSong = song;
+  state.player.loadedTrackKey = trackKey;
+  state.player.isLoading = true;
+  state.player.progress = 0;
+  state.player.durationSec = 30;
+
+  audio.pause();
+  updatePlayerBarInfo(song, state.player.previewCache.get(trackKey)?.artworkUrl || null);
+  updatePlayerProgressUI();
+  setPlayerAudioStatus('Mencari preview audio 30 detik...');
+  syncPlayerSpinAndButtonUI();
+
+  const media = await fetchItunesPreview(song.Artist, song.Title);
+  if (reqId !== state.player.requestSeq) return; // User switched track before fetch finished
+
+  if (!media || !media.previewUrl) {
+    state.player.isLoading = false;
+    state.player.isPlaying = false;
+    setPlayerAudioStatus('Preview tidak tersedia — klik Buka di Spotify', true);
+    syncPlayerSpinAndButtonUI();
+    return;
+  }
+
+  if (media.artworkUrl) {
+    applyArtworkToUI(media.artworkUrl, song.Title);
+  }
+
+  audio.src = media.previewUrl;
+  audio.volume = state.player.isMuted ? 0 : state.player.volume;
+
+  try {
+    await audio.play();
+    setPlayerAudioStatus('Preview 30 detik • iTunes Audio');
+  } catch (err) {
+    state.player.isLoading = false;
+    state.player.isPlaying = false;
+    setPlayerAudioStatus('Klik tombol Play untuk mulai memutar audio', true);
+    syncPlayerSpinAndButtonUI();
+  }
+}
+
+function togglePlayPause() {
+  const audio = initAudioElement();
+  const currentSong = state.selectedSong;
+  if (!currentSong) return;
+
+  const trackKey = getSongTrackKey(currentSong);
+
+  if (state.player.loadedTrackKey !== trackKey || !audio.src) {
+    playSongPreview(currentSong);
+    return;
+  }
+
+  if (audio.paused) {
+    audio.play().catch(() => {
+      playSongPreview(currentSong);
+    });
+  } else {
+    audio.pause();
+  }
+}
+
+function stepPlayerTrack(direction, autoPlay = null) {
   const pool = state.filteredSongs.length > 0 ? state.filteredSongs : (state.data?.data_lagu || []);
   if (pool.length === 0) return;
 
+  const shouldPlay = autoPlay !== null ? autoPlay : state.player.isPlaying;
   let nextSong;
+
   if (state.player.shuffle) {
     const randIdx = Math.floor(Math.random() * pool.length);
     nextSong = pool[randIdx];
@@ -1204,8 +2259,18 @@ function stepPlayerTrack(direction) {
   if (nextSong) {
     state.player.progress = 0;
     inspectSong(nextSong);
-    updatePlayerProgressUI();
-    syncPlayerSpinAndButtonUI();
+    if (shouldPlay) {
+      playSongPreview(nextSong);
+    } else {
+      if (state.player.audio) {
+        state.player.audio.pause();
+        state.player.audio.removeAttribute('src');
+      }
+      state.player.loadedTrackKey = null;
+      setPlayerAudioStatus('');
+      updatePlayerProgressUI();
+      syncPlayerSpinAndButtonUI();
+    }
   }
 }
 
@@ -1239,6 +2304,83 @@ function setupEventListeners() {
       inspectCluster(cId);
       scrollToInspectorIfMobile();
     });
+  });
+
+  // Tab 1: EDA Segmentasi Detail Pills & Sort Metric
+  document.querySelectorAll('.eda-seg-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const seg = btn.getAttribute('data-seg') || 'all';
+      selectEdaSegment(seg);
+      if (seg !== 'all') {
+        inspectCluster(Number(seg));
+      }
+    });
+  });
+
+  document.getElementById('eda-top10-metric')?.addEventListener('change', (e) => {
+    state.edaTop10Metric = e.target.value;
+    renderEDASegmentExplorer();
+  });
+
+  document.getElementById('btn-eda-goto-all-artists')?.addEventListener('click', () => {
+    if (typeof window.switchTab === 'function') window.switchTab('artis');
+  });
+
+  // Tab 5: Sebaran Semua Artis Controls
+  document.querySelectorAll('.artist-quick-filter').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const val = btn.getAttribute('data-artist-filter') || 'all';
+      state.artistClusterFilter = val;
+      const sel = document.getElementById('artist-cluster-filter');
+      if (sel) sel.value = val;
+      applyArtistFilterAndSort();
+    });
+  });
+
+  const artistSearchInp = document.getElementById('artist-search-input');
+  if (artistSearchInp) {
+    let artDebounce;
+    artistSearchInp.addEventListener('input', (e) => {
+      clearTimeout(artDebounce);
+      artDebounce = setTimeout(() => {
+        state.artistSearchQuery = e.target.value;
+        applyArtistFilterAndSort();
+      }, 200);
+    });
+  }
+
+  document.getElementById('btn-clear-artist-search')?.addEventListener('click', () => {
+    const inp = document.getElementById('artist-search-input');
+    if (inp) { inp.value = ''; inp.focus(); }
+    state.artistSearchQuery = '';
+    applyArtistFilterAndSort();
+  });
+
+  document.getElementById('artist-cluster-filter')?.addEventListener('change', (e) => {
+    state.artistClusterFilter = e.target.value;
+    applyArtistFilterAndSort();
+  });
+
+  document.getElementById('artist-sort-select')?.addEventListener('change', (e) => {
+    state.artistSortBy = e.target.value;
+    applyArtistFilterAndSort();
+  });
+
+  document.getElementById('btn-reset-artist-filters')?.addEventListener('click', resetArtistFilters);
+
+  document.getElementById('btn-artist-prev')?.addEventListener('click', () => {
+    if (state.artistPage > 1) {
+      state.artistPage--;
+      renderArtistsTable();
+    }
+  });
+
+  document.getElementById('btn-artist-next')?.addEventListener('click', () => {
+    const totalPages = Math.ceil(state.filteredArtists.length / state.artistPageSize);
+    if (state.artistPage < totalPages) {
+      state.artistPage++;
+      renderArtistsTable();
+    }
   });
 
   // Tab 2: Model Evaluation Filter Pills
@@ -1386,8 +2528,44 @@ function setupEventListeners() {
   document.getElementById('player-progress-track')?.addEventListener('click', (e) => {
     const rect = e.currentTarget.getBoundingClientRect();
     const clickX = Math.max(0, Math.min(e.clientX - rect.left, rect.width));
-    state.player.progress = (clickX / rect.width) * 100;
+    const ratio = clickX / rect.width;
+    state.player.progress = ratio * 100;
+    if (state.player.audio && isFinite(state.player.audio.duration) && state.player.audio.duration > 0) {
+      state.player.audio.currentTime = ratio * state.player.audio.duration;
+    }
     updatePlayerProgressUI();
+  });
+
+  // Volume Slider & Mute Toggle
+  const volSlider = document.getElementById('player-volume-slider');
+  const muteBtn = document.getElementById('player-mute-btn');
+
+  function updateVolumeIcon() {
+    if (!muteBtn) return;
+    const isSilent = state.player.isMuted || state.player.volume === 0;
+    muteBtn.innerHTML = isSilent
+      ? '<i data-lucide="volume-x" class="w-4 h-4 text-amber-500"></i>'
+      : '<i data-lucide="volume-2" class="w-4 h-4"></i>';
+    if (typeof lucide !== 'undefined') lucide.createIcons();
+  }
+
+  volSlider?.addEventListener('input', (e) => {
+    const val = parseFloat(e.target.value);
+    state.player.volume = isNaN(val) ? 0.8 : val;
+    state.player.isMuted = state.player.volume === 0;
+    if (state.player.audio) state.player.audio.volume = state.player.volume;
+    updateVolumeIcon();
+  });
+
+  muteBtn?.addEventListener('click', () => {
+    state.player.isMuted = !state.player.isMuted;
+    if (state.player.audio) {
+      state.player.audio.volume = state.player.isMuted ? 0 : state.player.volume;
+    }
+    if (volSlider) {
+      volSlider.value = state.player.isMuted ? '0' : String(state.player.volume);
+    }
+    updateVolumeIcon();
   });
 
   document.getElementById('player-song-info')?.addEventListener('click', () => {
@@ -1405,6 +2583,7 @@ function setupEventListeners() {
       await loadDashboardData();
       renderKPIs();
       renderEDAStats();
+      renderEDASegmentExplorer();
       renderEvaluationTable();
       renderCharts();
       applyFilterAndSort();

@@ -48,7 +48,7 @@
   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 
   <!-- Custom CSS (cache-busted) -->
-  <link rel="stylesheet" href="css/custom.css?v=20261210c">
+  <link rel="stylesheet" href="css/custom.css?v=20261214d">
 
   <!-- Instant Theme & Sidebar Initializer (Prevents FOUC) -->
   <script>
@@ -124,6 +124,10 @@
       <button type="button" class="nav-pill whitespace-nowrap" data-tab="lagu">
         <i data-lucide="music" class="w-4 h-4 shrink-0"></i>
         <span>4. Daftar Lagu</span>
+      </button>
+      <button type="button" class="nav-pill whitespace-nowrap" data-tab="artis">
+        <i data-lucide="users" class="w-4 h-4 shrink-0"></i>
+        <span>5. Sebaran Artis</span>
       </button>
     </nav>
 
@@ -287,7 +291,7 @@
           </button>
 
           <!-- KPI 2: Total Artis -->
-          <button type="button" data-goto-tab="lagu" class="kpi-shortcut card-theme rounded-2xl p-4 flex flex-col justify-between text-left hover:-translate-y-0.5 transition-transform cursor-pointer" title="Cari artis di daftar lagu">
+          <button type="button" data-goto-tab="artis" class="kpi-shortcut card-theme rounded-2xl p-4 flex flex-col justify-between text-left hover:-translate-y-0.5 transition-transform cursor-pointer" title="Klik untuk melihat persebaran seluruh 1.226 artis">
             <div class="flex items-center justify-between mb-2 w-full">
               <span class="text-xs font-semibold text-[var(--text-secondary)]">Total Artis</span>
               <div class="w-8 h-8 rounded-full bg-purple-500/10 text-purple-500 flex items-center justify-center">
@@ -296,7 +300,7 @@
             </div>
             <div>
               <div id="kpi-total-artis" class="text-2xl font-extrabold tracking-tight">1.226</div>
-              <div class="doc-caption mt-0.5">Artis lokal & global →</div>
+              <div class="doc-caption mt-0.5">Lihat sebaran artis →</div>
             </div>
           </button>
 
@@ -413,6 +417,108 @@
               </div>
               <div class="relative h-60 flex items-center justify-center">
                 <canvas id="chart-eda-fitur"></canvas>
+              </div>
+            </div>
+          </div>
+
+          <!-- DETAIL PER SEGMENTASI: TOP 10 LAGU & TOP 10 ARTIS -->
+          <div class="card-theme rounded-2xl p-5 space-y-4">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div>
+                <h2 class="doc-h2 flex items-center gap-2">
+                  <i data-lucide="trophy" class="w-5 h-5 text-emerald-500"></i>
+                  Detail per Segmentasi: Top 10 Lagu & Artis
+                </h2>
+                <p class="doc-body-sm">Pilih klaster untuk melihat 10 lagu terbaik dan 10 artis paling mendominasi di setiap segmen.</p>
+              </div>
+
+              <!-- Pill Filter Segmentasi EDA -->
+              <div class="flex items-center gap-1.5 flex-wrap" id="eda-segment-pills">
+                <button type="button" class="eda-seg-btn filter-pill-active text-xs px-3 py-1.5 rounded-full border border-[var(--border-color)] font-semibold transition-all cursor-pointer" data-seg="all">
+                  Semua
+                </button>
+                <button type="button" class="eda-seg-btn text-xs px-3 py-1.5 rounded-full border border-blue-500/30 bg-blue-500/10 text-blue-500 font-semibold hover:bg-blue-500 hover:text-white transition-all cursor-pointer" data-seg="0">
+                  ● Klaster 0 (Moderate)
+                </button>
+                <button type="button" class="eda-seg-btn text-xs px-3 py-1.5 rounded-full border border-emerald-500/30 bg-emerald-500/10 text-emerald-500 font-semibold hover:bg-emerald-500 hover:text-white transition-all cursor-pointer" data-seg="1">
+                  ● Klaster 1 (Dominators)
+                </button>
+                <button type="button" class="eda-seg-btn text-xs px-3 py-1.5 rounded-full border border-amber-500/30 bg-amber-500/10 text-amber-500 font-semibold hover:bg-amber-500 hover:text-white transition-all cursor-pointer" data-seg="2">
+                  ● Klaster 2 (Viral)
+                </button>
+              </div>
+            </div>
+
+            <!-- 4 Ringkasan Statistik Segmen Aktif -->
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+              <div class="card-elevated rounded-xl p-3">
+                <div class="doc-caption">Jumlah Lagu</div>
+                <div id="eda-seg-songs" class="text-lg font-extrabold">3.900</div>
+                <div id="eda-seg-pct" class="doc-caption">100% dataset</div>
+              </div>
+              <div class="card-elevated rounded-xl p-3">
+                <div class="doc-caption">Artis Unik</div>
+                <div id="eda-seg-artists" class="text-lg font-extrabold text-purple-500">1.226</div>
+                <div class="doc-caption">Musisi di segmen ini</div>
+              </div>
+              <div class="card-elevated rounded-xl p-3">
+                <div class="doc-caption">Durasi (Median / Mean)</div>
+                <div id="eda-seg-weeks" class="text-lg font-extrabold text-blue-500">9 / 28.6 mg</div>
+                <div id="eda-seg-weeks-max" class="doc-caption">Terlama: 557 mg</div>
+              </div>
+              <div class="card-elevated rounded-xl p-3">
+                <div class="doc-caption">Peak Med & Top 10 Avg</div>
+                <div id="eda-seg-peak-top10" class="text-lg font-extrabold text-emerald-500">#81 • 2.1%</div>
+                <div id="eda-seg-top10-count" class="doc-caption">Pernah Top 10: 468 lagu</div>
+              </div>
+            </div>
+
+            <!-- Grid 2 Kolom: Top 10 Lagu & Top 10 Artis -->
+            <div class="grid grid-cols-1 xl:grid-cols-2 gap-5 pt-1">
+              <!-- Kiri: Top 10 Lagu -->
+              <div class="card-elevated rounded-xl p-4 flex flex-col gap-3">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <div>
+                    <h3 class="doc-h3 flex items-center gap-1.5">
+                      <i data-lucide="flame" class="w-4 h-4 text-emerald-500"></i>
+                      <span id="eda-top10-songs-title">Top 10 Lagu — Semua Segmen</span>
+                    </h3>
+                    <p class="doc-caption">Klik lagu untuk detail atau klik ikon play untuk audio 30 detik</p>
+                  </div>
+                  <select id="eda-top10-metric" class="px-2.5 py-1.5 text-xs rounded-lg bg-[var(--bg-card)] border border-[var(--border-color)] focus:border-emerald-500 focus:outline-none cursor-pointer">
+                    <option value="top10">Urut: Porsi Top 10 ↑</option>
+                    <option value="weeks">Urut: Durasi Terlama</option>
+                    <option value="peak">Urut: Peak Terbaik (#1)</option>
+                  </select>
+                </div>
+
+                <div id="eda-top10-songs-list" class="space-y-1.5 max-h-[470px] overflow-y-auto pr-1">
+                  <div class="text-xs text-[var(--text-muted)] text-center py-6">Memuat Top 10 lagu...</div>
+                </div>
+              </div>
+
+              <!-- Kanan: Top 10 Artis + Grafik Horizontal -->
+              <div class="card-elevated rounded-xl p-4 flex flex-col gap-3">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <div>
+                    <h3 class="doc-h3 flex items-center gap-1.5">
+                      <i data-lucide="mic-2" class="w-4 h-4 text-purple-500"></i>
+                      <span id="eda-top10-artists-title">Top 10 Artis — Semua Segmen</span>
+                    </h3>
+                    <p class="doc-caption">Klik artis untuk detail di panel kanan</p>
+                  </div>
+                  <button type="button" id="btn-eda-goto-all-artists" class="text-xs font-bold text-purple-500 hover:underline cursor-pointer">
+                    Lihat Semua Artis →
+                  </button>
+                </div>
+
+                <div class="relative h-52 w-full">
+                  <canvas id="chart-eda-top-artists"></canvas>
+                </div>
+
+                <div id="eda-top10-artists-list" class="grid grid-cols-1 sm:grid-cols-2 gap-1.5 max-h-[250px] overflow-y-auto pr-1">
+                  <div class="text-xs text-[var(--text-muted)] text-center py-4 col-span-2">Memuat Top 10 artis...</div>
+                </div>
               </div>
             </div>
           </div>
@@ -795,6 +901,130 @@
           </div>
         </section>
 
+        <!-- ===================================================================
+             TAB 5: PERSEBARAN SEMUA ARTIS (1.226 ARTIS)
+             =================================================================== -->
+        <section id="tab-artis" class="tab-pane space-y-5">
+          <!-- Ringkasan Sebaran Artis per Klaster -->
+          <div class="card-theme rounded-2xl p-5 space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <h2 class="doc-h2 flex items-center gap-2">
+                  <i data-lucide="users" class="w-5 h-5 text-purple-500"></i>
+                  Persebaran Seluruh Artis (1.226 Musisi)
+                </h2>
+                <p class="doc-body-sm">Lihat persebaran lagu tiap artis di ketiga segmen klaster. Klik salah satu artis untuk membuka profil lengkap dan daftar lagunya di Panel Kanan.</p>
+              </div>
+              <span id="artist-total-badge" class="text-xs font-bold px-3 py-1 rounded-full bg-purple-500/10 text-purple-500 border border-purple-500/20">
+                1.226 Artis Unik
+              </span>
+            </div>
+
+            <!-- 4 Kartu Ringkasan Sebaran Artis -->
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+              <button type="button" class="artist-quick-filter card-elevated rounded-xl p-3 text-left hover:border-blue-500/60 transition-colors cursor-pointer" data-artist-filter="0">
+                <div class="doc-caption text-blue-500 font-bold">Ada di Klaster 0</div>
+                <div id="artist-stat-c0" class="text-xl font-extrabold">725</div>
+                <div class="doc-caption">Moderate Catalog →</div>
+              </button>
+              <button type="button" class="artist-quick-filter card-elevated rounded-xl p-3 text-left hover:border-emerald-500/60 transition-colors cursor-pointer" data-artist-filter="1">
+                <div class="doc-caption text-emerald-500 font-bold">Ada di Klaster 1</div>
+                <div id="artist-stat-c1" class="text-xl font-extrabold">166</div>
+                <div class="doc-caption">Chart Dominators →</div>
+              </button>
+              <button type="button" class="artist-quick-filter card-elevated rounded-xl p-3 text-left hover:border-amber-500/60 transition-colors cursor-pointer" data-artist-filter="2">
+                <div class="doc-caption text-amber-500 font-bold">Ada di Klaster 2</div>
+                <div id="artist-stat-c2" class="text-xl font-extrabold">827</div>
+                <div class="doc-caption">Viral Transient →</div>
+              </button>
+              <button type="button" class="artist-quick-filter card-elevated rounded-xl p-3 text-left hover:border-purple-500/60 transition-colors cursor-pointer" data-artist-filter="multi">
+                <div class="doc-caption text-purple-500 font-bold">Lintas Klaster</div>
+                <div id="artist-stat-multi" class="text-xl font-extrabold">0</div>
+                <div class="doc-caption">Masuk ≥ 2 segmen →</div>
+              </button>
+            </div>
+          </div>
+
+          <!-- Toolbar Pencarian & Filter Artis -->
+          <div class="card-theme rounded-2xl p-4 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3">
+            <div class="relative flex-1">
+              <i data-lucide="search" class="w-4 h-4 absolute left-3.5 top-1/2 -translate-y-1/2 text-[var(--text-muted)] pointer-events-none"></i>
+              <input
+                type="text"
+                id="artist-search-input"
+                placeholder="Cari nama artis (mis. BTS, Tulus, Bernadya, Taylor Swift)..."
+                class="w-full pl-10 pr-9 py-2.5 text-sm rounded-xl bg-[var(--bg-canvas)] border border-[var(--border-color)] focus:border-purple-500 focus:outline-none transition-colors"
+              >
+              <button type="button" id="btn-clear-artist-search" class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 p-1 rounded-full text-[var(--text-muted)] hover:text-[var(--text-primary)] hover:bg-[var(--bg-card-hover)] transition-colors cursor-pointer" title="Hapus Pencarian Artis">
+                <i data-lucide="x" class="w-3.5 h-3.5"></i>
+              </button>
+            </div>
+
+            <div class="flex items-center gap-2 flex-wrap sm:flex-nowrap">
+              <select id="artist-cluster-filter" class="px-3 py-2.5 text-xs sm:text-sm rounded-xl bg-[var(--bg-canvas)] border border-[var(--border-color)] focus:border-purple-500 focus:outline-none text-[var(--text-primary)] cursor-pointer">
+                <option value="all">Semua Artis</option>
+                <option value="0">Punya Lagu Klaster 0</option>
+                <option value="1">Punya Lagu Klaster 1 (Dominators)</option>
+                <option value="2">Punya Lagu Klaster 2 (Viral)</option>
+                <option value="multi">Artis Lintas Klaster (≥ 2)</option>
+              </select>
+
+              <select id="artist-sort-select" class="px-3 py-2.5 text-xs sm:text-sm rounded-xl bg-[var(--bg-canvas)] border border-[var(--border-color)] focus:border-purple-500 focus:outline-none text-[var(--text-primary)] cursor-pointer">
+                <option value="songs_desc">Lagu Terbanyak ↓</option>
+                <option value="peak_asc">Peak Terbaik (#1) ↑</option>
+                <option value="weeks_desc">Durasi Terlama ↓</option>
+                <option value="top10_desc">Dominasi Top 10 ↓</option>
+                <option value="name_asc">Nama Artis (A - Z)</option>
+              </select>
+
+              <button type="button" id="btn-reset-artist-filters" class="hidden px-3 py-2.5 text-xs font-semibold rounded-xl border border-amber-500/30 bg-amber-500/10 text-amber-500 hover:bg-amber-500 hover:text-black transition-colors flex items-center gap-1 cursor-pointer whitespace-nowrap">
+                <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i> Reset
+              </button>
+            </div>
+          </div>
+
+          <!-- Tabel Daftar Persebaran Artis -->
+          <div class="card-theme rounded-2xl p-4 space-y-3">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+              <span id="artist-count-indicator" class="text-sm font-medium text-[var(--text-secondary)]">Memuat daftar artis...</span>
+              <span class="doc-caption">* Klik nama artis untuk membuka detail & daftar lagunya di Panel Kanan</span>
+            </div>
+
+            <div class="overflow-x-auto rounded-xl border border-[var(--border-color)] max-h-[600px] overflow-y-auto">
+              <table class="spotify-table text-left" id="table-artists">
+                <thead>
+                  <tr>
+                    <th class="w-12 text-center">#</th>
+                    <th>Nama Artis</th>
+                    <th class="text-center">Total Lagu</th>
+                    <th>Sebaran Klaster (C0 / C1 / C2)</th>
+                    <th class="text-right">Peak Terbaik</th>
+                    <th class="text-right">Maks Minggu</th>
+                    <th class="text-center w-16">Detail</th>
+                  </tr>
+                </thead>
+                <tbody id="tbody-artists">
+                  <tr>
+                    <td colspan="7" class="text-center py-8 text-sm text-[var(--text-muted)]">Memuat data artis...</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="flex items-center justify-between pt-2 text-xs sm:text-sm">
+              <span id="artist-page-info" class="text-[var(--text-secondary)]">Halaman 1</span>
+              <div class="flex items-center gap-2">
+                <button type="button" id="btn-artist-prev" class="px-3.5 py-1.5 rounded-lg border border-[var(--border-color)] bg-[var(--bg-card)] hover:bg-[var(--bg-card-hover)] transition-colors disabled:opacity-40 cursor-pointer" disabled>
+                  Sebelumnya
+                </button>
+                <button type="button" id="btn-artist-next" class="px-3.5 py-1.5 rounded-lg border border-[var(--border-color)] bg-[var(--bg-card)] hover:bg-[var(--bg-card-hover)] transition-colors cursor-pointer">
+                  Selanjutnya
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+
       </main>
 
       <!-- =====================================================================
@@ -903,29 +1133,30 @@
     </div>
 
     <!-- =======================================================================
-         MINI PLAYER BAR BAWAH (INTERAKTIF)
+         MINI PLAYER BAR BAWAH (AUDIO PREVIEW 30 DETIK + BUKA DI SPOTIFY)
          ======================================================================= -->
-    <div class="fixed bottom-0 left-0 right-0 z-40 player-bar px-4 py-2.5 flex items-center justify-between text-xs backdrop-blur-lg">
+    <div class="fixed bottom-0 left-0 right-0 z-40 player-bar px-3 sm:px-4 py-2.5 flex items-center justify-between gap-2 text-xs backdrop-blur-lg">
       
-      <button type="button" id="player-song-info" class="flex items-center gap-3 w-1/3 text-left hover:opacity-85 transition-opacity cursor-pointer" title="Klik untuk melihat detail lagu">
-        <div class="w-10 h-10 rounded-lg bg-emerald-500/10 text-emerald-500 flex items-center justify-center font-bold shrink-0">
-          <i id="player-disc-icon" data-lucide="disc" class="w-5 h-5 animate-spin-slow paused"></i>
+      <button type="button" id="player-song-info" class="flex items-center gap-3 w-5/12 sm:w-1/3 text-left hover:opacity-85 transition-opacity cursor-pointer min-w-0" title="Klik untuk melihat detail lagu">
+        <div id="player-cover-wrap" class="w-10 h-10 rounded-full bg-emerald-500/10 text-emerald-500 flex items-center justify-center font-bold shrink-0 overflow-hidden border border-[var(--border-color)]">
+          <i id="player-disc-icon" data-lucide="disc" class="w-5 h-5 animate-spin-vinyl paused"></i>
         </div>
-        <div class="truncate">
-          <div id="player-title" class="font-bold text-sm truncate">Until I Found You</div>
+        <div class="truncate min-w-0">
+          <div id="player-title" class="font-bold text-xs sm:text-sm truncate">Until I Found You</div>
           <div id="player-artist" class="doc-caption truncate">Stephen Sanchez • Chart Dominators</div>
+          <div id="player-audio-status" class="text-[10px] text-emerald-500 font-semibold truncate hidden"></div>
         </div>
       </button>
 
-      <div class="flex flex-col items-center gap-1 w-1/3">
-        <div class="flex items-center gap-3">
+      <div class="flex flex-col items-center gap-1 w-7/12 sm:w-1/3">
+        <div class="flex items-center gap-2.5 sm:gap-3">
           <button type="button" id="player-shuffle-btn" class="text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors cursor-pointer" title="Acak Lagu">
             <i data-lucide="shuffle" class="w-3.5 h-3.5"></i>
           </button>
           <button type="button" id="player-prev-btn" class="text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors cursor-pointer" title="Lagu Sebelumnya">
             <i data-lucide="skip-back" class="w-4 h-4"></i>
           </button>
-          <button type="button" id="player-toggle-btn" class="w-7 h-7 rounded-full bg-emerald-500 text-black flex items-center justify-center hover:scale-105 transition-transform cursor-pointer" title="Putar / Jeda">
+          <button type="button" id="player-toggle-btn" class="w-8 h-8 rounded-full bg-emerald-500 text-black flex items-center justify-center hover:scale-105 transition-transform cursor-pointer shadow-md shadow-emerald-500/25" title="Putar Preview Audio 30 Detik">
             <i data-lucide="play" class="w-3.5 h-3.5 fill-black"></i>
           </button>
           <button type="button" id="player-next-btn" class="text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors cursor-pointer" title="Lagu Berikutnya">
@@ -937,20 +1168,26 @@
         </div>
         <div class="w-full max-w-xs flex items-center gap-2">
           <span id="player-time-current" class="text-[11px] font-mono text-[var(--text-muted)] w-8 text-right">0:00</span>
-          <div id="player-progress-track" class="flex-1 progress-track" title="Klik untuk atur posisi">
+          <div id="player-progress-track" class="flex-1 progress-track" title="Klik untuk lompat posisi audio">
             <div id="player-progress-fill" class="progress-fill" style="width: 0%;"></div>
           </div>
-          <span id="player-time-total" class="text-[11px] font-mono text-[var(--text-muted)] w-8">3:00</span>
+          <span id="player-time-total" class="text-[11px] font-mono text-[var(--text-muted)] w-8">0:30</span>
         </div>
       </div>
 
-      <div class="hidden sm:flex items-center justify-end gap-3 doc-caption w-1/3">
-        <span class="flex items-center gap-1.5">
-          <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
-          Model K-Means (k=3) Aktif
-        </span>
-        <span class="text-[var(--border-color)]">|</span>
-        <span>Kelompok 3</span>
+      <div class="hidden sm:flex items-center justify-end gap-3 w-1/3">
+        <!-- Volume Control -->
+        <div class="hidden md:flex items-center gap-1.5">
+          <button type="button" id="player-mute-btn" class="text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors cursor-pointer" title="Bisukan / Suarakan">
+            <i data-lucide="volume-2" class="w-4 h-4"></i>
+          </button>
+          <input type="range" id="player-volume-slider" min="0" max="1" step="0.05" value="0.8" class="w-20 accent-emerald-500 cursor-pointer h-1" title="Atur Volume">
+        </div>
+        <!-- Open in Spotify Button -->
+        <a id="player-spotify-link" href="https://open.spotify.com/search/Stephen%20Sanchez%20Until%20I%20Found%20You" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-full bg-emerald-500/15 hover:bg-emerald-500 text-emerald-500 hover:text-black border border-emerald-500/30 text-[11px] font-bold transition-colors whitespace-nowrap" title="Putar versi penuh di Spotify">
+          <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+          <span>Buka di Spotify</span>
+        </a>
       </div>
 
     </div>
@@ -1089,6 +1326,6 @@
   </script>
 
   <!-- Logika Utama Dashboard (cache-busted) -->
-  <script src="js/app.js?v=20261210c"></script>
+  <script src="js/app.js?v=20261214d"></script></script>
 </body>
 </html>
